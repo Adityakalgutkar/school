@@ -1,0 +1,12 @@
+# Shanti Niketan School website (first draft)
+
+Single-file prototype of the redesigned site for Shanti Niketan School, Socol Vaddo, Assagao, Goa.
+
+- Open `index.html` in a browser. Photos load from the current site's media folder (`shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/`).
+- Pages use hash routes: `#home`, `#about`, `#academics`, `#co-curricular`, `#admissions`, `#gallery`, `#careers`, `#contact`, `#privacy`.
+- Forms validate in the browser but are not connected to email yet.
+
+## To confirm with the school before launch
+- Real daily timetable (home-page clock times are illustrative)
+- Cambridge wording, Grades 1–4 vs 1–5, approved leader quotes
+- Gallery categories, class sizes, privacy policy text

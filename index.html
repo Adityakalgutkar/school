@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shanti Niketan School</title>
+<meta property="og:title" content="Shanti Niketan School, Assagao, Goa">
+<meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
+<meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
+<meta name="theme-color" content="#193F33">
+<meta name="description" content="Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Caveat:wght@500;700&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* VOICE: warm, playful, grounded: a small school that grows children like a garden grows plants.
+   IDEA: a child's nature journal from Assagao: paper, pressed leaves, taped photos, pencil notes, Goan arched windows.
+   PICTURE: arch-framed photo collage with line-drawn palms and champa flowers; a seed-to-tree growth path for the four programmes.
+   COLOUR and TYPE: Figma palette, used boldly: forest #193F33, cream paper #F7F4EB, sage #E5EADD, peach #EBD1B6, rust #A55235. Fraunces (soft) + Caveat notes + Jost.
+   LAYOUT: wavy-edged bands, offset collages, tilted notes; everything stacks cleanly under 700px. */
+:root{color-scheme:light;--g:#193F33;--g2:#123329;--g3:#2C5F4F;--cream:#F7F4EB;--paper:#FBF8F0;--sage:#E5EADD;--peach:#EBD1B6;--rust:#A55235;--sun:#E8B54A;--ink:#1D2A25;--mut:#56645D;--line:#D8D3C2;--err:#B3261E;--focus:#1557B0;
+ --serif:'Fraunces',Georgia,serif;--hand:'Caveat',cursive;--sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--cream) var(--grain);color:var(--ink);font:400 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 100,"opsz" 96;font-weight:500;line-height:1.04;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(2.9rem,7vw,5.6rem)}h2{font-size:clamp(2.1rem,4.2vw,3.4rem)}h3{font-size:1.55rem;line-height:1.15;font-variation-settings:"SOFT" 100,"opsz" 36}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:400;color:var(--rust)}
+.dark h1 em,.dark h2 em{color:var(--peach)}
+p{margin:0}a{color:var(--g3)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(20px,4vw)}
+.sec{padding-block:clamp(64px,9vw,120px);position:relative}
+.sage{background:var(--sage) var(--grain)}.peach{background:var(--peach) var(--grain)}
+.dark{background:var(--g) var(--grain);color:#EEF0E6}.dark .mut,.dark .lede{color:#C9D3CA}.dark a{color:#fff}
+.note{font:600 1.55rem/1.1 var(--hand);color:var(--rust);display:inline-block}
+.dark .note{color:var(--peach)}
+.lede{font-size:1.18rem;color:var(--mut);max-width:58ch}
+.mut{color:var(--mut)}
+.head{display:grid;gap:14px;margin-bottom:52px;max-width:760px}
+.headrow{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.grid{display:grid;gap:24px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,96px);align-items:center}
+@media(max-width:1000px){.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.g2,.g3,.g4,.split{grid-template-columns:minmax(0,1fr)}}
+svg.ic{width:1em;height:1em}
+.squig{position:relative;white-space:nowrap}
+.squig svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.32em;overflow:visible}
+/* waves */
+.wave{display:block;width:100%;height:clamp(28px,4vw,56px);margin:-1px 0}
+.wave path{fill:currentColor}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 26px;border-radius:999px;font:500 1rem var(--sans);text-decoration:none;border:2px solid var(--g);background:var(--g);color:#fff;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;box-shadow:3px 3px 0 var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.btn.rust{background:var(--rust);border-color:var(--ink)}
+.btn.line{background:var(--paper);color:var(--g);border-color:var(--ink)}
+.btn.light{background:var(--peach);color:var(--g2);border-color:var(--g2);box-shadow:3px 3px 0 var(--g2)}
+.dark .btn{box-shadow:3px 3px 0 #0B2119}
+.arrow::after{content:"\2192"}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.tlink{font-weight:500;text-decoration:none;color:var(--g);background:linear-gradient(var(--peach),var(--peach)) 0 88%/100% .35em no-repeat;min-height:44px;display:inline-flex;align-items:center}
+/* header */
+.ann{background:var(--g2);color:#D5DDD6;font-size:.86rem}
+.ann .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:8px}
+.ann a{color:#fff;text-decoration:none;font-weight:500}
+.ann .hn{font:600 1.15rem/1 var(--hand);color:var(--peach)}
+header.site{position:sticky;top:0;z-index:40;background:rgba(247,244,235,.95);backdrop-filter:blur(8px);border-bottom:1.5px dashed var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--g)}
+.brand b{font:600 1.5rem/1 var(--serif);display:block;font-variation-settings:"SOFT" 100}
+.brand small{display:block;font:600 1.05rem/1 var(--hand);color:var(--rust);margin-top:3px}
+nav.main{display:flex;align-items:center;gap:2px}
+nav.main a,.dd>button{padding:10px 12px;text-decoration:none;color:var(--ink);font:500 .96rem var(--sans);min-height:44px;display:inline-flex;align-items:center;gap:6px;border:0;background:none;cursor:pointer;white-space:nowrap;border-radius:99px}
+nav.main a:hover,.dd>button:hover{background:var(--sage)}
+nav.main a[aria-current=page],.dd>button.on{color:var(--rust);background:var(--sage)}
+.dd{position:relative}
+.dd .sub{position:absolute;top:100%;left:0;min-width:210px;background:var(--paper);border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:6px;display:none}
+.dd .sub.open{display:block}.dd .sub a{display:flex}
+.burger{display:none;width:48px;height:48px;border:2px solid var(--ink);border-radius:50%;background:var(--paper);color:var(--g);cursor:pointer;align-items:center;justify-content:center}
+@media(max-width:1100px){
+ .burger{display:inline-flex}
+ nav.main{position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;padding:10px max(20px,4vw) 22px;border-bottom:2px solid var(--ink);display:none}
+ nav.main.open{display:flex}
+ nav.main a,.dd>button{width:100%;justify-content:space-between;font-size:1.1rem;border-radius:8px}
+ .dd .sub{position:static;display:block;border:0;box-shadow:none;padding:0 0 0 16px;background:none}
+ .hdr-cta{display:none}
+}
+/* photo frames */
+.ph{margin:0;position:relative;overflow:hidden;isolation:isolate;border-radius:14px;background:var(--sage)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:1}
+.ph.nf img{display:none}
+.ph .fb{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;padding:14px;font:600 1.2rem/1.15 var(--hand);color:var(--g3);
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='none' stroke='%232C5F4F' stroke-opacity='.18' stroke-width='1.4'%3E%3Cpath d='M20 70c10-22 26-34 50-46-4 24-20 40-50 46z'/%3E%3Cpath d='M20 70c14-12 30-26 50-46'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(160deg,#E9EDE1,#D4DECB)}
+.ph .fb svg{width:34px;height:34px;opacity:.55}
+.arch{border-radius:999px 999px 14px 14px}
+.circ{border-radius:50%}
+.r43{aspect-ratio:4/3}.r45{aspect-ratio:4/5}.r34{aspect-ratio:3/4}.r11{aspect-ratio:1}.r23{aspect-ratio:2/3}
+.framed{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--g)}
+.tape{position:absolute;z-index:3;width:92px;height:26px;background:rgba(235,209,182,.85);border-left:2px dotted rgba(0,0,0,.08);border-right:2px dotted rgba(0,0,0,.08)}
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(40px,6vw,80px) clamp(30px,4vw,40px)}
+.hero .split{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center}
+.hero h1{margin:14px 0 26px}
+.hero .lede{margin-bottom:34px}
+.collage{position:relative;aspect-ratio:1/1.02;max-width:560px;width:100%;margin-left:auto}
+.collage .a{position:absolute;left:18%;top:2%;width:52%;height:74%}
+.collage .b{position:absolute;left:0;bottom:4%;width:36%;aspect-ratio:1}
+.collage .c{position:absolute;right:0;bottom:0;width:40%;height:48%}
+.collage .t1{left:40%;top:-1%;transform:rotate(-6deg)}
+.collage .lbl{position:absolute;right:2%;top:12%;z-index:4;transform:rotate(6deg);text-align:center;width:150px}
+.collage .lbl svg{width:44px;height:30px;display:block;margin:4px auto 0;transform:rotate(-30deg)}
+.badge{position:absolute;left:-2%;top:6%;width:120px;height:120px;z-index:4;animation:spin 28s linear infinite}
+.badge text{font:600 13px var(--sans);fill:var(--g);letter-spacing:.5px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.frond{position:absolute;pointer-events:none;color:var(--g3);opacity:.22}
+.hero .frond{right:-60px;top:-30px;width:340px;transform:rotate(18deg)}
+@media(max-width:700px){.collage{margin:10px auto 0}.badge{width:92px;height:92px}.collage .lbl{width:120px}}
+@media(max-width:700px){.hero .split,.pagehead .split{grid-template-columns:minmax(0,1fr)}.pagehead .ph{margin:0 auto;max-width:300px}}
+/* day-at-school home */
+.dawn{position:relative;overflow:hidden;background:linear-gradient(180deg,#F3D3B3 0%,#F6E3CC 45%,#F7F4EB 100%);padding-top:clamp(40px,7vw,96px)}
+.dawn-copy{position:relative;z-index:2;max-width:1240px}
+.dawn h1{max-width:13ch;margin:12px 0 22px}
+.dawn .lede{color:#4B5852;margin-bottom:30px}
+.scene{display:block;width:100%;height:clamp(220px,34vw,460px);margin-top:clamp(-40px,-3vw,0px);position:relative;z-index:1}
+.sun{position:absolute;right:12%;top:clamp(90px,14vw,190px);width:clamp(90px,11vw,150px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#F2C55C 0 55%,rgba(242,197,92,.35) 56% 70%,transparent 71%);z-index:0;will-change:transform}
+.kite{position:absolute;right:30%;top:40px;width:clamp(50px,6vw,84px);z-index:1;animation:sway 6s ease-in-out infinite;transform-origin:50% 0}
+.birds{position:absolute;right:6%;top:46%;width:clamp(80px,9vw,140px);z-index:1;opacity:.7}
+@keyframes sway{50%{transform:rotate(6deg) translateY(6px)}}
+@media(max-width:700px){.kite{right:30%;top:10px;width:40px}.sun{right:5%;top:22px;width:72px}.birds{display:none}.dawn .note{max-width:16ch}}
+.slot{scroll-margin-top:80px}
+.clock{display:flex;align-items:baseline;gap:12px;margin-bottom:28px}
+.clock b{font:italic 400 clamp(3rem,6vw,4.6rem)/1 var(--serif);color:var(--rust);font-variation-settings:"SOFT" 100}
+.clock span{font:600 1.5rem/1 var(--hand);color:var(--g3)}
+.dark .clock b,.clock.light b{color:var(--peach)}.dark .clock span,.clock.light span{color:#C9D3CA}
+.ring{position:relative;container-type:inline-size;max-width:860px;margin:0 auto;aspect-ratio:1/.92}
+.ring .hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:28cqw;aspect-ratio:1;border-radius:50%;background:var(--g);color:var(--peach);display:grid;place-content:center;justify-items:center;text-align:center;padding:4cqw;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--rust)}
+.ring .hub svg{width:7cqw;height:7cqw;color:var(--peach);margin-bottom:6px}
+.ring .hub b{font:500 clamp(1rem,2.3cqw,1.35rem)/1.2 var(--serif)}
+.ring>.pn.pn{position:absolute;left:50%;top:50%;width:29cqw;padding:2.6cqw 2.4cqw;transform:translate(-50%,-50%) rotate(var(--a)) translateY(-36cqw) rotate(calc(-1 * var(--a))) rotate(var(--t,0deg))}
+.ring>.pn.pn .ic{width:4.6cqw;height:4.6cqw;min-width:32px;min-height:32px;margin-bottom:6px}
+.ring>.pn.pn h3{font-size:clamp(1.1rem,2.4cqw,1.45rem)}.ring>.pn.pn p{font-size:clamp(.88rem,1.75cqw,1rem)}
+@media(max-width:820px){.ring{aspect-ratio:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.ring .hub{display:none}.ring>.pn.pn{position:relative;left:auto;top:auto;width:auto;padding:24px 22px;transform:rotate(var(--t,0deg))}.ring>.pn.pn .ic{width:44px;height:44px}}
+@media(max-width:520px){.ring{grid-template-columns:minmax(0,1fr)}}
+.dusk{position:relative;background:linear-gradient(180deg,#24584A 0%,#193F33 70%);color:#EEF0E6;padding:clamp(64px,9vw,120px) 0 0}
+.dusk .lede{color:#C9D3CA}.dusk a{color:#fff}.dusk h2 em{color:var(--peach)}
+.dusk .ticks li::before{filter:brightness(1.1)}
+.dusk .formcard{box-shadow:8px 8px 0 var(--rust);color:var(--ink)}.dusk .formcard a{color:var(--g3)}
+.moonhills{display:block;width:100%;height:clamp(50px,7vw,110px);margin-top:clamp(50px,7vw,90px)}
+.dial{position:fixed;left:18px;bottom:18px;z-index:45;display:flex;align-items:center;gap:12px;background:var(--paper);border:2px solid var(--ink);border-radius:99px;padding:6px 18px 6px 8px;box-shadow:3px 3px 0 var(--ink);transition:opacity .3s}
+.dial[hidden]{display:none}
+.dial svg{width:54px;height:32px}
+.dial b{display:block;font:500 1.05rem/1 var(--serif)}.dial span{font:600 1.05rem/1 var(--hand);color:var(--rust)}
+@media(max-width:700px){.dial{display:none}}
+.ring>.pn.pn:nth-child(2){--t:-1.6deg}.ring>.pn.pn:nth-child(3){--t:1.2deg}.ring>.pn.pn:nth-child(4){--t:-.8deg}.ring>.pn.pn:nth-child(5){--t:1.4deg}.ring>.pn.pn:nth-child(6){--t:-1deg}.ring>.pn.pn:nth-child(7){--t:.9deg}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--g);color:#fff;padding:10px 16px;border-radius:8px}.skip:focus{left:12px}
+.glance{background:var(--paper);border-bottom:2px solid var(--ink)}
+.glance .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:0;align-items:center}
+.glance .wrap>div{padding:18px 20px;border-left:1.5px dashed var(--line);font-size:.98rem}.glance .wrap>div:first-child{border-left:0;padding-left:0}
+.glance b{display:block;font:600 1.2rem/1 var(--hand);color:var(--rust);margin-bottom:4px}
+.glance .btn{margin-left:20px;white-space:nowrap}
+@media(max-width:1000px){.glance .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.glance .wrap>div:nth-child(3){border-left:0;padding-left:0}.glance .btn{grid-column:1/-1;margin:4px 0 16px}}
+.panels{display:flex;gap:14px;height:clamp(420px,46vw,560px)}
+.panel{flex:1;position:relative;border-radius:24px;overflow:hidden;border:2px solid var(--ink);transition:flex .55s cubic-bezier(.3,.7,.3,1);text-decoration:none;color:#fff;background:var(--g);box-shadow:5px 5px 0 var(--g)}
+.panel.on{flex:3.4}
+.panel .ph{position:absolute;inset:0;border-radius:0}
+.panel .ph .fb{font-size:0;place-content:start center;padding-top:30%}
+.panel::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,transparent 40%,rgba(18,51,41,.92))}
+.panel .vt{position:absolute;left:50%;bottom:24px;z-index:3;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font:500 1.5rem var(--serif);white-space:nowrap;transition:opacity .3s}
+.panel .cap{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:26px;display:grid;gap:6px;opacity:0;transform:translateY(12px);transition:opacity .35s .15s,transform .35s .15s}
+.panel .cap b{font:500 clamp(1.6rem,2.6vw,2.2rem)/1.05 var(--serif)}.panel .cap span{max-width:40ch;color:#E2E8E0}.panel .cap .go{color:var(--peach);font-weight:500}
+.panel.on .cap{opacity:1;transform:none}.panel.on .vt{opacity:0}
+@media(max-width:800px){.panels{flex-direction:column;height:auto}.panel,.panel.on{flex:none;height:260px}.panel .cap{opacity:1;transform:none}.panel .vt{display:none}}
+.faq details{border-bottom:1.5px dashed var(--line)}
+.faq summary{cursor:pointer;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;font:500 1.25rem var(--serif);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 1.8rem var(--sans);color:var(--rust);flex:none}.faq details[open] summary::after{content:"\2212"}
+.faq p{color:var(--mut);padding-bottom:18px;max-width:60ch}
+.vs{border:2px solid var(--ink);border-radius:22px;overflow:hidden;background:var(--paper);box-shadow:8px 8px 0 var(--g)}
+.vs-h,.vs-r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.vs-h span{padding:16px 24px;font:600 1.4rem/1 var(--hand)}.vs-h span:first-child{color:var(--mut)}.vs-h span:last-child{background:var(--g);color:var(--peach)}
+.vs-r>div{padding:18px 24px;border-top:1.5px dashed var(--line)}
+.vs-r>div:first-child{color:var(--mut)}
+.vs-r>div:last-child{background:#EFF3EA;font-weight:500;color:var(--ink);display:grid;grid-template-columns:24px 1fr;gap:10px}
+.vs-r>div:last-child::before{content:"";width:22px;height:22px;margin-top:2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 20c2-8 7-12 16-16-1 10-6 15-16 16z' fill='%23EBD1B6' stroke='%23193F33' stroke-width='1.5'/%3E%3Cpath d='M4 20L14 10' stroke='%23193F33' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat}
+@media(max-width:600px){.vs-h,.vs-r{grid-template-columns:minmax(0,1fr)}.vs-h span:first-child{display:none}.vs-r>div:first-child{padding-bottom:4px;font-size:.92rem}.vs-r>div:last-child{border-top:0}}
+.namecard{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px 48px;align-items:center;background:var(--paper);border:2px solid var(--ink);border-radius:26px;padding:clamp(24px,4vw,44px);box-shadow:8px 8px 0 var(--peach)}
+.nm-word .big{font:500 clamp(2.4rem,4.6vw,3.6rem)/1 var(--serif);font-variation-settings:"SOFT" 100;color:var(--g);margin:6px 0 8px}
+.pron{font:500 1rem var(--sans);color:var(--mut);white-space:pre}
+.nm-parts{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.nm-parts>div:not(.plus){background:var(--sage);border-radius:16px;padding:14px 18px;display:grid}
+.nm-parts b{font:italic 500 1.35rem/1.1 var(--serif);color:var(--g)}.nm-parts span{font-size:.9rem;color:var(--mut)}
+.nm-parts .res{background:var(--g)!important}.nm-parts .res b{color:var(--peach)}.nm-parts .res span{color:#C9D3CA}
+.plus{font:400 1.8rem var(--serif);color:var(--rust)}
+.nm-note{grid-column:1/-1;color:var(--mut);border-top:1.5px dashed var(--line);padding-top:18px;max-width:80ch}
+@media(max-width:800px){.namecard{grid-template-columns:minmax(0,1fr)}}
+.roots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.roots div{border:1.5px dashed rgba(235,209,182,.45);border-radius:16px;padding:18px}
+.roots b{display:block;font:500 clamp(1.9rem,3vw,2.5rem)/1 var(--serif);color:var(--peach);white-space:nowrap;margin-bottom:6px}.roots span{font-size:.92rem;color:#C9D3CA}
+@media(max-width:560px){.roots{grid-template-columns:minmax(0,1fr)}}
+.dawn-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,4vw,64px);align-items:start}
+.dawn-copy{max-width:none}
+.chips2{list-style:none;padding:0;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:8px}
+.chips2 li{background:rgba(255,255,255,.7);border:1.5px solid var(--ink);border-radius:99px;padding:6px 14px;font-size:.92rem;font-weight:500}
+.quick{background:var(--paper);border:2px solid var(--ink);border-radius:24px;padding:24px;box-shadow:8px 8px 0 var(--g);margin-top:clamp(0px,3vw,40px)}
+.quick h2{font-size:1.7rem;margin-bottom:4px}
+.quick form{gap:14px}
+.quick .gchips span{min-height:40px;padding:6px 12px;font-size:.9rem}
+.sun{right:4%!important}
+@media(max-width:900px){.dawn-grid{grid-template-columns:minmax(0,1fr)}.quick{max-width:520px}}
+.hdr-visit{box-shadow:none}
+@media(max-width:1440px){.hdr-visit{display:none}}
+.bar>.row{flex-wrap:nowrap}.brand small{white-space:nowrap}
+.dawn h1{font-size:clamp(2.6rem,5.2vw,4.5rem)}
+.finder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--sage);border:2px solid var(--ink);border-radius:26px;padding:clamp(24px,4vw,48px);box-shadow:8px 8px 0 var(--g)}
+.fres{background:var(--paper);border-radius:20px;padding:24px;min-height:220px;display:grid;gap:14px;align-content:center;border:1.5px dashed var(--g3)}
+.fres h3{font-size:2rem}
+.fstages{display:flex;gap:6px;flex-wrap:wrap}
+.fstages span{padding:4px 12px;border-radius:99px;font-size:.85rem;background:var(--sage);color:var(--mut)}.fstages span.on{background:var(--g);color:#fff}
+@media(max-width:800px){.finder{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative}
+.steps>div{background:var(--paper);border:2px solid var(--ink);border-radius:22px;padding:28px;box-shadow:5px 5px 0 var(--peach);display:grid;gap:8px;text-align:center;justify-items:center}
+.steps .ic{width:56px;height:56px;color:var(--g)}.steps p{color:var(--mut)}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+/* marquee */
+.marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
+.marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
+.marq span{display:inline-flex;align-items:center;gap:36px;white-space:nowrap}
+.marq svg{width:22px;height:22px;color:var(--sun)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* stats as stamps */
+.stamps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:56px}
+.stamp{border:2px dashed var(--g3);border-radius:18px;padding:22px 18px;text-align:center;background:var(--paper)}
+.stamp b{display:block;font:500 clamp(2.4rem,4vw,3.4rem)/1 var(--serif);color:var(--g);font-variation-settings:"SOFT" 100;white-space:nowrap}
+.stamp span{font-size:.92rem;color:var(--mut)}
+.stamp:nth-child(2){transform:rotate(1.5deg)}.stamp:nth-child(3){transform:rotate(-1.2deg)}
+@media(max-width:700px){.stamps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* why notes */
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.pn{padding:30px 26px 28px;border-radius:4px 22px 6px 18px;color:var(--ink);position:relative;box-shadow:0 10px 0 -4px rgba(0,0,0,.12)}
+.pn:nth-child(6n+1){background:var(--peach);transform:rotate(-1.4deg)}.pn:nth-child(6n+2){background:var(--sage);transform:rotate(1deg)}.pn:nth-child(6n+3){background:var(--paper);transform:rotate(-.6deg)}
+.pn:nth-child(6n+4){background:var(--paper);transform:rotate(1.2deg)}.pn:nth-child(6n+5){background:var(--peach);transform:rotate(-1deg)}.pn:nth-child(6n){background:var(--sage);transform:rotate(.8deg)}
+.pn .ic{width:54px;height:54px;color:var(--g);margin-bottom:12px}
+.pn h3{margin-bottom:8px}.pn p{color:var(--mut)}
+.pn .pin{position:absolute;top:-9px;left:50%;width:18px;height:18px;border-radius:50%;background:var(--rust);border:2px solid var(--ink);margin-left:-9px}
+@media(max-width:1000px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.notes{grid-template-columns:minmax(0,1fr)}}
+/* growth path */
+.path{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch}
+.path .trail{position:absolute;left:4%;right:4%;top:calc(100% - 300px);height:2px;border-top:3px dashed rgba(235,209,182,.5)}
+.stage{position:relative;display:grid;gap:12px;grid-template-rows:auto auto 1fr}
+.dark .card .mut,.dark .card2 p{color:var(--mut)}
+.stage .card{align-content:start}
+.stage .plant{height:200px;display:flex;align-items:flex-end;justify-content:center}
+.stage .plant svg{height:100%;width:auto;overflow:visible}
+.stage .ground{height:14px;border-radius:50%;background:#0F2A21;margin:-6px 16% 6px}
+.stage .card{background:var(--paper);color:var(--ink);border-radius:18px;padding:20px;border:2px solid #0B2119;box-shadow:5px 5px 0 #0B2119;display:grid;gap:8px}
+.stage .card .mut{font-size:.95rem}
+.age{display:inline-flex;justify-self:start;align-items:center;min-height:30px;padding:2px 14px;border-radius:99px;background:var(--sage);color:var(--g);font-size:.82rem;font-weight:600;white-space:nowrap}
+.stage details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-weight:500;color:var(--g);list-style:none;border-top:1.5px dashed var(--line);margin-top:4px}
+.stage details summary::-webkit-details-marker{display:none}
+.stage details summary::after{content:"+";font-size:1.5rem;color:var(--rust)}.stage details[open] summary::after{content:"\2212"}
+.stage details ul{margin:0 0 8px;padding-left:18px;color:var(--mut);font-size:.94rem}
+.grow{transform-origin:50% 100%;animation:grow 1.2s cubic-bezier(.2,.8,.3,1) both}
+.stage:nth-child(3) .grow{animation-delay:.15s}.stage:nth-child(4) .grow{animation-delay:.3s}.stage:nth-child(5) .grow{animation-delay:.45s}
+@keyframes grow{from{transform:scaleY(.2);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:1000px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.path .trail{display:none}}
+@media(max-width:560px){.path{grid-template-columns:minmax(0,1fr);gap:16px}.stage{grid-template-columns:72px minmax(0,1fr);grid-template-rows:auto;align-items:end}.stage .plant{height:110px;grid-row:1}.stage .ground{display:none}.stage .card{grid-column:2;grid-row:1}}
+/* EQA */
+.eqa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;text-align:center}
+.eqa .disc{width:min(210px,70%);aspect-ratio:1;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--g)}
+.eqa div:nth-child(1) .disc{background:var(--peach)}.eqa div:nth-child(2) .disc{background:var(--paper)}.eqa div:nth-child(3) .disc{background:var(--sage)}
+.eqa .disc svg{width:56%;height:56%;color:var(--g)}
+.eqa h3{font-size:2.1rem;margin-bottom:6px}.eqa p{color:var(--mut);max-width:30ch;margin:0 auto}
+@media(max-width:700px){.eqa{grid-template-columns:minmax(0,1fr)}}
+/* voices */
+.voice{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:center}
+.voice blockquote{margin:0 0 18px;font:italic 400 clamp(1.4rem,2.4vw,1.9rem)/1.3 var(--serif);text-wrap:balance}
+.voice .ph{max-width:300px;width:100%}
+@media(max-width:560px){.voice{grid-template-columns:minmax(0,1fr)}}
+/* polaroid strip */
+.strip{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 4px 30px}
+.pol{flex:0 0 min(270px,72vw);scroll-snap-align:start;background:#fff;padding:12px 12px 14px;border:1px solid var(--line);box-shadow:0 12px 24px -12px rgba(0,0,0,.3);position:relative;margin:0}
+.pol:nth-child(odd){transform:rotate(-2deg)}.pol:nth-child(even){transform:rotate(1.6deg)}
+.pol .ph{border-radius:2px;aspect-ratio:1}
+.pol figcaption{font:600 1.35rem/1.1 var(--hand);color:var(--g);text-align:center;margin-top:10px}
+.pol .tape{top:-12px;left:50%;margin-left:-46px;transform:rotate(-3deg)}
+.strip-nav{display:flex;gap:10px}
+.strip-nav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);color:var(--g);font-size:1.2rem;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+/* generic cards */
+.card2{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:26px;box-shadow:5px 5px 0 var(--g);display:grid;gap:10px;align-content:start}
+.card2 p{color:var(--mut)}
+.dark .card2{color:var(--ink)}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ticks li{display:grid;grid-template-columns:26px 1fr;gap:12px}
+.ticks li::before{content:"";width:24px;height:24px;margin-top:2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 20c2-8 7-12 16-16-1 10-6 15-16 16z' fill='%23EBD1B6' stroke='%23193F33' stroke-width='1.5'/%3E%3Cpath d='M4 20L14 10' stroke='%23193F33' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.cta-band{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:center}
+.cta-band h2{font-size:clamp(2.3rem,5vw,4rem)}
+@media(max-width:700px){.cta-band{grid-template-columns:minmax(0,1fr)}}
+/* page heads */
+.pagehead{padding-block:clamp(40px,6vw,80px) clamp(40px,6vw,72px);position:relative;overflow:hidden}
+.pagehead .split{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.pagehead .ph{max-width:380px;width:100%;margin-left:auto}
+.pagehead .frond{right:-40px;bottom:-60px;width:260px;transform:rotate(-12deg)}
+.crumbs{font-size:.88rem;color:var(--mut);margin-bottom:16px}.crumbs a{color:var(--mut)}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.subnav a{min-height:42px;padding:8px 18px;border-radius:99px;border:2px solid var(--ink);text-decoration:none;color:var(--ink);font-size:.92rem;display:inline-flex;align-items:center;background:var(--paper)}
+.subnav a.on{background:var(--g);color:#fff}
+.year{font:400 clamp(6rem,16vw,12rem)/.9 var(--serif);font-variation-settings:"SOFT" 100;color:var(--g);font-style:italic}
+.thinkers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.thinkers div{text-align:center}
+.thinkers .ph{width:min(150px,80%);margin:0 auto 14px;aspect-ratio:1;border-radius:50%;border:2px solid var(--ink);background:var(--peach);display:grid;place-items:center}
+.thinkers .ph svg{width:60%;height:60%;color:var(--g)}
+.thinkers b{display:block;font:500 1.3rem var(--serif)}.thinkers span{font-size:.94rem;color:var(--mut)}
+@media(max-width:700px){.thinkers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stagebar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:34px}
+.stagebar button{text-align:left;border:2px solid var(--ink);background:var(--paper);border-radius:16px;padding:14px 16px;cursor:pointer;font:inherit;color:var(--ink);display:grid;grid-template-columns:44px 1fr;gap:4px 12px;align-items:center}
+.stagebar button svg{grid-row:span 2;width:44px;height:52px;color:var(--g)}
+.stagebar button b{font:500 1.3rem var(--serif)}.stagebar button span{font-size:.85rem;color:var(--mut)}
+.stagebar button[aria-pressed=true]{background:var(--g);color:#fff;box-shadow:4px 4px 0 var(--ink)}.stagebar button[aria-pressed=true] span{color:#C9D3CA}.stagebar button[aria-pressed=true] svg{color:var(--peach)}
+@media(max-width:800px){.stagebar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* gallery */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.chips button{min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--ink);background:var(--paper);font:500 .94rem var(--sans);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--g);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.gal{columns:4 220px;column-gap:18px}
+.gal button{display:block;width:100%;margin:0 0 18px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid}
+.gal button:nth-child(3n) .ph{aspect-ratio:3/4}.gal button:nth-child(3n+1) .ph{aspect-ratio:1}.gal button:nth-child(3n+2) .ph{aspect-ratio:4/3}
+.gal button:nth-child(7n) .ph{border-radius:999px 999px 14px 14px;aspect-ratio:3/4}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(18,51,41,.95);display:grid;place-items:center;padding:24px}
+.lb[hidden]{display:none}
+.lb .box{width:min(960px,100%)}.lb .ph{aspect-ratio:3/2}
+.lb p{color:#fff;text-align:center;margin-top:12px;font:600 1.3rem var(--hand)}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--g);font-size:1.3rem;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .pv{left:14px;top:50%}.lb .nx{right:14px;top:50%}
+/* forms */
+.formcard{background:var(--paper);border:2px solid var(--ink);border-radius:22px;padding:clamp(22px,4vw,40px);box-shadow:8px 8px 0 var(--g)}
+form{display:grid;gap:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+.field{display:grid;gap:6px}
+label,.lbl{font-weight:500;font-size:.94rem}
+.req{color:var(--err)}
+input,select,textarea{font:16px var(--sans);color:var(--ink);background:#fff;border:1.5px solid #BDB6A2;border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--g);outline:none;box-shadow:0 0 0 3px rgba(25,63,51,.18)}
+.bad input,.bad textarea{border-color:var(--err)}
+.err{color:var(--err);font-size:.85rem}
+.gchips{display:flex;gap:8px;flex-wrap:wrap}
+.gchips label{position:relative}
+.gchips input{position:absolute;opacity:0;width:1px;height:1px}
+.gchips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:99px;border:1.5px solid #BDB6A2;cursor:pointer;background:#fff}
+.gchips input:checked+span{background:var(--g);color:#fff;border-color:var(--g)}
+.gchips input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.bad .gchips span{border-color:var(--err)}
+.hint{font-size:.86rem;color:var(--mut)}
+.ok{background:var(--sage);border:2px dashed var(--g);padding:24px;border-radius:16px}
+.ok[hidden]{display:none}
+.hp{position:absolute;left:-9999px}
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.info>div{background:var(--paper);border:2px dashed var(--g3);border-radius:16px;padding:20px}
+.info b{display:block;font:600 1.35rem/1 var(--hand);color:var(--rust);margin-bottom:6px}
+@media(max-width:800px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.info{grid-template-columns:minmax(0,1fr)}}
+.policy h2{font-size:1.7rem;margin:34px 0 10px}.policy p{max-width:70ch;color:var(--mut)}
+/* footer */
+footer.site{background:var(--g2) var(--grain);color:#D5DDD6;padding-block:40px 28px;position:relative;overflow:hidden}
+footer.site a{color:#D5DDD6;text-decoration:none}footer.site a:hover{color:#fff;text-decoration:underline}
+footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12;transform:rotate(-30deg)}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.4fr;gap:40px;position:relative}
+.foot h2{font:600 1.45rem/1 var(--hand);color:var(--peach);margin-bottom:14px;letter-spacing:0}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.legal{border-top:1.5px dashed rgba(255,255,255,.2);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.86rem;position:relative}
+@media(max-width:900px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.foot{grid-template-columns:minmax(0,1fr)}}
+.fab{position:fixed;right:20px;bottom:20px;z-index:50}
+.dock{display:none}
+@media(max-width:700px){.fab{display:none}.dock{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--cream);border-top:2px solid var(--ink);padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px))}
+ .dock a{min-height:46px;display:grid;place-items:center;border-radius:99px;background:var(--sage);color:var(--g);font-weight:500;text-decoration:none}.dock a.p{background:var(--rust);color:#fff}footer.site{padding-bottom:96px}}
+.route[hidden]{display:none}
+.rv{animation:up .7s ease both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rv,.grow,.badge,.marq .track{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="frond" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 190C60 130 110 70 190 20"/><path d="M40 162c-8-22-6-40 4-56M40 162c22 4 40 0 56-10M62 132c-6-24-2-42 10-58M62 132c24 2 42-4 58-16M86 102c-4-24 2-42 16-56M86 102c24 0 42-8 56-22M112 74c-2-20 4-34 16-46M112 74c20-2 34-10 46-22M140 48c0-14 6-24 14-32M140 48c14-2 24-8 32-16"/></g></symbol>
+  <symbol id="champa" viewBox="0 0 60 60"><g fill="currentColor"><ellipse cx="30" cy="14" rx="8" ry="14"/><ellipse cx="30" cy="14" rx="8" ry="14" transform="rotate(72 30 30)"/><ellipse cx="30" cy="14" rx="8" ry="14" transform="rotate(144 30 30)"/><ellipse cx="30" cy="14" rx="8" ry="14" transform="rotate(216 30 30)"/><ellipse cx="30" cy="14" rx="8" ry="14" transform="rotate(288 30 30)"/></g><circle cx="30" cy="30" r="6" fill="#E8B54A"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M4 20c2-8 7-12 16-16-1 10-6 15-16 16z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 20L14 10" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="squig" viewBox="0 0 200 12" preserveAspectRatio="none"><path d="M2 8c20-6 30 4 50-1s30-6 50 0 32 4 50-2 30-2 46 1" fill="none" stroke="#A55235" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="arrowh" viewBox="0 0 60 40"><path d="M4 6c10 18 26 26 48 26M40 22l12 10-14 6" fill="none" stroke="#A55235" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+  <!-- plants: seed to tree -->
+  <symbol id="p1" viewBox="0 0 120 200"><path d="M60 200V160" stroke="#C9D3CA" stroke-width="4" stroke-linecap="round"/><path d="M60 168c-20 2-30-8-32-22 18-2 30 6 32 22zM60 160c16-2 26-12 26-26-16 0-26 10-26 26z" fill="#EBD1B6"/></symbol>
+  <symbol id="p2" viewBox="0 0 120 200"><path d="M60 200V118" stroke="#C9D3CA" stroke-width="4.5" stroke-linecap="round"/><path d="M60 176c-22 0-34-12-34-28 20 0 32 10 34 28zM60 158c18-2 30-14 30-30-18 0-30 12-30 30zM60 132c-16-2-26-12-26-26 14 0 24 10 26 26zM60 122c12-4 18-14 16-26-12 2-18 12-16 26z" fill="#EBD1B6"/></symbol>
+  <symbol id="p3" viewBox="0 0 120 200"><path d="M60 200V74M60 140l-26-24M60 112l24-22" stroke="#C9D3CA" stroke-width="5" stroke-linecap="round" fill="none"/><g fill="#EBD1B6"><ellipse cx="28" cy="108" rx="16" ry="10" transform="rotate(-30 28 108)"/><ellipse cx="90" cy="84" rx="16" ry="10" transform="rotate(30 90 84)"/><ellipse cx="44" cy="80" rx="14" ry="9" transform="rotate(-50 44 80)"/><ellipse cx="74" cy="60" rx="14" ry="9" transform="rotate(40 74 60)"/><ellipse cx="60" cy="58" rx="9" ry="16"/><ellipse cx="38" cy="136" rx="14" ry="8" transform="rotate(-20 38 136)"/></g></symbol>
+  <symbol id="p4" viewBox="0 0 120 200"><path d="M54 200c4-30 2-60 6-96M62 150c10-10 18-24 20-40M58 130c-10-8-20-20-22-34" stroke="#C9D3CA" stroke-width="7" stroke-linecap="round" fill="none"/><g fill="#EBD1B6"><circle cx="60" cy="58" r="34"/><circle cx="30" cy="84" r="24"/><circle cx="92" cy="86" r="24"/><circle cx="44" cy="40" r="22"/><circle cx="80" cy="36" r="22"/></g><g fill="#A55235"><circle cx="50" cy="60" r="4"/><circle cx="78" cy="70" r="4"/><circle cx="34" cy="88" r="4"/><circle cx="64" cy="34" r="4"/><circle cx="94" cy="92" r="4"/></g></symbol>
+  <!-- icons -->
+  <symbol id="i-play" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 38h32"/><path d="M12 38V26l8-8 8 8v12"/><path d="M28 30h10v8"/><circle cx="36" cy="14" r="5"/></g></symbol>
+  <symbol id="i-blend" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="20" r="10"/><circle cx="30" cy="20" r="10"/><circle cx="24" cy="30" r="10"/></g></symbol>
+  <symbol id="i-mind" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M24 6a14 14 0 0 0-8 25.5V36h16v-4.5A14 14 0 0 0 24 6z"/><path d="M19 42h10M24 14v8l5 4"/></g></symbol>
+  <symbol id="i-small" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><circle cx="34" cy="20" r="4.5"/><path d="M5 40c0-6 5-12 11-12s11 6 11 12M28 32c6 0 14 2 14 8"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 40S10 31 10 20a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 11-14 20-14 20z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-grad" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 18l20-10 20 10-20 10z"/><path d="M12 22v10c6 4 18 4 24 0V22M44 18v12"/></g></symbol>
+  <symbol id="i-explore" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="20" cy="20" r="12"/><path d="M29 29l12 12"/><path d="M14 18c1-4 4-6 8-6"/></g></symbol>
+  <symbol id="i-question" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h32v22H22l-10 8v-8H8z"/><path d="M20 17a4 4 0 1 1 6 3.4c-1.4.8-2 1.6-2 3.1"/><path d="M24 28v.2"/></g></symbol>
+  <symbol id="i-apply" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="8" y="30" width="12" height="10"/><rect x="20" y="30" width="12" height="10"/><rect x="14" y="20" width="12" height="10"/><path d="M34 40l6-16 4 2-6 14z"/></g></symbol>
+  <symbol id="i-book" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 10h14a4 4 0 0 1 4 4v26a3 3 0 0 0-3-3H6zM42 10H28a4 4 0 0 0-4 4v26a3 3 0 0 1 3-3h15z"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 26V12a3 3 0 0 1 6 0v12M20 22V8a3 3 0 0 1 6 0v14M26 22V10a3 3 0 0 1 6 0v14M32 22v-6a3 3 0 0 1 6 0v12c0 8-6 14-13 14s-11-4-14-9l-4-7a3 3 0 0 1 5-3l3 4"/></g></symbol>
+  <symbol id="i-sun" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="24" r="8"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M37 11l-4 4M15 33l-4 4"/></g></symbol>
+  <symbol id="i-dove" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 28c8 0 12-4 14-10 2 6 8 10 16 8l6-6-6-2c-6-8-16-8-22 0"/><path d="M14 30c2 6 8 10 16 10"/></g></symbol>
+ </defs>
+</svg>
+
+<div class="ann"><div class="wrap"><span class="hn">a little world of possibility</span><span>Admissions open, Toddler to Grade 4 · <a href="tel:+919764794124">+91 97647 94124</a></span></div></div>
+<header class="site"><div class="wrap bar">
+ <a class="brand" href="#home" aria-label="Shanti Niketan, home">
+  <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><path d="M5 44V22a18 18 0 0 1 36 0v22z" fill="#193F33"/><use href="#champa" x="12" y="13" width="22" height="22" color="#EBD1B6"/></svg>
+  <span><b>Shanti Niketan</b><small>Assagao, Goa · since 1999</small></span></a>
+ <nav class="main" id="nav" aria-label="Main">
+  <a href="#home">Home</a><a href="#about">About Us</a>
+  <div class="dd" id="dd"><button type="button" id="ddb" aria-expanded="false" aria-controls="ddm">Curriculum <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+   <div class="sub" id="ddm"><a href="#academics">Academics</a><a href="#co-curricular">Co-Curricular</a></div></div>
+  <a href="#admissions">Admissions</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contact Us</a>
+ </nav>
+ <div class="row"><a class="btn line hdr-cta hdr-visit" href="#contact">Book a visit</a><a class="btn rust hdr-cta" href="#enquire">Enquire now</a>
+ <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+
+<main id="main" tabindex="-1">
+<!-- HOME -->
+<div class="route" data-r="home">
+ <!-- 7:30 am · sunrise -->
+ <section class="dawn" data-time="7:30 am" data-act="Sunrise in Assagao">
+  <div class="sun" id="sun" aria-hidden="true"></div>
+  <svg class="kite" viewBox="0 0 120 220" aria-hidden="true"><path d="M60 4l34 40-34 46-34-46z" fill="#A55235" stroke="#1D2A25" stroke-width="2"/><path d="M60 4v86M26 44h68" stroke="#EBD1B6" stroke-width="2"/><path d="M60 90c-10 20 12 30 0 50s14 30 2 52" fill="none" stroke="#1D2A25" stroke-width="1.5"/><path d="M52 118l-8 6 10 2zM66 150l9 5-10 3zM56 182l-9 4 9 4z" fill="#E8B54A"/></svg>
+  <svg class="birds" viewBox="0 0 160 60" aria-hidden="true"><path d="M10 30q10-12 20 0q10-12 20 0M70 14q8-10 16 0q8-10 16 0M118 38q7-8 14 0q7-8 14 0" fill="none" stroke="#1D2A25" stroke-width="2" stroke-linecap="round"/></svg>
+  <div class="wrap dawn-grid"><div class="dawn-copy rv">
+   <span class="note">Good morning from Assagao, Goa</span>
+   <h1>Learning to think through <span class="squig">life.<svg aria-hidden="true"><use href="#squig"/></svg></span></h1>
+   <p class="lede">A small, caring school in Assagao where children learn through play, nature and real experiences, not pressure and ranks.</p>
+   <ul class="chips2"><li>18 months to Grade 4</li><li>Small, mixed-age classes</li><li>Cambridge-based curriculum</li><li>Trusted in Goa since 1999</li></ul>
+   <div class="row"><a class="btn line arrow" href="#finder">Find the right programme</a><a class="btn line" href="https://wa.me/919764794124" target="_blank" rel="noopener">WhatsApp us</a></div>
+  </div>
+  <div class="quick rv" id="quick"></div></div>
+  <svg class="scene" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="An illustration of the school among hills, coconut palms and a mango tree">
+   <path d="M0 170C200 100 380 130 560 150S900 90 1100 130 1440 120 1440 120V420H0z" fill="#D6E0CC"/>
+   <path d="M0 240C240 180 480 220 720 210S1200 170 1440 220V420H0z" fill="#A9C2A3"/>
+   <g transform="translate(150 70)"><path d="M40 220C46 150 30 80 52 20" fill="none" stroke="#6B4F3A" stroke-width="11" stroke-linecap="round"/><g fill="#2C5F4F"><ellipse cx="22" cy="18" rx="50" ry="10" transform="rotate(20 52 20)"/><ellipse cx="82" cy="18" rx="50" ry="10" transform="rotate(-20 52 20)"/><ellipse cx="52" cy="-4" rx="10" ry="34"/><ellipse cx="18" cy="38" rx="44" ry="9" transform="rotate(45 52 20)"/><ellipse cx="86" cy="38" rx="44" ry="9" transform="rotate(-45 52 20)"/></g><circle cx="46" cy="30" r="6" fill="#6B4F3A"/><circle cx="58" cy="32" r="6" fill="#6B4F3A"/></g>
+   <g transform="translate(1250 40) scale(1.15)"><path d="M40 230C30 160 60 90 50 20" fill="none" stroke="#6B4F3A" stroke-width="10" stroke-linecap="round"/><g fill="#24584A"><ellipse cx="20" cy="18" rx="48" ry="10" transform="rotate(25 50 20)"/><ellipse cx="80" cy="18" rx="48" ry="10" transform="rotate(-15 50 20)"/><ellipse cx="50" cy="-4" rx="10" ry="32"/><ellipse cx="16" cy="40" rx="42" ry="9" transform="rotate(50 50 20)"/><ellipse cx="84" cy="40" rx="42" ry="9" transform="rotate(-45 50 20)"/></g></g>
+   <g><rect x="470" y="250" width="22" height="100" fill="#6B4F3A"/><circle cx="480" cy="215" r="62" fill="#2C5F4F"/><circle cx="430" cy="245" r="42" fill="#24584A"/><circle cx="532" cy="242" r="44" fill="#24584A"/><g fill="#E8B54A"><ellipse cx="452" cy="232" rx="6" ry="9"/><ellipse cx="505" cy="210" rx="6" ry="9"/><ellipse cx="530" cy="255" rx="6" ry="9"/><ellipse cx="470" cy="180" rx="6" ry="9"/></g></g>
+   <g stroke="#1D2A25" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="600" y="240" width="420" height="120" fill="#F3E6CF"/>
+    <path d="M578 246L810 168 1042 246z" fill="#A55235"/>
+    <path d="M630 236l20-7M700 213l20-7M780 190l20-6M860 196l20 6M940 222l20 7" stroke="#EBD1B6" stroke-width="3"/>
+    <path d="M650 330v-48a24 24 0 0 1 48 0v48zM730 330v-48a24 24 0 0 1 48 0v48zM842 330v-48a24 24 0 0 1 48 0v48zM922 330v-48a24 24 0 0 1 48 0v48z" fill="#193F33"/>
+    <path d="M788 360v-68a22 22 0 0 1 44 0v68z" fill="#E8B54A"/>
+    <rect x="600" y="346" width="420" height="14" fill="#EBD1B6"/>
+   </g>
+   <path d="M0 380C300 340 600 395 900 365S1300 345 1440 372V420H0z" fill="#193F33"/>
+   <path d="M760 420C772 396 800 378 806 360H814C822 380 858 400 884 420z" fill="#EBD1B6"/>
+   <g color="#F7F4EB"><use href="#champa" x="330" y="378" width="22" height="22"/><use href="#champa" x="1060" y="372" width="18" height="18"/><use href="#champa" x="1180" y="386" width="24" height="24"/><use href="#champa" x="90" y="390" width="18" height="18"/></g>
+  </svg>
+ </section>
+<div class="glance"><div class="wrap"><div><b>Ages</b>18 months to Grade 4</div><div><b>Curriculum</b>Cambridge-based, play-led</div><div><b>Classes</b>Small and mixed-age</div><div><b>Campus</b>Socol Vaddo, Assagao</div><a class="btn rust arrow" href="#admissions">Admissions open</a></div></div>
+ <div class="marq" aria-hidden="true"><div class="track" id="marq"></div></div>
+
+
+ <!-- name -->
+ <section class="sec" style="padding-bottom:0"><div class="wrap">
+  <div class="namecard">
+   <div class="nm-word"><span class="note">What's in a name?</span><p class="big">Shanti Niketan</p><p class="pron">shaan-tee  ·  ni-kay-tun</p></div>
+   <div class="nm-parts"><div><b>shanti</b><span>peace</span></div><div class="plus">+</div><div><b>niketan</b><span>home, abode</span></div><div class="plus">=</div><div class="res"><b>an abode of peace</b><span>a calm home for learning</span></div></div>
+   <p class="nm-note">The name echoes Rabindranath Tagore's open-air school in Bengal, where children learned under the trees. In Assagao, we carry that idea forward: learning in harmony with nature, at a child's own pace.</p>
+  </div>
+ </div></section>
+
+ <!-- finder -->
+ <section class="sec" id="finder" style="padding-bottom:0"><div class="wrap">
+  <div class="finder">
+   <div><span class="note">For parents</span><h2 style="margin:8px 0 14px">Which programme is right for my <em>child?</em></h2><p class="lede">Enter your child's date of birth and we'll show the stage they would join.</p>
+    <div class="field" style="max-width:320px;margin-top:22px"><label for="dob">Child's date of birth</label><input type="date" id="dob" name="dob"></div></div>
+   <div class="fres" id="fres" aria-live="polite"><p class="mut">Your result will appear here.</p><div class="fstages" id="fstages"></div></div>
+  </div>
+ </div></section>
+ <!-- day header -->
+ <section class="sec" id="day" style="padding-bottom:0"><div class="wrap" style="text-align:center"><span class="note">A day at Shanti Niketan</span><h2 style="max-width:18ch;margin:8px auto 0">Come spend a day with us, from the gate to <em>goodbye</em>.</h2></div></section>
+
+ <!-- 8:30 gate -->
+ <section class="sec slot" data-time="8:30 am" data-act="The gate opens"><div class="wrap">
+  <div class="clock"><b>8:30</b><span>am · the gate opens</span></div>
+  <div class="split">
+   <div class="rv"><h2 style="margin-bottom:22px">It began in a little house in <em>Saligao.</em></h2>
+    <p class="lede" style="margin-bottom:16px">In 1999, Julia Matthew opened Shanti Niketan as an El Shaddai initiative, caring for children from economically vulnerable families and their communities.</p>
+    <p class="mut" style="margin-bottom:24px">Now at home in Socol Vaddo, Assagao, it is a non-formal learning space: no rush and no ranks, just children discovering how to think.</p>
+    <a class="tlink arrow" href="#about">Read our story&nbsp;</a></div>
+   <div class="collage rv" aria-label="Photos of school life">
+    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="58" fill="#F7F4EB" stroke="#1D2A25" stroke-width="2"/><text><textPath href="#circ">Shanti Niketan · since 1999 · Assagao ·</textPath></text><use href="#champa" x="42" y="42" width="36" height="36" color="#A55235"/></svg>
+    <span class="tape t1"></span>
+    <figure class="ph arch framed a" data-img="hero-bg" data-alt="Children learning together"></figure>
+    <figure class="ph circ framed b" data-img="about" data-alt="A Shanti Niketan classroom"></figure>
+    <figure class="ph arch framed c" data-img="about-who" data-alt="A child playing in the courtyard"></figure>
+    <span class="lbl note">every child, known by name<svg aria-hidden="true"><use href="#arrowh"/></svg></span>
+   </div></div>
+  <div class="stamps" id="stats"></div>
+ </div></section>
+
+ <!-- 9:00 circle -->
+ <section class="sec sage slot" data-time="9:00 am" data-act="Morning circle"><div class="wrap">
+  <div class="clock"><b>9:00</b><span>am · morning circle</span></div>
+  <div class="head" style="text-align:center;margin-inline:auto"><h2>Not a race. A journey of <em>becoming.</em></h2><p class="lede" style="margin-inline:auto">Every day starts sitting in a circle. Here's what families tell us they love about the school.</p></div>
+  <div class="ring" id="why"><div class="hub"><svg aria-hidden="true"><use href="#champa"/></svg><b>Six reasons families choose us</b></div></div>
+ </div></section>
+
+ <!-- 10:00 learning -->
+ <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g);background:var(--sage)" aria-hidden="true"><path d="M0 60V30c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v30z"/></svg>
+ <section class="sec dark slot" data-time="10:00 am" data-act="Learning blocks" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
+  <div class="clock"><b>10:00</b><span>am · learning blocks</span></div>
+  <div class="headrow"><div class="head" style="margin:0"><h2>Little steps. <em>Lasting</em> foundations.</h2><p class="lede">Four programmes, one path, from first sprout to strong roots.</p></div><a class="btn light" href="#academics">Explore academics</a></div>
+  <div class="path" id="progs"></div>
+ </div></section>
+ <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g);transform:scaleY(-1)" aria-hidden="true"><path d="M0 60V30c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v30z"/></svg>
+
+ <!-- 11:30 explore -->
+ <section class="sec slot" data-time="11:30 am" data-act="Explore, question, apply"><div class="wrap">
+  <div class="clock"><b>11:30</b><span>am · discovery time</span></div>
+  <div class="head" style="text-align:center;margin-inline:auto"><h2>Explore. Question. <em>Apply.</em></h2><p class="lede" style="margin-inline:auto">Every idea moves through three stages, so learning connects to a child's own life.</p></div>
+  <div class="eqa" id="eqa"></div>
+ </div></section>
+
+
+ <!-- different -->
+ <section class="sec sage" data-time="12:30 pm" data-act="Lunch and a little reflection"><div class="wrap">
+  <div class="clock"><b>12:30</b><span>pm · lunch, and a little reflection</span></div>
+  <div class="head"><h2>Why a day here feels <em>different</em></h2><p class="lede">The same school hours can be spent very differently. Here's how ours are spent.</p></div>
+  <div class="vs" id="vs"><div class="vs-h"><span>In many classrooms</span><span>At Shanti Niketan</span></div></div>
+ </div></section>
+
+ <!-- rooted -->
+ <section class="sec dark"><div class="wrap split">
+  <div><span class="note">Rooted in Goa since 1999</span><h2 style="margin:8px 0 20px">Of Goa, for Goa's <em>children</em></h2><p class="lede" style="margin-bottom:28px">Shanti Niketan isn't new to Goa. It grew from El Shaddai's work with children and families across the state, and that heart still shapes every day.</p>
+   <div class="roots"><div><b>25+</b><span>years in North Goa, first in Saligao, now in Assagao</span></div><div><b>3,000+</b><span>students reached across Goa through El Shaddai</span></div><div><b>1999</b><span>founded to support children from vulnerable families</span></div></div></div>
+  <figure class="ph arch r34" data-img="g08" data-alt="Children and teachers together at Shanti Niketan" style="max-width:380px;width:100%;margin-left:auto;border:2px solid #0B2119;box-shadow:8px 8px 0 var(--rust)"></figure>
+ </div></section>
+ <!-- 1:00 play -->
+ <section class="sec peach slot" data-time="1:00 pm" data-act="Play under the trees" style="overflow:hidden"><div class="wrap">
+  <div class="clock"><b>1:00</b><span>pm · play under the trees</span></div>
+  <div class="headrow"><div class="head" style="margin:0"><h2>Room to play. Space to <em>become.</em></h2><p class="lede">Hover or tap a panel to step inside: sport, art, nature, stories and more.</p></div>
+   <a class="tlink arrow" href="#gallery">See the gallery&nbsp;</a></div>
+  <div class="panels" id="panels"></div>
+ </div></section>
+
+ <!-- 2:30 story -->
+ <section class="sec slot" data-time="2:30 pm" data-act="Story time"><div class="wrap">
+  <div class="clock"><b>2:30</b><span>pm · story time</span></div>
+  <div class="head"><h2>Led with <em>purpose</em></h2></div>
+  <div class="grid g2" style="gap:56px" id="voicesHome"></div>
+ </div></section>
+
+
+ <!-- how to join -->
+ <section class="sec"><div class="wrap">
+  <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Admissions made simple</span><h2>Joining takes three easy <em>steps</em></h2></div>
+  <div class="steps"><div><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg><h3>Enquire</h3><p>Fill in the short form or WhatsApp us. We reply within 24 hours.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-explore"/></svg><h3>Visit</h3><p>Walk through the classrooms and garden and meet the teachers.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>Join</h3><p>Complete the forms and we'll plan your child's first gentle days.</p></div></div>
+  <div class="row" style="justify-content:center;margin-top:36px"><a class="btn rust arrow" href="#enquire-home">Start with an enquiry</a><a class="btn line" href="tel:+919764794124">Call +91 97647 94124</a></div>
+  <div class="faq" style="max-width:820px;margin:64px auto 0">
+   <details><summary>What ages do you take?</summary><p>From 18 months (Toddler) through Nursery, Kindergarten and Junior Grades 1 to 4.</p></details>
+   <details><summary>Which curriculum do you follow?</summary><p>A Cambridge-based curriculum taught through play, activity and inquiry, with Montessori, Waldorf and Froebel ideas in the early years.</p></details>
+   <details><summary>How big are the classes?</summary><p>Classes are small and mixed-age, so teachers know every child well. Ask us for the exact numbers for your child's stage.</p></details>
+   <details><summary>Can we visit first?</summary><p>Yes. Enquire or call and we'll arrange a time that suits you, Monday to Saturday.</p></details>
+  </div>
+ </div></section>
+ <!-- 4:00 dusk -->
+ <section class="dusk slot" data-time="4:00 pm" data-act="Home time"><div class="wrap">
+  <div class="clock light"><b>4:00</b><span>pm · home time</span></div>
+  <div class="split" style="align-items:start">
+   <div><h2>Come, see where <em>curiosity</em> grows.</h2><p class="lede" style="margin:20px 0 28px">Tomorrow could be your child's first day. Tell us a little about them and we'll reply within 24 hours.</p>
+    <ul class="ticks"><li>Visit the classrooms and meet the teachers</li><li>Admissions open from Toddler to Grade 4</li><li>Call <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a>, Mon–Sat, 9 am–6 pm</li></ul></div>
+   <div class="formcard" id="homeForm"></div>
+  </div></div>
+  <svg class="moonhills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 20 480 60 720 50S1200 10 1440 60V120H0z" fill="#123329"/></svg>
+ </section>
+</div>
+
+<!-- ABOUT -->
+<div class="route" data-r="about" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
+  <div><p class="crumbs"><a href="#home">Home</a> / About Us</p><span class="note">About Us</span><h1 style="margin:8px 0 22px">A school with heart. A world of <em>possibility.</em></h1><p class="lede">A holistic education in a non-competitive, nurturing setting, where children learn without undue pressure.</p></div>
+  <figure class="ph arch framed r34" data-img="about-who" data-alt="A child playing skittles in the courtyard"></figure></div></section>
+ <section class="sec sage"><div class="wrap split">
+  <div><span class="note">Our story</span><h2 style="margin:8px 0 22px">Big ideas begin with a little <em>care</em></h2>
+   <p class="lede" style="margin-bottom:16px">Julia Matthew founded Shanti Niketan in 1999 in a small house in Saligao, caring for 20 children. The school later moved to Socol Vaddo, Assagao.</p>
+   <p class="mut">Today the work of El Shaddai reaches over 3,000 students across Goa, and Shanti Niketan remains a small school that knows every child.</p></div>
+  <div><p class="year">1999</p><span class="note">the year it all began</span></div>
+ </div></section>
+ <section class="sec dark"><div class="wrap grid g2" style="gap:56px">
+  <div><span class="note">Our mission</span><p style="font:400 clamp(1.6rem,2.8vw,2.3rem)/1.25 var(--serif);margin-top:10px">To work together towards excellence through critical thinking, problem-solving and creative learning.</p></div>
+  <div><span class="note">Our vision</span><p style="font:400 clamp(1.6rem,2.8vw,2.3rem)/1.25 var(--serif);margin-top:10px">Creative learning, quality education, achieving excellence.</p></div>
+ </div></section>
+ <section class="sec"><div class="wrap">
+  <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Our philosophy</span><h2>Less comparison. More <em>connection.</em></h2><p class="lede" style="margin-inline:auto">Inspired by four thinkers, we help children respect life, think independently and reflect on why they learn, not just what.</p></div>
+  <div class="thinkers" id="thinkers"></div>
+  <div class="notes" style="margin-top:64px" id="values"></div>
+ </div></section>
+ <section class="sec peach"><div class="wrap">
+  <div class="head"><span class="note">Leadership</span><h2>Led with <em>purpose</em></h2></div>
+  <div class="grid g2" style="gap:56px" id="leaders"></div>
+ </div></section>
+ <section class="sec"><div class="wrap split">
+  <div><span class="note">SNS Plus</span><h2 style="margin:8px 0 20px">Growing beyond the <em>here and now</em></h2><p class="lede">Through the SNS Plus programme, children can prepare for future educational pathways when they need it.</p></div>
+  <figure class="ph r43 framed" data-img="why-4" data-alt="Children working together on a project"></figure>
+ </div></section>
+</div>
+
+<!-- ACADEMICS -->
+<div class="route" data-r="academics" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Curriculum / Academics</p>
+  <div class="subnav"><a href="#academics" class="on">Academics</a><a href="#co-curricular">Co-Curricular</a></div>
+  <div class="split"><div><span class="note">Academics</span><h1 style="margin:8px 0 22px">Big questions. Brighter <em>beginnings.</em></h1><p class="lede">A Cambridge-based curriculum that builds knowledge, confidence, creativity and values, starting in the Early Years, with ongoing teacher training.</p></div>
+  <figure class="ph arch framed r34" data-img="acad-why" data-alt="Children in a hands-on lesson"></figure></div></div></section>
+ <section class="sec sage"><div class="wrap">
+  <div class="head"><span class="note">Our teaching</span><h2>Active minds. <em>Meaningful</em> learning.</h2><p class="lede">Classwork, homework and regular assessments follow a "Checking for Understanding" approach, so children apply what they learn instead of memorising it.</p></div>
+  <div class="notes" id="approaches"></div>
+ </div></section>
+ <section class="sec" id="stages"><div class="wrap">
+  <div class="head"><span class="note">Programmes</span><h2>A sense of wonder, from the <em>very start</em></h2></div>
+  <div class="stagebar" id="stagebar" role="group" aria-label="Choose a programme"></div>
+  <div id="stagepanel" aria-live="polite"></div>
+ </div></section>
+ <section class="sec dark"><div class="wrap split">
+  <div><span class="note">Beyond the classroom</span><h2 style="margin:8px 0 20px">There's more to learning than the <em>lesson.</em></h2><p class="lede" style="margin-bottom:24px">Children are encouraged to explore their talents, interests and creativity.</p>
+   <ul class="ticks"><li>Confidence and creativity</li><li>Critical thinking</li><li>Leadership</li><li>Life skills in daily learning</li></ul></div>
+  <figure class="ph arch r34" data-img="acad-motivate" data-alt="A child presenting to classmates" style="max-width:380px;width:100%;margin-left:auto;border:2px solid #0B2119"></figure>
+ </div></section>
+</div>
+
+<!-- CO-CURRICULAR -->
+<div class="route" data-r="co-curricular" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Curriculum / Co-Curricular</p>
+  <div class="subnav"><a href="#academics">Academics</a><a href="#co-curricular" class="on">Co-Curricular</a></div>
+  <div class="split"><div><span class="note">Co-Curricular</span><h1 style="margin:8px 0 22px">Room to play. Space to <em>become.</em></h1><p class="lede">Learning goes beyond books and classrooms. Sport and activities help children become confident, responsible and well-rounded.</p></div>
+  <figure class="ph arch framed r34" data-img="cocurric-sports" data-alt="Children playing sport"></figure></div></div></section>
+ <section class="sec sage"><div class="wrap split">
+  <div><span class="note">Sport</span><h2 style="margin:8px 0 20px">Skills for the game. Lessons for <em>life.</em></h2><p class="lede" style="margin-bottom:18px">Sport teaches teamwork, discipline, leadership and perseverance. Children learn to support each other and give their best.</p><p class="mut">Every child takes part and builds healthy habits, through on-campus activities and inter-school matches.</p></div>
+  <div class="grid" style="gap:18px"><div class="card2"><h3>Together, not alone</h3><p>Teamwork and support, on and off the field.</p></div><div class="card2"><h3>Practice over perfection</h3><p>Discipline and perseverance grow with every try.</p></div><div class="card2"><h3>Confidence through doing</h3><p>Leadership and a positive attitude, built by taking part.</p></div></div>
+ </div></section>
+ <section class="sec"><div class="wrap">
+  <div class="head"><span class="note">Activities</span><h2>Expression takes many <em>forms</em></h2></div>
+  <div class="grid g3" id="acts"></div>
+ </div></section>
+</div>
+
+<!-- ADMISSIONS -->
+<div class="route" data-r="admissions" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Admissions</p><span class="note">Admissions</span><h1 style="margin:8px 0 22px;max-width:16ch">Their next chapter starts with a <em>hello.</em></h1><p class="lede" style="margin-bottom:36px">Children join from 18 months through Grade 4. Choose a stage, tell us about your child, and we will reply within 24 hours.</p>
+  <div class="stagebar" id="admbar" role="group" aria-label="Choose a stage"></div></div></section>
+ <section class="sec sage" id="enquire"><div class="wrap split" style="align-items:start">
+  <div><span class="note">Let's get to know you</span><h2 style="margin:8px 0 20px">Every child's story is <em>different.</em></h2><p class="lede" style="margin-bottom:30px">Share a few details and our admissions team will call you back, answer your questions and arrange a visit.</p>
+   <ol class="ticks" style="margin-bottom:30px"><li><span><b>Enquire.</b> Send the form or call us.</span></li><li><span><b>Visit.</b> See the classrooms and meet the teachers.</span></li><li><span><b>Join.</b> Complete the paperwork and plan the first days.</span></li></ol>
+   <p class="note">a reply within 24 hours</p><p class="mut">Prefer to talk? Call <a href="tel:+919764794124">+91 97647 94124</a>, Monday to Saturday, 9 am to 6 pm.</p></div>
+  <div class="formcard" id="admForm"></div>
+ </div></section>
+
+ <section class="sec"><div class="wrap split" style="align-items:start">
+  <div><span class="note">Questions parents ask</span><h2 style="margin-top:8px">Good to <em>know</em></h2><p class="lede" style="margin-top:18px">Can't find your answer? Call us on <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a>.</p></div>
+  <div class="faq">
+   <details><summary>What ages do you take?</summary><p>Children from 18 months (Toddler) through Nursery, Kindergarten and Junior Grades 1 to 4.</p></details>
+   <details><summary>Which curriculum do you follow?</summary><p>A Cambridge-based curriculum taught through play, activity and inquiry, with Montessori, Waldorf and Froebel ideas in the early years.</p></details>
+   <details><summary>Can we visit before applying?</summary><p>Yes. Send an enquiry or call, and we will arrange a time for you to see the classrooms and meet the teachers.</p></details>
+   <details><summary>How soon will you reply?</summary><p>Within 24 hours, Monday to Saturday.</p></details>
+   <details><summary>When are the school hours?</summary><p>The office is open Monday to Saturday, 9 am to 6 pm. We will share class timings for your child's stage when you visit.</p></details>
+  </div></div></section>
+</div>
+
+<!-- GALLERY -->
+<div class="route" data-r="gallery" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Gallery</p><span class="note">Gallery</span><h1 style="margin:8px 0 22px">Glimpses of our <em>campus.</em></h1><p class="lede">Everyday moments of learning, making, playing and growing together. Select a photo to enlarge it.</p></div></section>
+ <section class="sec" style="padding-top:0"><div class="wrap"><div class="chips" id="chips" role="group" aria-label="Filter photos"></div><div class="gal" id="gal"></div></div></section>
+</div>
+
+<!-- CAREERS -->
+<div class="route" data-r="careers" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
+  <div><p class="crumbs"><a href="#home">Home</a> / Careers</p><span class="note">Careers</span><h1 style="margin:8px 0 22px">A place to grow alongside young <em>minds.</em></h1><p class="lede">We look for enthusiastic, dedicated educators with relevant experience, strong communication skills and a desire to inspire.</p></div>
+  <figure class="ph arch framed r34" data-img="g14" data-alt="A teacher with children"></figure></div></section>
+ <section class="sec sage"><div class="wrap">
+  <div class="head"><span class="note">Life at Shanti Niketan</span><h2>Good teaching begins with <em>belonging</em></h2></div>
+  <div class="notes"><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>A child-centred purpose</h3><p>Quality teaching and learning, with every child at the centre.</p></div><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><h3>Keep learning, too</h3><p>Continuous learning, training and professional development.</p></div><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><h3>A community of care</h3><p>A nurturing team that grows together.</p></div></div>
+ </div></section>
+ <section class="sec"><div class="wrap">
+  <div class="head"><span class="note">Current vacancies</span><h2>Current <em>opportunities</em></h2></div>
+  <div class="grid g2" id="jobs"></div>
+  <div class="grid g3" style="margin-top:48px"><div><h3 style="margin-bottom:6px">Early Years</h3><p class="mut">EY Coordinator, Teachers</p></div><div><h3 style="margin-bottom:6px">Primary</h3><p class="mut">English, Hindi, Mathematics, Science, Global Perspectives</p></div><div><h3 style="margin-bottom:6px">Library</h3><p class="mut">Library in-charge</p></div></div>
+  <p class="mut" style="margin-top:24px">Minimum qualification for teachers: trained graduate; a B.Ed. is an added advantage. Pay is attractive and matched to qualifications and experience. We welcome applications from all qualified candidates.</p>
+ </div></section>
+ <section class="sec dark" id="apply"><div class="wrap split">
+  <div><span class="note">Apply</span><h2 style="margin-top:8px">We'd love to hear from <em>you.</em></h2><p class="lede" style="margin-top:18px">Send your CV with a recent photograph.</p></div>
+  <div style="display:grid;gap:14px"><p style="font:500 clamp(1.5rem,3vw,2rem) var(--serif)"><a href="mailto:hr@childrescue.net">hr@childrescue.net</a></p><p>WhatsApp: <a href="https://wa.me/917499194011" target="_blank" rel="noopener">+91 74991 94011</a></p></div>
+ </div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="route" data-r="contact" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Contact Us</p><span class="note">Contact Us</span><h1 style="margin:8px 0 22px">Get in touch. We're here to <em>listen.</em></h1><p class="lede" style="margin-bottom:36px">A question about admissions, a visit or something else? Call, write or drop by.</p>
+  <div class="info"><div><b>Visit</b>Socol Vaddo, Assagao, Goa 403507</div><div><b>Call</b><a href="tel:+919764794124">+91 97647 94124</a></div><div><b>Email</b><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a></div><div><b>Hours</b>Mon–Sat, 9 am–6 pm</div></div></div></section>
+ <section class="sec sage"><div class="wrap split" style="align-items:start">
+  <div class="formcard" id="msgForm"></div>
+  <div style="display:grid;gap:24px"><figure class="ph arch framed r34" data-img="g10" data-alt="The Shanti Niketan campus" style="max-width:340px;width:100%"></figure>
+   <div><h3 style="margin-bottom:8px">A little closer to our <em>world</em></h3><p class="mut" style="margin-bottom:18px">Shanti Niketan, Socol Vaddo, Assagao, Goa 403507</p>
+    <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shanti+Niketan+School+Socol+Vaddo+Assagao+Goa" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="https://wa.me/919764794124" target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+ </div></section>
+</div>
+
+<!-- PRIVACY -->
+<div class="route" data-r="privacy" hidden>
+ <section class="pagehead"><div class="wrap"><p class="crumbs"><a href="#home">Home</a> / Privacy policy</p><h1>Privacy policy</h1><p class="lede" style="margin-top:16px">Draft for the school to review before publishing.</p></div></section>
+ <section class="sec" style="padding-top:0"><div class="wrap policy">
+  <h2>What we collect</h2><p>When you send an enquiry or message, we collect the details you type: names, phone, email, your child's name, age and grade, and your message.</p>
+  <h2>Why we collect it</h2><p>Only to reply to you, arrange a visit and run the admissions process. We do not sell or share your details for marketing.</p>
+  <h2>Photographs of children</h2><p>We publish photographs of children only with written consent from a parent or guardian, and we do not name children in captions.</p>
+  <h2>Your choices</h2><p>To see, correct or delete your details, write to shantiniketan@childrescue.net or call +91 97647 94124.</p>
+ </div></section>
+</div>
+</main>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g2)" aria-hidden="true"><path d="M0 60V34c180-34 360-34 540-8s360 30 540 4 270-20 360-10v40z"/></svg>
+<footer class="site"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <div class="foot">
+  <div style="display:grid;gap:14px;align-content:start"><b style="font:500 2rem var(--serif);color:#fff;font-variation-settings:'SOFT' 100">Shanti Niketan</b><p style="max-width:34ch">Learning to think through life. A school by <a href="https://childrescue.net/" target="_blank" rel="noopener" style="text-decoration:underline">El Shaddai</a>, nurturing children in Assagao since 1999.</p></div>
+  <div><h2>Explore</h2><ul><li><a href="#about">About Us</a></li><li><a href="#academics">Academics</a></li><li><a href="#co-curricular">Co-Curricular</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+  <div><h2>Join us</h2><ul><li><a href="#admissions">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#privacy">Privacy policy</a></li></ul></div>
+  <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a><br>Mon–Sat, 9 am–6 pm</p></div>
+ </div>
+ <div class="legal"><span>© 2026 Shanti Niketan. An El Shaddai Charitable Trust initiative.</span><a href="#privacy">Privacy policy</a></div>
+</div></footer>
+<div class="dial" id="dial" hidden aria-hidden="true"><svg viewBox="0 0 54 32"><path d="M4 30a23 23 0 0 1 46 0" fill="none" stroke="#D8D3C2" stroke-width="2" stroke-dasharray="3 3"/><circle id="dsun" cx="4" cy="30" r="6" fill="#E8B54A" stroke="#1D2A25" stroke-width="1.5"/></svg><div><b id="dtime">7:30 am</b><span id="dact">Sunrise</span></div></div>
+<a class="btn rust fab" href="#enquire">Enquire now</a>
+<nav class="dock" aria-label="Quick actions"><a href="tel:+919764794124">Call</a><a href="https://wa.me/919764794124" target="_blank" rel="noopener">WhatsApp</a><a class="p" href="#enquire">Enquire</a></nav>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><button class="pv" id="lbp" type="button" aria-label="Previous photo">&#8592;</button><button class="nx" id="lbn" type="button" aria-label="Next photo">&#8594;</button><div class="box"><div id="lbpic"></div><p id="lbcap"></p></div></div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Preschool","name":"Shanti Niketan School","alternateName":"Shanti Niketan Centre for Learning","foundingDate":"1999","address":{"@type":"PostalAddress","streetAddress":"Socol Vaddo","addressLocality":"Assagao","addressRegion":"Goa","postalCode":"403507","addressCountry":"IN"},"telephone":"+919764794124","email":"shantiniketan@childrescue.net","openingHours":"Mo-Sa 09:00-18:00","parentOrganization":{"@type":"NGO","name":"El Shaddai Charitable Trust","url":"https://childrescue.net/"}}</script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const U='https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ph=(k,alt,cls='r43')=>`<figure class="ph ${cls}" data-img="${k}" data-alt="${esc(alt)}"></figure>`;
+const use=(id,cls='ic')=>`<svg class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`;
+function photos(root=document){$$('figure.ph[data-img]:not([data-done])',root).forEach(f=>{f.dataset.done=1;
+ const fb=document.createElement('span');fb.className='fb';fb.innerHTML='<svg aria-hidden="true"><use href="#cam"/></svg>';fb.append(document.createTextNode(f.dataset.alt));f.prepend(fb);
+ const im=new Image();im.alt=f.dataset.alt;im.loading='lazy';im.decoding='async';im.addEventListener('error',()=>f.classList.add('nf'));im.src=U+f.dataset.img+'.webp';f.prepend(im);});}
+
+const MARQ=['Play','Wonder','Kindness','Nature','Curiosity','Belonging','Courage','Joy'];
+const STATS=[['25+','years of nurturing'],['1000+','happy students'],['20+','caring team members'],['18 mo','to Grade 4']];
+const WHY=[['i-play','Learning through play','Play, creativity, storytelling and hands-on exploration.'],['i-blend','A blended curriculum','Montessori, Waldorf and Froebel ideas with modern early-learning approaches.'],['i-mind','Thinking for themselves','Independent thinking and life skills, every day.'],['i-small','Known as an individual','Small, focused classes for individual attention.'],['i-heart','Growing with kindness','Empathy, good habits and respectful behaviour.'],['i-grad','Experienced educators','Trained teachers who keep learning together.']];
+const STAGES=[
+ {id:'toddler',p:'p1',n:'Toddler',age:'From 18 months',ad:'acad-toddler',t:'Play-based early stimulation',d:'Consistent early childhood stimulation through play. Trained educators support each toddler\'s social and emotional growth through time with other children.',pts:['Sensory stimulation','Gross and fine motor skills','Practical life skills','Language, storytelling and rhymes','Art and dance']},
+ {id:'nursery',p:'p2',n:'Nursery',age:'3–4 years',ad:'acad-nursery',t:'Making the most of the early years',d:'A multifaceted approach during a period of rapid brain development, when children have enormous potential to learn.',pts:['Early language and number play','Hands-on exploration','Creative expression','Group play and routines']},
+ {id:'kg',p:'p3',n:'Kindergarten',age:'4–6 years',ad:'acad-kg',t:'Independence, curiosity and values',d:'Mixed-age classrooms and weekly field trips build peer learning, responsibility and real-world skills, so children are never pushed and always enthusiastic.',pts:['Independence and self-management','An inquiry mindset','Good habits, empathy and helpfulness','Choice in their own learning','Social skills for lasting friendships']},
+ {id:'junior',p:'p4',n:'Junior',age:'Grades 1–4',ad:'g12',t:'Junior years. Expanding horizons.',d:'A Cambridge-based primary curriculum taught through activity, inquiry and themes, with a "Checking for Understanding" approach to assessment.',pts:['English, Hindi, Mathematics and Science','Global Perspectives','Projects and presentations','Personalised support']}];
+const EQA=[['i-explore','Explore','Children meet an idea through objects, stories and play.'],['i-question','Question','Teachers welcome open questions, and children\'s own.'],['i-apply','Apply','Children use what they learn in real, hands-on tasks.']];
+const LEAD=[{k:'team-julia',n:'Julia Matthew',r:'Founder, Shanti Niketan · Managing Director, El Shaddai Charitable Trust',q:'Every child should learn at their own pace, in a place where they feel safe and valued.',b:'Founded the school to support children who are homeless, orphaned or from underprivileged backgrounds, with a play-way, experiential curriculum that groups children by ability rather than age. Garshom International Award, 2020.'},
+ {k:'team-jenifer',n:'Jenifer Lobo',r:'Head Teacher · Management team',q:'Our children grow when our teachers grow with them.',b:'Joined in 2004 as a pre-primary teacher, taught higher classes over time and became Head Teacher in 2011. IIHM Teachers\' Day Award, 2023.'}];
+const THINK=[['i-mind','Bertrand Russell','Independent, questioning minds'],['i-sun','Rabindranath Tagore','Learning in harmony with nature'],['i-hand','Mahatma Gandhi','Head, heart and hands together'],['i-dove','Paulo Freire','Learning connected to life']];
+const VALUES=[['i-sun','Non-competitive','Children learn for the joy of it, at their own pace.'],['i-heart','Nurturing','Emotional connection comes first.'],['i-small','Inclusive','Every child feels heard and valued.']];
+const APPROACH=[['i-hand','Activity-based','Learning by doing, every single day.'],['i-explore','Inquiry and themes','Connected units driven by children\'s questions.'],['i-small','Personalised','Each child supported at their own pace.']];
+const ACTS=[['why-1','Art and expression','Painting, colour and making with hands.'],['why-2','Dance and storytelling','Movement, rhythm and stories told together.'],['why-5','Nature and discovery','Time outdoors, watching things grow.']];
+const CATS=['All moments','Learning & discovery','Creative expression','Play & togetherness','Our campus'];
+const GAL=Array.from({length:22},(_,i)=>{const n=String(i+1).padStart(2,'0');return['g'+n,'A day at Shanti Niketan',CATS[1+i%4]];});
+const CAPS=['muddy hands, happy hearts','story time!','our garden','building tall','friends forever','paint everywhere','run, run, run','quiet reading'];
+const JOBS=[['Homeroom Teachers, Grades 1–4','English, Mathematics and Science. Minimum: graduate; trained graduate with a B.Ed. preferred.'],['Librarian, Early Years and Primary','Well-read in children\'s literature. Preferably a graduate.']];
+
+const m=MARQ.map(w=>`<span>${w}<svg aria-hidden="true"><use href="#champa"/></svg></span>`).join('');$('#marq').innerHTML=m+m;
+$('#stats').innerHTML=STATS.map(s=>`<div class="stamp"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+const pn=w=>`<div class="pn"><span class="pin"></span>${use(w[0])}<h3>${w[1]}</h3><p>${w[2]}</p></div>`;
+$('#why').insertAdjacentHTML('beforeend',WHY.map((w,i)=>pn(w).replace('class="pn"',`class="pn" style="--a:${i*60}deg"`)).join(''));$('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROACH.map(pn).join('');
+$('#progs').insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
+$('#eqa').innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
+const voice=l=>`<figure class="voice" style="margin:0">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><blockquote>“${l.q}”</blockquote><b>${l.n}</b><p class="mut" style="font-size:.94rem">${l.r}</p></div></figure>`;
+$('#voicesHome').innerHTML=LEAD.map(voice).join('');
+$('#leaders').innerHTML=LEAD.map(l=>`<figure class="voice" style="margin:0;align-items:start">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><h3 style="margin-bottom:4px">${l.n}</h3><p class="mut" style="font-size:.94rem;margin-bottom:14px">${l.r}</p><p>${l.b}</p></div></figure>`).join('');
+$('#thinkers').innerHTML=THINK.map(t=>`<div><div class="ph">${use(t[0],'')}</div><b>${t[1]}</b><span>${t[2]}</span></div>`).join('');
+$('#acts').innerHTML=ACTS.map((a,i)=>`<article class="card2" style="padding:14px">${ph(a[0],a[1],i==1?'arch r34':'r34')}<div style="padding:8px 8px 4px"><h3 style="margin-bottom:6px">${a[1]}</h3><p>${a[2]}</p></div></article>`).join('');
+const VS=[['Same-age classes moving at one speed','Mixed-age groups, by ability rather than age'],['Ranks, marks and comparison','A non-competitive space: each child at their own pace'],['Memorising for the test','"Checking for Understanding": applying what they learn'],['Most of the day at a desk','Play, gardens and weekly field trips'],['One teacher, many faces','Small classes where every child is known by name']];
+$('#vs').insertAdjacentHTML('beforeend',VS.map(v=>`<div class="vs-r"><div>${v[0]}</div><div><span>${v[1]}</span></div></div>`).join(''));
+const PANELS=[['cocurric-sports','Sport','Teamwork, discipline and perseverance, on campus and in inter-school matches.','#co-curricular'],['why-1','Art and expression','Painting, colour and making with hands.','#co-curricular'],['why-5','Nature','Gardens, trees and weekly field trips around Assagao.','#academics'],['why-2','Dance and stories','Movement, rhythm and stories told together.','#co-curricular'],['acad-why','Discovery','Hands-on, theme-based learning driven by questions.','#academics']];
+$('#panels').innerHTML=PANELS.map((x,i)=>`<a class="panel${i==0?' on':''}" href="${x[3]}">${ph(x[0],x[1],'')}<span class="vt">${x[1]}</span><span class="cap"><b>${x[1]}</b><span>${x[2]}</span><span class="go arrow">Explore&nbsp;</span></span></a>`).join('');
+$$('#panels .panel').forEach(pn=>{const on=()=>$$('#panels .panel').forEach(x=>x.classList.toggle('on',x==pn));pn.addEventListener('mouseenter',on);pn.addEventListener('focus',on);});
+$('#jobs').innerHTML=JOBS.map(j=>`<div class="card2"><span class="age">Current vacancy</span><h3>${j[0]}</h3><p>${j[1]}</p><a class="btn line" href="#apply" style="justify-self:start">Apply for this role</a></div>`).join('');
+
+/* stage selectors */
+const bar=(el,on)=>{el.innerHTML=STAGES.map(s=>`<button type="button" data-s="${s.id}" aria-pressed="false"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#${s.p}"/></svg><b>${s.n}</b><span>${s.age}</span></button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(b)on(b.dataset.s);});};
+function showStage(id){const s=STAGES.find(x=>x.id==id)||STAGES[0];$$('#stagebar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==s.id));
+ $('#stagepanel').innerHTML=`<div class="split rv" style="align-items:center"><div><span class="age" style="margin-bottom:14px">${s.age}</span><h3 style="font-size:clamp(1.9rem,3.2vw,2.7rem);margin:12px 0 16px">${s.t}</h3><p class="lede" style="margin-bottom:24px">${s.d}</p><ul class="ticks" style="margin-bottom:30px">${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="btn rust arrow" href="#admissions" data-grade="${s.id}">Enquire for ${s.n}</a></div>${ph(s.ad,'Children in the '+s.n+' programme','arch framed r34" style="max-width:380px;width:100%;margin-left:auto')}</div>`;photos($('#stagepanel'));}
+bar($('#stagebar'),showStage);showStage('toddler');
+bar($('#admbar'),id=>{pickGrade(id);$('#enquire').scrollIntoView({behavior:'smooth'});});
+
+/* gallery + lightbox */
+let shown=GAL,idx=0,opener=null;
+$('#chips').innerHTML=CATS.map((c,i)=>`<button type="button" aria-pressed="${i==0}" data-c="${c}">${c}</button>`).join('');
+function drawGal(c){shown=c==CATS[0]?GAL:GAL.filter(g=>g[2]==c);$('#gal').innerHTML=shown.map((g,i)=>`<button type="button" data-i="${i}" aria-label="Enlarge photo ${i+1}">${ph(g[0],g[1],'')}</button>`).join('');photos($('#gal'));}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#chips button').forEach(x=>x.setAttribute('aria-pressed',x==b));drawGal(b.dataset.c);});
+drawGal(CATS[0]);
+const lb=$('#lb');
+function lbShow(i){idx=(i+shown.length)%shown.length;$('#lbpic').innerHTML=ph(shown[idx][0],shown[idx][1],'');photos($('#lbpic'));$('#lbcap').textContent=(idx+1)+' of '+shown.length;}
+$('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;opener=b;lb.hidden=false;document.body.style.overflow='hidden';lbShow(+b.dataset.i);$('#lbx').focus();});
+const lbClose=()=>{lb.hidden=true;document.body.style.overflow='';opener&&opener.focus();};
+$('#lbx').addEventListener('click',lbClose);$('#lbp').addEventListener('click',()=>lbShow(idx-1));$('#lbn').addEventListener('click',()=>lbShow(idx+1));
+lb.addEventListener('click',e=>{if(e.target==lb)lbClose();});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key=='Escape')lbClose();if(e.key=='ArrowRight')lbShow(idx+1);if(e.key=='ArrowLeft')lbShow(idx-1);});
+
+/* forms */
+const GR=['Toddler','Nursery','Kindergarten','Grade 1','Grade 2','Grade 3','Grade 4'];
+const fld=(id,l,t,req,ex='')=>`<div class="field"><label for="${id}">${l}${req?' <span class="req" aria-hidden="true">*</span>':''}</label>${t=='textarea'?`<textarea id="${id}" name="${id}" ${req?'required':''}></textarea>`:`<input id="${id}" name="${id}" type="${t}" ${req?'required':''} ${ex}>`}<span class="err" id="${id}-e"></span></div>`;
+const enq=(p,title)=>`<h3 style="font-size:2rem;margin-bottom:4px">${title}</h3><p class="hint" style="margin-bottom:20px">Fields marked * are required.</p><form novalidate data-ok="Thank you! We have your enquiry and will reply within 24 hours.">
+ ${fld(p+'-parent',"Parent's name",'text',1,'autocomplete="name"')}<div class="two">${fld(p+'-phone','Phone','tel',1,'autocomplete="tel" inputmode="tel"')}${fld(p+'-email','Email','email',1,'autocomplete="email"')}</div>
+ <div class="two">${fld(p+'-child',"Child's name",'text',0)}${fld(p+'-age',"Child's age",'text',0,'placeholder="e.g. 2 years 6 months"')}</div>
+ <div class="field gfield"><span class="lbl" id="${p}-glbl">Admission grade <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="${p}-glbl">${GR.map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div>
+ <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+ <p class="hint">We use your details only to reply to this enquiry. See our <a href="#privacy">privacy policy</a>.</p><div><button class="btn rust" type="submit">Send enquiry</button></div></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
+$('#admForm').innerHTML=enq('a','Enquire about <em>admissions</em>');
+$('#homeForm').innerHTML=enq('h','Book a visit or <em>enquire</em>');
+$('#quick').innerHTML=`<span class="note">Admissions open</span><h2>Request a call back</h2><p class="hint" style="margin-bottom:14px">Three details, and we'll call you within 24 hours.</p><form novalidate data-ok="Thank you! We'll call you within 24 hours.">${fld('q-parent',"Parent's name",'text',1,'autocomplete="name"')}${fld('q-phone','Mobile number','tel',1,'autocomplete="tel" inputmode="tel"')}<div class="field gfield"><span class="lbl" id="q-glbl">Child's stage <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="q-glbl">${['Toddler','Nursery','Kindergarten','Grade 1–4'].map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div><div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="btn rust arrow" type="submit" style="width:100%">Call me back</button><p class="hint">Or WhatsApp <a href="https://wa.me/919764794124" target="_blank" rel="noopener" style="white-space:nowrap">+91 97647 94124</a></p></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
+const FST=[['toddler','Toddler'],['nursery','Nursery'],['kg','Kindergarten'],['junior','Junior']];
+const fres=$('#fres');
+function finder(){const v=$('#dob').value;if(!v)return;const [y,mo,d]=v.split('-').map(Number);const b=new Date(y,mo-1,d),t=new Date();
+ let m=(t.getFullYear()-b.getFullYear())*12+t.getMonth()-b.getMonth();if(t.getDate()<b.getDate())m--;
+ if(m<0){fres.innerHTML='<p>That date is in the future. Please check the date of birth.</p>';return;}
+ const yrs=Math.floor(m/12),rem=m%12,age=`${yrs} year${yrs==1?'':'s'}${rem?`, ${rem} month${rem==1?'':'s'}`:''}`;
+ let st=null,label='',extra='';
+ if(m<18){label='A little young for now';extra='Children join from 18 months. Enquire now and we will keep a place in mind.';st='toddler';}
+ else if(m<36){st='toddler';label='Toddler';extra='Play-based early stimulation, from 18 months.';}
+ else if(m<48){st='nursery';label='Nursery';extra='Making the most of the early years, 3–4 years.';}
+ else if(m<72){st='kg';label='Kindergarten';extra='Independence, curiosity and values, 4–6 years.';}
+ else if(m<120){st='junior';const g=Math.min(4,Math.max(1,yrs-5));label='Junior, around Grade '+g;extra='Cambridge-based primary, Grades 1–4. We will confirm the exact grade with you.';}
+ else{fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>Beyond Grade 4</h3><p>Shanti Niketan teaches up to Grade 4. Call us and we can talk through options with you.</p><a class="btn line" href="tel:+919764794124">Call the school</a>`;return;}
+ fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>${label}</h3><p>${extra}</p><div class="fstages">${FST.map(f=>`<span class="${f[0]==st?'on':''}">${f[1]}</span>`).join('')}</div><div class="row"><a class="btn rust arrow" href="#enquire-home" data-hgrade="${st}">Enquire for ${label.split(',')[0]}</a></div><p class="hint">Based on age today. The school will confirm the right stage.</p>`;}
+$('#dob').addEventListener('change',finder);$('#dob').max=new Date().toLocaleDateString('en-CA');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-hgrade]');if(!a)return;const map={toddler:'Toddler',nursery:'Nursery',kg:'Kindergarten',junior:'Grade 1'};const r=$(`#homeForm input[value="${map[a.dataset.hgrade]}"]`);if(r)r.checked=true;});
+$('#msgForm').innerHTML=`<h3 style="font-size:2rem;margin-bottom:4px">How can we <em>help?</em></h3><p class="hint" style="margin-bottom:20px">Fields marked * are required.</p><form novalidate data-ok="Thank you! Your message is with us and we will reply within 24 hours.">
+ ${fld('m-name','Full name','text',1,'autocomplete="name"')}<div class="two">${fld('m-phone','Phone','tel',1,'autocomplete="tel" inputmode="tel"')}${fld('m-email','Email','email',1,'autocomplete="email"')}</div>${fld('m-subject','Subject','text',1)}${fld('m-message','Message','textarea',0)}
+ <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+ <p class="hint">See our <a href="#privacy">privacy policy</a>.</p><div><button class="btn" type="submit">Send message</button></div></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
+function pickGrade(id){const map={toddler:'Toddler',nursery:'Nursery',kg:'Kindergarten',junior:'Grade 1'};const r=$(`#admForm input[value="${map[id]}"]`);if(r)r.checked=true;$$('#admbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==id));}
+function check(el){const v=el.value.trim();let msg='';
+ if(el.required&&!v)msg='Please fill in this field.';
+ else if(v&&el.type=='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))msg='Enter an email like name@example.com.';
+ else if(v&&el.type=='tel'){let d=v.replace(/\D/g,'');if(d.length==12&&d.startsWith('91'))d=d.slice(2);if(!/^[6-9]\d{9}$/.test(d))msg='Enter a 10-digit mobile number.';}
+ el.closest('.field').classList.toggle('bad',!!msg);$('#'+el.id+'-e').textContent=msg;el.setAttribute('aria-invalid',!!msg);el.setAttribute('aria-describedby',el.id+'-e');return !msg;}
+$$('form').forEach(f=>{
+ f.addEventListener('focusout',e=>{if(e.target.matches('input[id],textarea'))check(e.target);});
+ f.addEventListener('submit',e=>{e.preventDefault();let bad=null;$$('input[id],textarea',f).forEach(el=>{if(!check(el)&&!bad)bad=el;});
+  const g=$('.gfield',f);if(g){const ok=!!$('input[name=grade]:checked',f);g.classList.toggle('bad',!ok);$('.gerr',g).textContent=ok?'':'Choose a grade.';if(!ok&&!bad)bad=$('input[name=grade]',f);}
+  if(bad){bad.focus();return;}
+  const ok=f.nextElementSibling;ok.innerHTML=`<p class="note">${f.dataset.ok}</p><p class="hint" style="margin-top:8px">Preview only: this form is not connected yet, so nothing was sent.</p>`;f.hidden=true;ok.hidden=false;ok.focus();});});
+
+/* nav + router */
+const nav=$('#nav'),burger=$('#burger'),ddb=$('#ddb'),ddm=$('#ddm');
+const menu=o=>{nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu');};
+const closeDD=()=>{ddb.setAttribute('aria-expanded','false');ddm.classList.remove('open');};
+burger.addEventListener('click',()=>menu(!nav.classList.contains('open')));
+ddb.addEventListener('click',e=>{e.stopPropagation();const o=ddb.getAttribute('aria-expanded')!='true';ddb.setAttribute('aria-expanded',o);ddm.classList.toggle('open',o);});
+document.addEventListener('click',e=>{if(!e.target.closest('#dd'))closeDD();const s=e.target.closest('[data-stage]');if(s)setTimeout(()=>showStage(s.dataset.stage),0);const g=e.target.closest('[data-grade]');if(g)setTimeout(()=>pickGrade(g.dataset.grade),0);});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
+const ROUTES=['home','about','academics','co-curricular','admissions','gallery','careers','contact','privacy'];
+const ALIAS={enquire:'admissions',apply:'careers',stages:'academics',day:'home',finder:'home','enquire-home':'home'};
+const TITLES={home:'Shanti Niketan School, Assagao, Goa',about:'About Us | Shanti Niketan',academics:'Academics | Shanti Niketan','co-curricular':'Co-Curricular | Shanti Niketan',admissions:'Admissions | Shanti Niketan',gallery:'Gallery | Shanti Niketan',careers:'Careers | Shanti Niketan',contact:'Contact Us | Shanti Niketan',privacy:'Privacy policy | Shanti Niketan'};
+let last=null;
+function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(!ROUTES.includes(r))r='home';
+ ROUTES.forEach(x=>{$(`[data-r="${x}"]`).hidden=x!=r;});
+ $$('nav.main a').forEach(a=>a.getAttribute('href')=='#'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ ddb.classList.toggle('on',r=='academics'||r=='co-curricular');
+ menu(false);closeDD();document.title=TITLES[r];photos($(`[data-r="${r}"]`));
+ if(ALIAS[h])setTimeout(()=>{const el=document.getElementById(h=='enquire-home'?'homeForm':h);el&&el.scrollIntoView({behavior:'smooth'});},30);
+ else if(r!=last)window.scrollTo(0,0);last=r;}
+window.addEventListener('hashchange',go);go();
+/* day dial + rising sun (home only) */
+const dial=$('#dial'),sun=$('#sun'),dsun=$('#dsun'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slots=$$('[data-r="home"] [data-time]');let curSlot=0,ticking=false;
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){curSlot=slots.indexOf(en.target);$('#dtime').textContent=en.target.dataset.time;$('#dact').textContent=en.target.dataset.act;}}),{rootMargin:'-45% 0px -45% 0px'});
+slots.forEach(x=>io.observe(x));
+function onScroll(){ticking=false;if(last!=='home'){dial.hidden=true;return;}
+ const y=scrollY,max=document.documentElement.scrollHeight-innerHeight||1,pr=Math.min(1,y/max);
+ dial.hidden=y<innerHeight*.6;
+ const th=Math.PI*(1-pr);dsun.setAttribute('cx',(27+23*Math.cos(th)).toFixed(1));dsun.setAttribute('cy',(30-23*Math.sin(th)).toFixed(1));
+ if(!RM)sun.style.transform=`translateY(${-Math.min(y*.35,160)}px)`;}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+addEventListener('hashchange',()=>setTimeout(onScroll,50));
+
+}
+</script>
+</body>
+</html>
