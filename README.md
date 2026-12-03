@@ -9,6 +9,6 @@ Single-file prototype of the redesigned site for Shanti Niketan School, Socol Va
 - Forms validate in the browser but are not connected to email yet.
 
 ## To confirm with the school before launch
-- Real daily timetable (home-page clock times are illustrative)
-- Cambridge wording, Grades 1–4 vs 1–5, approved leader quotes
+- School hours confirmed: 9 am to 4 pm; Grades 1–4 confirmed (Julia, 3 Dec 2026). Times between 9:15 and 2:30 on the home page are still illustrative
+- Cambridge wording, approved leader quotes
 - Gallery categories, class sizes, privacy policy text
