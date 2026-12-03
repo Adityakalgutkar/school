@@ -3,7 +3,9 @@
 Single-file prototype of the redesigned site for Shanti Niketan School, Socol Vaddo, Assagao, Goa.
 
 - Open `index.html` in a browser. Photos load from the current site's media folder (`shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/`).
-- Pages use hash routes: `#home`, `#about`, `#academics`, `#co-curricular`, `#admissions`, `#gallery`, `#careers`, `#contact`, `#privacy`.
+- Pages use hash routes: `#home`, `#about`, `#academics`, `#co-curricular`, `#admissions`, `#parents`, `#gallery`, `#careers`, `#contact`, `#privacy`, `#terms`.
+- Changes follow the website audit (Dec 2026): facts strip, admissions hub, unified enquiry form, gallery albums, careers application form, map, Parents and safeguarding page, page titles.
+- Orange dashed **Draft:** tags mark content the school must supply or approve. Remove every `.draft` tag before launch.
 - Forms validate in the browser but are not connected to email yet.
 
 ## To confirm with the school before launch
