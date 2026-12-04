@@ -327,6 +327,36 @@ svg.wave[data-foot]{background:var(--cream)}
 @media(max-width:900px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.ann .hn,.ann .amsg{display:none}.ann .wrap{justify-content:center}.hero3-copy .row .btn{min-height:46px;padding:10px 20px}}
 .lay g text{paint-order:stroke}
+/* premium reasons bento */
+.why2{background:linear-gradient(180deg,#FBF6F0 0%,#F7E6E0 100%)}
+.why-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px 48px;align-items:end;margin-bottom:28px}
+.why-head h2{max-width:22ch}.why-head .lede{margin:0}
+@media(max-width:800px){.why-head{grid-template-columns:minmax(0,1fr)}}
+.bento{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-areas:"a b c" "a d e" "f f g";gap:18px}
+.bx{position:relative;background:#fff;border:1px solid #EBD9D2;border-radius:24px;padding:22px 24px;display:grid;gap:8px;align-content:start;box-shadow:0 1px 0 rgba(94,15,18,.04),0 18px 40px -28px rgba(94,15,18,.35);transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s;color:var(--ink);text-decoration:none}
+.bx:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(94,15,18,.04),0 28px 50px -26px rgba(94,15,18,.45)}
+.bx b{font:500 clamp(1.25rem,1.7vw,1.5rem)/1.15 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.01em}
+.bx span{color:var(--mut);font-size:.98rem;line-height:1.55}
+.bx-ic{width:44px;height:44px;border-radius:13px;background:#F7E6E0;display:grid;place-items:center;margin-bottom:4px}
+.bx-ic svg{width:26px;height:26px;color:var(--g)}
+.bento>:nth-child(1){grid-area:a}.bento>:nth-child(2){grid-area:b}.bento>:nth-child(3){grid-area:c}.bento>:nth-child(4){grid-area:d}.bento>:nth-child(5){grid-area:e}.bento>:nth-child(6){grid-area:f}.bento>:nth-child(7){grid-area:g}
+.bx-photo{padding:0;overflow:hidden;min-height:340px;border:0;background:var(--g);align-content:end}
+.bx-photo .ph{position:absolute;inset:0;border-radius:0}
+.bx-photo::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(94,15,18,0) 30%,rgba(70,10,14,.92) 100%)}
+.bx-in{position:relative;z-index:3;padding:28px;display:grid;gap:8px}
+.bx-photo b{color:#fff;font-size:clamp(1.6rem,2.4vw,2.1rem)}.bx-photo .bx-in>span{color:#F6E3DE}
+.bx-photo .bx-ic{background:rgba(255,255,255,.14);backdrop-filter:blur(6px)}.bx-photo .bx-ic svg{color:#FFD9A8}
+.bx-go{color:#FFD9A8!important;font-weight:500;margin-top:6px}
+.bx-photo .ph .fb{font-size:0}
+.bx-dark{background:var(--g);border-color:var(--g)}.bx-dark b{color:#fff}.bx-dark span{color:#F1D6D0}
+.bx-dark .bx-ic{background:rgba(255,217,168,.14)}.bx-dark .bx-ic svg{color:#FFD9A8}
+.bx-wide{grid-template-columns:auto minmax(0,1fr) auto;align-items:center;align-content:center;gap:18px}
+.bx-wide .bx-ic{margin:0}.bx-wide div{display:grid;gap:4px}
+.bx-cta{background:linear-gradient(140deg,#C2611F,#A04E18);border:0;align-content:center}
+.bx-cta b{color:#fff}.bx-cta span{color:#FDEBDD}.bx-cta .btn{justify-self:start;margin-top:6px;box-shadow:3px 3px 0 #5E0F12}
+@media(max-width:1000px){.bento{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "b c" "d e" "f f" "g g"}.bx-photo{min-height:340px}}
+@media(max-width:600px){.bento{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"a a" "b c" "d e" "f f" "g g"}.bx{padding:16px;border-radius:18px}.bx b{font-size:1.08rem}.bx span{font-size:.86rem;line-height:1.45}.bx-ic{width:36px;height:36px;border-radius:10px}.bx-ic svg{width:20px;height:20px}.bx-photo{min-height:300px}.bx-photo b{font-size:1.6rem}.bx-wide{grid-template-columns:auto minmax(0,1fr)}.bx-wide .tlink{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.bx{transition:none}}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -641,10 +671,17 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
 
  <!-- 9:00 circle -->
- <section class="sec sage slot" data-time="9:15 am" data-act="Morning circle"><div class="wrap">
-  <div class="clock"><b>9:15</b><span>am · morning circle</span></div>
-  <div class="head" style="text-align:center;margin-inline:auto"><h2>Not a race. A journey of <em>becoming.</em></h2><p class="lede" style="margin-inline:auto">Every day starts sitting in a circle. Here's what families tell us they love about the school.</p></div>
-  <div class="ring" id="why"><div class="hub"><svg aria-hidden="true"><use href="#champa"/></svg><b>Six reasons families choose us</b></div></div>
+ <section class="sec slot why2" data-time="9:15 am" data-act="Morning circle"><div class="wrap">
+  <div class="why-head"><div><div class="clock"><b>9:15</b><span>am · morning circle</span></div><h2>Not a race. A journey of <em>becoming.</em></h2></div><p class="lede">Every day starts in a circle, where each child is seen and heard. These are the six reasons families choose us.</p></div>
+  <div class="bento" id="why">
+   <a class="bx bx-photo" href="#co-curricular"><figure class="ph" data-img="why-1" data-alt="Children learning through play"></figure><span class="bx-in"><span class="bx-ic"><svg aria-hidden="true"><use href="#i-play"/></svg></span><b>Learning through play</b><span>Play, creativity, storytelling and hands-on exploration, every single day.</span><span class="bx-go arrow">See life at school&nbsp;</span></span></a>
+   <div class="bx"><span class="bx-ic"><svg aria-hidden="true"><use href="#i-blend"/></svg></span><b>A blended curriculum</b><span>Montessori, Waldorf and Froebel ideas, woven into a Cambridge-based curriculum.</span></div>
+   <div class="bx bx-dark"><span class="bx-ic"><svg aria-hidden="true"><use href="#i-small"/></svg></span><b>Known as an individual</b><span>Small, mixed-age classes, so every teacher knows every child by name.</span></div>
+   <div class="bx"><span class="bx-ic"><svg aria-hidden="true"><use href="#i-mind"/></svg></span><b>Thinking for themselves</b><span>Children learn to ask why, solve problems and build real life skills.</span></div>
+   <div class="bx"><span class="bx-ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><b>Growing with kindness</b><span>Empathy, good habits and respect are part of every lesson.</span></div>
+   <div class="bx bx-wide"><span class="bx-ic"><svg aria-hidden="true"><use href="#i-grad"/></svg></span><div><b>Experienced, caring educators</b><span>Trained teachers who keep learning together, led by a Head Teacher who has been with the school since 2004.</span></div><a class="tlink arrow" href="#team">Meet our team&nbsp;</a></div>
+   <div class="bx bx-cta"><b>See it for yourself</b><span>Visit, meet the teachers and watch a morning circle.</span><button type="button" class="btn light arrow" data-open="callback">Book a visit</button></div>
+  </div>
  </div></section>
 
  <!-- 10:00 learning -->
@@ -986,7 +1023,7 @@ const JOBS=[['Homeroom Teachers, Grades 1–4','English, Mathematics and Science
 const m=MARQ.map(w=>`<span>${w}<svg aria-hidden="true"><use href="#champa"/></svg></span>`).join('');$('#marq').innerHTML=m+m;
 $('#stats').innerHTML=STATS.map(s=>`<div class="stamp"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
 const pn=w=>`<div class="pn"><span class="pin"></span>${use(w[0])}<h3>${w[1]}</h3><p>${w[2]}</p></div>`;
-$('#why').insertAdjacentHTML('beforeend',WHY.map((w,i)=>pn(w).replace('class="pn"',`class="pn" style="--a:${i*60}deg"`)).join(''));$('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROACH.map(pn).join('');
+$('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROACH.map(pn).join('');
 $('#progs').insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
 $('#eqa').innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
 const voice=l=>`<figure class="voice" style="margin:0">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><blockquote>“${l.q}”</blockquote><b>${l.n}</b><p class="mut" style="font-size:.94rem">${l.r}</p></div></figure>`;
