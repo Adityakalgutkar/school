@@ -246,6 +246,87 @@ select{font:16px var(--sans);color:var(--ink);background:#fff;border:1.5px solid
 input[type=file]{padding:10px;background:#fff}
 .steps{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
 .stagebar button:not([aria-pressed=true]) svg{filter:brightness(.55) saturate(1.6)}
+/* v5: hero scene behind header */
+header.site{transition:background .3s,border-color .3s}
+body.onhome header.site.clear{background:transparent;backdrop-filter:none;border-bottom-color:transparent}
+.hero3{position:relative;overflow:hidden;margin-top:-75px;height:max(600px,calc(100svh - 39px));max-height:1000px;background:linear-gradient(180deg,#F4C9B7 0%,#F8DCCF 38%,#FBEEE6 62%,#FBF6F0 100%);display:grid;align-content:start;isolation:isolate}
+.hero3 .sky{position:absolute;inset:0;z-index:0}
+.sun3{position:absolute;right:20%;top:26%;width:clamp(140px,16vw,240px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#F6C55A 0 52%,rgba(246,197,90,.35) 53% 68%,rgba(246,197,90,.12) 69% 82%,transparent 83%)}
+.hero3 .kite{position:absolute;left:52%;top:20%;width:clamp(44px,4.6vw,70px);animation:sway 6s ease-in-out infinite;transform-origin:50% 0}
+.hero3 .birds{position:absolute;right:12%;top:24%;width:clamp(80px,8vw,130px);opacity:.6}
+.lay{position:absolute;left:-2%;bottom:0;width:104%;height:100%;z-index:1;will-change:transform;pointer-events:none}
+.lay:nth-of-type(4){z-index:2}.lay:nth-of-type(5){z-index:3}
+.hero3-copy{position:relative;z-index:4;padding-top:calc(75px + clamp(24px,5vh,64px));width:100%}
+.hero3 h1{font-size:clamp(2.6rem,4.8vw,4.4rem);max-width:12ch;margin:10px 0 18px}
+.hero3 .lede{max-width:44ch;color:#4A2E2C;margin-bottom:26px;font-size:clamp(1.02rem,1.3vw,1.2rem)}
+.btn.wa{background:#fff;color:#1E7A3C;border-color:var(--ink)}
+.btn.wa svg,.wa-i{width:22px;height:22px;flex:none;color:#25A55A}
+.trust{position:absolute;z-index:5;left:50%;bottom:clamp(14px,2.5vh,28px);transform:translateX(-50%);width:min(1240px,calc(100% - 2*max(20px,4vw)));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(94,15,18,.88);backdrop-filter:blur(8px);border:2px solid #2A1414;border-radius:20px;box-shadow:0 18px 40px -18px rgba(42,20,20,.6);color:#F6E3DE}
+.trust>div{padding:14px 18px;border-left:1px solid rgba(246,227,222,.18)}.trust>div:first-child{border-left:0}
+.trust b{display:block;font:500 clamp(1.25rem,1.9vw,1.75rem)/1.05 var(--serif);color:#FFD9A8;white-space:nowrap}
+.trust span{font-size:.82rem;line-height:1.3;display:block;margin-top:3px}
+@media(max-width:980px){.trust{grid-template-columns:repeat(3,minmax(0,1fr))}.trust>div:nth-child(n+4){display:none}}
+@media(max-width:700px){.hero3{height:auto;min-height:0;max-height:none;padding-bottom:0}.hero3-copy{padding-bottom:calc(86vw - 40px)}.lay{height:auto;aspect-ratio:auto;top:auto;height:90vw;min-height:300px}.sun3{top:auto;bottom:calc(var(--tb,0px) + 30vw);right:6%;width:90px}.lay{bottom:var(--tb,0px)!important}.hero3 .kite{left:auto;right:30%;top:auto;bottom:calc(var(--tb,0px) + 44vw)}.hero3 .birds{display:none}
+ .trust{position:relative;left:auto;bottom:auto;transform:none;width:auto;margin:0;border-radius:0;border:0;grid-template-columns:repeat(2,minmax(0,1fr));background:#5E0F12}.trust>div{display:block!important;border-left:0;border-top:1px solid rgba(246,227,222,.14)}.trust>div:last-child{grid-column:1/-1}}
+.drawer{position:fixed;inset:0;z-index:90;background:rgba(42,20,20,.55);display:grid;place-items:center;padding:16px;backdrop-filter:blur(3px)}
+.drawer[hidden]{display:none}
+.drawer-box{position:relative;width:min(460px,100%);max-height:calc(100svh - 32px);overflow:auto;animation:up .35s ease both}
+.drawer .quick{margin:0}
+.drawer-x{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);font-size:1.5rem;cursor:pointer;color:var(--ink)}
+/* day dial on the right, no floating enquire */
+.dial{left:auto!important;right:18px}
+.fab{display:none!important}
+/* tighter sections that fit a screen */
+.sec{padding-block:clamp(52px,7vh,96px)}
+.clock{margin-bottom:16px}.clock b{font-size:clamp(2.4rem,4.2vw,3.4rem)}
+.head{margin-bottom:34px}
+.ring{max-width:min(620px,72vh)}
+.collage{max-width:min(500px,62vh)}
+.ring>.pn.pn{background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--g)}
+.ring>.pn.pn:nth-child(odd){box-shadow:5px 5px 0 var(--rust)}
+.ring .hub{box-shadow:6px 6px 0 #C2611F}
+.eqa .disc{width:min(132px,46%);margin-bottom:16px;box-shadow:4px 4px 0 var(--g)}
+.eqa .disc svg{width:50%;height:50%}
+.eqa h3{font-size:1.7rem}
+.stage .plant{height:clamp(110px,15vh,160px)}
+.panels{height:clamp(340px,48vh,480px)}
+/* context icons */
+.ticks li.hasi{grid-template-columns:30px 1fr;align-items:start}
+.ticks li.hasi::before{display:none}
+.li-i{width:28px;height:28px;color:var(--g);background:var(--sage);border-radius:50%;padding:5px;transition:transform .4s,background .3s,color .3s}
+.dark .li-i,.dusk .li-i{background:rgba(255,217,168,.16);color:#FFD9A8}
+.ticks.seen li .li-i{animation:pop .5s ease both}.ticks.seen li:nth-child(2) .li-i{animation-delay:.1s}.ticks.seen li:nth-child(3) .li-i{animation-delay:.2s}.ticks.seen li:nth-child(4) .li-i{animation-delay:.3s}
+.ticks li.hasi:hover .li-i{transform:scale(1.12);background:var(--g);color:#fff}
+@keyframes pop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.15)}100%{transform:none;opacity:1}}
+/* footer blend */
+svg.wave[data-foot]{background:var(--cream)}
+.dusk .moonhills{display:none}.dusk{padding-bottom:clamp(40px,6vh,72px)}
+@media(prefers-reduced-motion:reduce){.ticks.seen li .li-i,.hero3 .kite{animation:none}}
+.fres{align-content:start;gap:16px;min-height:0}
+.ruler{position:relative;display:flex;gap:6px;padding-top:6px}
+.ruler>div{flex:var(--w);background:var(--sage);border-radius:14px;padding:10px 8px 12px;display:grid;justify-items:center;text-align:center;gap:2px;transition:background .3s,transform .3s;min-width:0}
+.ruler>div svg{width:34px;height:46px;filter:brightness(.55) saturate(1.6)}
+.ruler>div b{font:500 .95rem/1.1 var(--serif)}.ruler>div span{font-size:.74rem;color:var(--mut)}
+.ruler>div.on{background:var(--g);color:#fff;transform:translateY(-4px)}.ruler>div.on span{color:#F1D6D0}.ruler>div.on svg{filter:none}
+.ruler .mk{position:absolute;top:-10px;width:18px;height:18px;margin-left:-9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--rust);border:2px solid #fff;z-index:2;transition:left .5s}
+@media(max-width:560px){.ruler{flex-wrap:wrap}.ruler>div{flex:1 1 40%}.ruler .mk{display:none}}
+.dock a{display:flex!important;align-items:center;justify-content:center;gap:6px}
+.tl2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding:10px 4px 22px;grid-template-columns:none}
+.tl2::before{display:none}
+.tl2 li{flex:0 0 min(280px,78vw);scroll-snap-align:start}
+.tnums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tnums>div{border:1.5px dashed rgba(255,217,168,.45);border-radius:18px;padding:22px;display:grid;gap:6px}
+.tnums .ic{width:38px;height:38px;color:#FFD9A8}
+.tnums b{font:500 clamp(2rem,3.4vw,2.8rem)/1 var(--serif);color:#FFD9A8;white-space:nowrap}.tnums span{color:#F1D6D0;font-size:.95rem}
+@media(max-width:800px){.tnums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tcard{background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:14px 14px 18px;display:grid;gap:4px;box-shadow:5px 5px 0 var(--g)}
+.tph{aspect-ratio:5/4;border-radius:999px 999px 14px 14px;background:var(--sage);display:grid;place-items:center;margin-bottom:8px}
+.tph svg{width:40%;height:40%;color:var(--g);opacity:.5}
+.tcard b{font:500 1.15rem var(--serif)}.tcard span{color:var(--mut);font-size:.92rem}.tcard em{font-style:normal;font:600 .8rem var(--sans);color:var(--rust)}
+@media(max-width:900px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ann .hn,.ann .amsg{display:none}.ann .wrap{justify-content:center}.hero3-copy .row .btn{min-height:46px;padding:10px 20px}}
+.lay g text{paint-order:stroke}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -432,22 +513,32 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <symbol id="i-book" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 10h14a4 4 0 0 1 4 4v26a3 3 0 0 0-3-3H6zM42 10H28a4 4 0 0 0-4 4v26a3 3 0 0 1 3-3h15z"/></g></symbol>
   <symbol id="i-hand" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 26V12a3 3 0 0 1 6 0v12M20 22V8a3 3 0 0 1 6 0v14M26 22V10a3 3 0 0 1 6 0v14M32 22v-6a3 3 0 0 1 6 0v12c0 8-6 14-13 14s-11-4-14-9l-4-7a3 3 0 0 1 5-3l3 4"/></g></symbol>
   <symbol id="i-sun" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="24" r="8"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M37 11l-4 4M15 33l-4 4"/></g></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.5a9.3 9.3 0 0 0-8 14.1L2.8 21.5l5-1.3A9.3 9.3 0 1 0 12 2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.6.6-.6 1-.6h.6c.2 0 .4.1.5.4l.8 1.9c.1.3 0 .5-.1.7l-.6.7c-.1.2-.2.4 0 .6.4.8 1.6 2.1 3.1 2.8.2.1.4.1.6-.1l.8-.9c.2-.2.4-.3.7-.2l1.8.9c.3.1.4.3.4.5 0 .5-.2 1.4-.9 1.9-.6.5-1.7.7-3.2.1-2.4-.9-4.2-3-4.8-4-.7-1.2-.8-2.4-.4-3.3z" fill="currentColor"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><path d="M14 6h8l3 10-5 3c2 5 5 8 10 10l3-5 10 3v8c0 2-2 4-4 4C21 39 9 27 10 10c0-2 2-4 4-4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M24 44s14-13 14-24a14 14 0 0 0-28 0c0 11 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="6" y="11" width="36" height="26" rx="3"/><path d="M7 13l17 13 17-13"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="7" y="10" width="34" height="30" rx="3"/><path d="M7 19h34M16 6v8M32 6v8M15 27h4M23 27h4M31 27h4M15 33h4M23 33h4"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 5h17l9 9v29H12z"/><path d="M29 5v9h9M18 24h14M18 31h14"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M16 24l6 6 11-12"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M24 5l16 6v11c0 10-7 17-16 21C15 39 8 32 8 22V11z"/><path d="M17 24l5 5 9-10"/></g></symbol>
+  <symbol id="i-award" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="24" cy="18" r="11"/><path d="M17 27l-4 15 11-5 11 5-4-15"/></g></symbol>
   <symbol id="i-dove" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 28c8 0 12-4 14-10 2 6 8 10 16 8l6-6-6-2c-6-8-16-8-22 0"/><path d="M14 30c2 6 8 10 16 10"/></g></symbol>
  </defs>
 </svg>
 
-<div class="ann"><div class="wrap"><span class="hn">a little world of possibility</span><span>Admissions open, Toddler to Grade 4 · <a href="#contact">Book a visit</a> · <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a></span></div></div>
+<div class="ann"><div class="wrap"><span class="hn">a little world of possibility</span><span><span class="amsg">Admissions open, Toddler to Grade 4 · </span><a href="#contact">Book a visit</a> · <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a></span></div></div>
 <header class="site"><div class="wrap bar">
  <a class="brand" href="#home" aria-label="Shanti Niketan, home">
   <span class="logo"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#89181A" stroke="#fff" stroke-width="2"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 36c5-3 10-3 14 0 4-3 9-3 14 0M14 31c5-3 10-3 14 0 4-3 9-3 14 0"/><path d="M28 28v-7M28 21l-6-7M28 21l6-7"/></g><circle cx="28" cy="15" r="3" fill="#fff"/></svg><img src="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/logo.webp" alt="" width="102" height="65"></span>
   <span><b>Shanti Niketan</b><small>Assagao, Goa · since 1999</small></span></a>
  <nav class="main" id="nav" aria-label="Main">
-  <a href="#about">About</a>
-  <div class="dd" id="dd"><button type="button" id="ddb" aria-expanded="false" aria-controls="ddm">Learning <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-   <div class="sub" id="ddm"><a href="#academics">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div></div>
+  <div class="dd" data-g="about"><button type="button" aria-expanded="false">About <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+   <div class="sub"><a href="#about">Our story</a><a href="#team">Our team</a><a href="#journey">Our journey</a><a href="#campus">Campus</a></div></div>
+  <div class="dd" data-g="learn"><button type="button" aria-expanded="false">Learning <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+   <div class="sub"><a href="#academics">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div></div>
   <a href="#admissions">Admissions</a><a href="#parents">Parents</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
  </nav>
- <div class="row"><a class="btn rust hdr-cta" href="#enquire">Enquire now</a>
+ <div class="row"><button type="button" class="btn rust hdr-cta" data-open="callback">Enquire now</button>
  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </div></header>
 
@@ -455,38 +546,51 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <!-- HOME -->
 <div class="route" data-r="home">
  <!-- 7:30 am · sunrise -->
- <section class="dawn" data-time="7:30 am" data-act="Sunrise in Assagao">
-  <div class="sun" id="sun" aria-hidden="true"></div>
-  <svg class="kite" viewBox="0 0 120 220" aria-hidden="true"><path d="M60 4l34 40-34 46-34-46z" fill="#C2611F" stroke="#2A1414" stroke-width="2"/><path d="M60 4v86M26 44h68" stroke="#EBD1B6" stroke-width="2"/><path d="M60 90c-10 20 12 30 0 50s14 30 2 52" fill="none" stroke="#2A1414" stroke-width="1.5"/><path d="M52 118l-8 6 10 2zM66 150l9 5-10 3zM56 182l-9 4 9 4z" fill="#E8B54A"/></svg>
-  <svg class="birds" viewBox="0 0 160 60" aria-hidden="true"><path d="M10 30q10-12 20 0q10-12 20 0M70 14q8-10 16 0q8-10 16 0M118 38q7-8 14 0q7-8 14 0" fill="none" stroke="#2A1414" stroke-width="2" stroke-linecap="round"/></svg>
-  <div class="wrap dawn-grid"><div class="dawn-copy rv">
-   <span class="note">Good morning from Assagao, Goa</span>
-   <h1>Learning to think through <span class="squig">life.<svg aria-hidden="true"><use href="#squig"/></svg></span></h1>
-   <p class="lede">A small school in Assagao that follows a Cambridge-based curriculum, taught through play, nature and real experiences. No pressure, no ranks: just strong foundations at your child's own pace.</p>
-   <ul class="chips2"><li>18 months to Grade 4</li><li>Small, mixed-age classes</li><li>Cambridge-based curriculum</li><li>Trusted in Goa since 1999</li></ul>
-   <div class="row"><a class="btn line arrow" href="#finder">Find the right programme</a><a class="btn line" href="https://wa.me/919764794124" target="_blank" rel="noopener">WhatsApp us</a></div>
-  </div>
-  <div class="quick rv" id="quick"></div></div>
-  <svg class="scene" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="An illustration of the school among hills, coconut palms and a mango tree">
-   <path d="M0 170C200 100 380 130 560 150S900 90 1100 130 1440 120 1440 120V420H0z" fill="#D6E0CC"/>
-   <path d="M0 240C240 180 480 220 720 210S1200 170 1440 220V420H0z" fill="#A9C2A3"/>
-   <g transform="translate(150 70)"><path d="M40 220C46 150 30 80 52 20" fill="none" stroke="#6B4F3A" stroke-width="11" stroke-linecap="round"/><g fill="#3E6B4C"><ellipse cx="22" cy="18" rx="50" ry="10" transform="rotate(20 52 20)"/><ellipse cx="82" cy="18" rx="50" ry="10" transform="rotate(-20 52 20)"/><ellipse cx="52" cy="-4" rx="10" ry="34"/><ellipse cx="18" cy="38" rx="44" ry="9" transform="rotate(45 52 20)"/><ellipse cx="86" cy="38" rx="44" ry="9" transform="rotate(-45 52 20)"/></g><circle cx="46" cy="30" r="6" fill="#6B4F3A"/><circle cx="58" cy="32" r="6" fill="#6B4F3A"/></g>
-   <g transform="translate(1250 40) scale(1.15)"><path d="M40 230C30 160 60 90 50 20" fill="none" stroke="#6B4F3A" stroke-width="10" stroke-linecap="round"/><g fill="#335C40"><ellipse cx="20" cy="18" rx="48" ry="10" transform="rotate(25 50 20)"/><ellipse cx="80" cy="18" rx="48" ry="10" transform="rotate(-15 50 20)"/><ellipse cx="50" cy="-4" rx="10" ry="32"/><ellipse cx="16" cy="40" rx="42" ry="9" transform="rotate(50 50 20)"/><ellipse cx="84" cy="40" rx="42" ry="9" transform="rotate(-45 50 20)"/></g></g>
-   <g><rect x="470" y="250" width="22" height="100" fill="#6B4F3A"/><circle cx="480" cy="215" r="62" fill="#3E6B4C"/><circle cx="430" cy="245" r="42" fill="#335C40"/><circle cx="532" cy="242" r="44" fill="#335C40"/><g fill="#E8B54A"><ellipse cx="452" cy="232" rx="6" ry="9"/><ellipse cx="505" cy="210" rx="6" ry="9"/><ellipse cx="530" cy="255" rx="6" ry="9"/><ellipse cx="470" cy="180" rx="6" ry="9"/></g></g>
-   <g stroke="#1D2A25" stroke-width="2.5" stroke-linejoin="round">
-    <rect x="600" y="240" width="420" height="120" fill="#F3E6CF"/>
-    <path d="M578 246L810 168 1042 246z" fill="#89181A"/>
-    <path d="M630 236l20-7M700 213l20-7M780 190l20-6M860 196l20 6M940 222l20 7" stroke="#EBD1B6" stroke-width="3"/>
-    <path d="M650 330v-48a24 24 0 0 1 48 0v48zM730 330v-48a24 24 0 0 1 48 0v48zM842 330v-48a24 24 0 0 1 48 0v48zM922 330v-48a24 24 0 0 1 48 0v48z" fill="#2F4A37"/>
-    <path d="M788 360v-68a22 22 0 0 1 44 0v68z" fill="#E8B54A"/>
-    <rect x="600" y="346" width="420" height="14" fill="#EBD1B6"/>
-   </g>
-   <path d="M0 380C300 340 600 395 900 365S1300 345 1440 372V420H0z" fill="#2F4A37"/>
-   <path d="M760 420C772 396 800 378 806 360H814C822 380 858 400 884 420z" fill="#EBD1B6"/>
-   <g color="#F7F4EB"><use href="#champa" x="330" y="378" width="22" height="22"/><use href="#champa" x="1060" y="372" width="18" height="18"/><use href="#champa" x="1180" y="386" width="24" height="24"/><use href="#champa" x="90" y="390" width="18" height="18"/></g>
+ <section class="hero3" id="top" data-time="7:30 am" data-act="Sunrise in Assagao">
+  <div class="sky" aria-hidden="true"><div class="sun3" data-par=".06"></div><svg class="kite" viewBox="0 0 120 220"><path d="M60 4l34 40-34 46-34-46z" fill="#C2611F" stroke="#2A1414" stroke-width="2"/><path d="M60 4v86M26 44h68" stroke="#F6E3DE" stroke-width="2"/><path d="M60 90c-10 20 12 30 0 50s14 30 2 52" fill="none" stroke="#2A1414" stroke-width="1.5"/><path d="M52 118l-8 6 10 2zM66 150l9 5-10 3zM56 182l-9 4 9 4z" fill="#E8B54A"/></svg><svg class="birds" viewBox="0 0 160 60"><path d="M10 30q10-12 20 0q10-12 20 0M70 14q8-10 16 0q8-10 16 0M118 38q7-8 14 0q7-8 14 0" fill="none" stroke="#5E0F12" stroke-width="2" stroke-linecap="round"/></svg></div>
+  <!-- layered scene: far hills, trees, school, foreground -->
+  <svg class="lay" data-par=".10" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 560C180 470 360 520 560 540S900 450 1120 500 1440 470 1440 470V900H0z" fill="#EBD9C8"/><path d="M0 610C260 560 520 600 760 590S1200 540 1440 600V900H0z" fill="#CFD8C0"/></svg>
+  <svg class="lay" data-par=".18" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+   <path d="M0 660C240 620 520 650 760 645S1200 610 1440 650V900H0z" fill="#A9C2A3"/>
+   <g transform="translate(700 420) scale(.85)"><path d="M60 330C70 230 40 120 80 30" fill="none" stroke="#6B4F3A" stroke-width="13" stroke-linecap="round"/><g fill="#3E6B4C"><ellipse cx="30" cy="30" rx="70" ry="13" transform="rotate(22 80 30)"/><ellipse cx="130" cy="28" rx="70" ry="13" transform="rotate(-22 80 30)"/><ellipse cx="80" cy="-6" rx="13" ry="46"/><ellipse cx="24" cy="58" rx="62" ry="12" transform="rotate(48 80 30)"/><ellipse cx="136" cy="58" rx="62" ry="12" transform="rotate(-48 80 30)"/></g><circle cx="72" cy="44" r="8" fill="#6B4F3A"/><circle cx="88" cy="46" r="8" fill="#6B4F3A"/></g>
+   <g transform="translate(1330 430) scale(.8)"><path d="M60 330C50 230 90 120 70 30" fill="none" stroke="#6B4F3A" stroke-width="12" stroke-linecap="round"/><g fill="#335C40"><ellipse cx="20" cy="30" rx="68" ry="13" transform="rotate(26 70 30)"/><ellipse cx="120" cy="30" rx="68" ry="13" transform="rotate(-18 70 30)"/><ellipse cx="70" cy="-4" rx="12" ry="44"/><ellipse cx="14" cy="60" rx="60" ry="12" transform="rotate(52 70 30)"/><ellipse cx="126" cy="60" rx="60" ry="12" transform="rotate(-46 70 30)"/></g></g>
+   <g transform="translate(1250 590) scale(.9)"><rect x="-12" y="40" width="24" height="110" rx="4" fill="#6B4F3A"/><circle r="70" fill="#3E6B4C"/><circle cx="-54" cy="34" r="46" fill="#335C40"/><circle cx="56" cy="30" r="48" fill="#335C40"/><g fill="#E8B54A"><ellipse cx="-26" cy="18" rx="7" ry="10"/><ellipse cx="30" cy="-10" rx="7" ry="10"/><ellipse cx="54" cy="44" rx="7" ry="10"/><ellipse cx="-6" cy="-40" rx="7" ry="10"/></g></g>
   </svg>
+  <svg class="lay" data-par=".26" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Shanti Niketan as a Goan house among palms, with a child raising their arms in the courtyard">
+   <g transform="translate(790 520)" stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-30 70L210 -18 450 70z" fill="#89181A"/><path d="M-30 70L210 -18 450 70" fill="none" stroke-width="3"/>
+    <path d="M10 56l24-9M70 34l24-9M140 9l24-9M250 2l24 9M320 27l24 9M390 52l24 9" stroke="#E7B9A9" stroke-width="3"/>
+    <rect x="0" y="68" width="420" height="190" fill="#F4E2C6"/>
+    <rect x="150" y="96" width="120" height="30" rx="4" fill="#89181A"/><text x="210" y="116" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="15" fill="#FBF6F0" stroke="none" letter-spacing=".5">Shanti Niketan</text>
+    <g fill="#5E0F12"><path d="M30 214v-60a26 26 0 0 1 52 0v60z"/><path d="M106 214v-60a26 26 0 0 1 52 0v60z"/><path d="M262 214v-60a26 26 0 0 1 52 0v60z"/><path d="M338 214v-60a26 26 0 0 1 52 0v60z"/></g>
+    <g fill="none" stroke="#FBF6F0" stroke-width="4"><path d="M30 154a26 26 0 0 1 52 0M106 154a26 26 0 0 1 52 0M262 154a26 26 0 0 1 52 0M338 154a26 26 0 0 1 52 0"/></g>
+    <path d="M182 258v-82a28 28 0 0 1 56 0v82z" fill="#E8B54A"/>
+    <rect x="-20" y="236" width="460" height="24" fill="#E7B9A9"/><rect x="-20" y="230" width="460" height="10" fill="#FBF6F0"/>
+    <g fill="#FBF6F0"><rect x="-6" y="196" width="10" height="40"/><rect x="96" y="196" width="10" height="40"/><rect x="316" y="196" width="10" height="40"/><rect x="416" y="196" width="10" height="40"/></g>
+   </g>
+  </svg>
+  <svg class="lay" data-par=".34" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+   <path d="M0 790C300 740 600 800 900 770S1300 750 1440 780V900H0z" fill="#2F4A37"/>
+   <g transform="translate(880 772)"><circle cy="-62" r="11" fill="#2A1414"/><path d="M0-50v40M0-44l-20-28M0-44l20-28M0-10l-12 30M0-10l12 30" stroke="#2A1414" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+   <g transform="translate(930 780) scale(.85)"><circle cy="-62" r="11" fill="#5E0F12"/><path d="M0-50v40M0-40l-18 14M0-40l20-10M0-10l-10 30M0-10l10 30" stroke="#5E0F12" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+   <path d="M960 900C976 860 1000 810 1012 780H1058C1070 810 1100 860 1130 900z" fill="#E7B9A9"/>
+   <g color="#FBF6F0"><use href="#champa" x="230" y="800" width="26" height="26"/><use href="#champa" x="1120" y="790" width="22" height="22"/><use href="#champa" x="1290" y="815" width="28" height="28"/><use href="#champa" x="90" y="822" width="20" height="20"/><use href="#champa" x="560" y="815" width="18" height="18"/></g>
+  </svg>
+  <div class="wrap hero3-copy">
+   <span class="note rv">Good morning from Assagao, Goa</span>
+   <h1 class="rv">Learning to think through <span class="squig">life.<svg aria-hidden="true"><use href="#squig"/></svg></span></h1>
+   <p class="lede rv">A small Cambridge-based school where children from 18 months to Grade 4 learn through play, nature and real experiences, at their own pace.</p>
+   <div class="row rv"><button type="button" class="btn rust arrow" data-open="callback">Request a call back</button><a class="btn line" href="#finder">Find the right programme</a><a class="btn wa" href="https://wa.me/919764794124" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
+  </div>
+  <div class="trust" aria-label="Shanti Niketan at a glance">
+   <div><b>27</b><span>years of nurturing children, since 1999</span></div>
+   <div><b>3,000+</b><span>children reached through El Shaddai</span></div>
+   <div><b>18 mo – Gr 4</b><span>one caring school, four stages</span></div>
+   <div><b>Cambridge</b><span>based curriculum, play-led</span></div>
+   <div><b>Award-winning</b><span>founder and head teacher</span></div>
+  </div>
  </section>
-<div class="glance"><div class="wrap"><div><b>Ages</b>18 months to Grade 4</div><div><b>Curriculum</b>Cambridge-based, play-led</div><div><b>Classes</b>Small and mixed-age</div><div><b>School day</b>9 am to 4 pm</div><a class="btn rust arrow" href="#admissions">Admissions open</a></div></div>
+ <div class="drawer" id="callback" hidden role="dialog" aria-modal="true" aria-labelledby="cb-t"><div class="drawer-box"><button type="button" class="drawer-x" data-close aria-label="Close">&times;</button><div class="quick" id="quick"></div></div></div>
  <div class="marq" aria-hidden="true"><div class="track" id="marq"></div></div>
 
 
@@ -504,7 +608,14 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="finder">
    <div><span class="note">For parents</span><h2 style="margin:8px 0 14px">Which programme is right for my <em>child?</em></h2><p class="lede">Enter your child's date of birth and we'll show the stage they would join.</p>
     <div class="field" style="max-width:320px;margin-top:22px"><label for="dob">Child's date of birth</label><input type="date" id="dob" name="dob"></div></div>
-   <div class="fres" id="fres" aria-live="polite"><p class="mut">Your result will appear here.</p><div class="fstages" id="fstages"></div></div>
+   <div class="fres" id="fres"><p class="note" style="font-size:1.3rem">Four stages, one journey</p>
+    <div class="ruler" id="ruler"><span class="mk" id="mk" hidden></span>
+     <div style="--w:1.5" data-s="toddler"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p1"/></svg><b>Toddler</b><span>18 mo–3</span></div>
+     <div style="--w:1" data-s="nursery"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg><b>Nursery</b><span>3–4</span></div>
+     <div style="--w:2" data-s="kg"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p3"/></svg><b>Kindergarten</b><span>4–6</span></div>
+     <div style="--w:4" data-s="junior"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg><b>Junior</b><span>Grades 1–4 · 6–10</span></div>
+    </div>
+    <div id="fout" aria-live="polite"><p class="mut">Enter a date of birth to see where your child fits.</p></div></div>
   </div>
  </div></section>
  <!-- day header -->
@@ -606,7 +717,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="clock light"><b>4:00</b><span>pm · home time</span></div>
   <div class="split" style="align-items:start">
    <div><h2>Come, see where <em>curiosity</em> grows.</h2><p class="lede" style="margin:20px 0 28px">Tomorrow could be your child's first day. Tell us a little about them and we'll reply within 24 hours.</p>
-    <ul class="ticks"><li>Visit the classrooms and meet the teachers</li><li>Admissions open from Toddler to Grade 4</li><li>Call <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a>, Mon–Sat, 9 am–6 pm</li><li><a href="https://www.google.com/maps/search/?api=1&query=Shanti+Niketan+School+Socol+Vaddo+Assagao+Goa" target="_blank" rel="noopener">Get directions to Socol Vaddo, Assagao</a></li></ul></div>
+    <ul class="ticks"><li data-i="explore">Visit the classrooms and meet the teachers</li><li data-i="cal">Admissions open from Toddler to Grade 4</li><li data-i="phone">Call <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a>, Mon–Sat, 9 am–6 pm</li><li data-i="pin"><a href="https://www.google.com/maps/search/?api=1&query=Shanti+Niketan+School+Socol+Vaddo+Assagao+Goa" target="_blank" rel="noopener">Get directions to Socol Vaddo, Assagao</a></li></ul></div>
    <div class="formcard" id="homeForm"></div>
   </div></div>
   <svg class="moonhills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 20 480 60 720 50S1200 10 1440 60V120H0z" fill="#5E0F12"/></svg>
@@ -618,9 +729,9 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About Us</p><span class="note">About Us</span><h1 style="margin:8px 0 22px">A school with heart. A world of <em>possibility.</em></h1><p class="lede">Inspired by Tagore, Gandhi, Russell and Freire, we aim to create an environment where children respect life, think independently and connect learning to their own experience.</p></div>
   <figure class="ph arch framed r34" data-img="about-who" data-alt="A child playing skittles in the courtyard"></figure></div></section>
- <section class="sec sage"><div class="wrap">
-  <div class="head"><span class="note">Our story</span><h2>Big ideas begin with a little <em>care</em></h2></div>
-  <ol class="tl"><li><b>1999</b><h3>A small house in Saligao</h3><p>Julia Matthew opens Shanti Niketan as an El Shaddai initiative, caring for 20 children from vulnerable families.</p></li><li><b>Then</b><h3>A new home in Assagao</h3><p>The school moves to Socol Vaddo, Assagao, with room for classrooms, a courtyard and play.</p><span class="draft">Draft: add the year of the move</span></li><li><b>Today</b><h3>From 18 months to Grade 4</h3><p>A Cambridge-based, play-led school, part of El Shaddai's work that reaches 3,000+ students across Goa.</p></li></ol>
+ <section class="sec sage" id="journey"><div class="wrap">
+  <div class="head"><span class="note">Our journey</span><h2>Big ideas begin with a little <em>care</em></h2></div>
+  <ol class="tl tl2" id="tlist" tabindex="0" aria-label="Our journey, scroll sideways"><li><b>1999</b><h3>A small house in Saligao</h3><p>Julia Matthew opens Shanti Niketan as an El Shaddai initiative, caring for 20 children from vulnerable families.</p></li><li><b>Year?</b><h3>A new home in Assagao</h3><p>The school moves to Socol Vaddo, Assagao, with room for classrooms, a courtyard and play.</p><span class="draft">Draft: year of the move</span></li><li><b>2004</b><h3>Jenifer Lobo joins</h3><p>She starts as a pre-primary teacher and goes on to teach the higher classes.</p></li><li><b>2011</b><h3>A new Head Teacher</h3><p>Jenifer Lobo becomes Head Teacher and leads the teaching team.</p></li><li><b>Year?</b><h3>Cambridge-based learning</h3><p>The school adopts a Cambridge-based curriculum for its stages.</p><span class="draft">Draft: year and exact Cambridge stage</span></li><li><b>2020</b><h3>Recognition for the founder</h3><p>Julia Matthew receives the Garshom International Award.</p></li><li><b>2023</b><h3>Recognition for teaching</h3><p>Jenifer Lobo receives an IIHM Teachers' Day Award.</p></li><li><b>Today</b><h3>18 months to Grade 4</h3><p>A play-led, Cambridge-based school, part of El Shaddai's work that reaches 3,000+ students across Goa.</p></li></ol><div class="row" style="margin-top:18px"><div class="strip-nav"><button type="button" id="tlp" aria-label="Earlier">&#8592;</button><button type="button" id="tln" aria-label="Later">&#8594;</button></div><span class="hint">Scroll sideways through our story</span></div>
  </div></section>
  <section class="sec dark"><div class="wrap grid g2" style="gap:56px">
   <div><span class="note">Our mission</span><p style="font:400 clamp(1.6rem,2.8vw,2.3rem)/1.25 var(--serif);margin-top:10px">To work together towards excellence through critical thinking, problem-solving and creative learning.</p></div>
@@ -645,6 +756,29 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
 </div>
 
+<!-- TEAM -->
+<div class="route" data-r="team" hidden>
+ <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
+  <div><p class="crumbs"><a href="#home">Home</a> / About / Our team</p><span class="note">Our team</span><h1 style="margin:8px 0 22px">The people who know your child by <em>name</em></h1><p class="lede">Experienced, trained teachers who keep learning together, led by a founder and a head teacher who have shaped the school for over two decades.</p></div>
+  <figure class="ph arch framed r34" data-img="g14" data-alt="A teacher with children"></figure></div></section>
+ <section class="sec dark"><div class="wrap">
+  <div class="head"><span class="note">Our team in numbers</span><h2>Small team. Deep <em>roots.</em></h2></div>
+  <div class="tnums"><div><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><b>20+</b><span>teachers and staff</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><b>22 yrs</b><span>our Head Teacher has been with the school</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg><b>2</b><span>awards for our leaders, in 2020 and 2023</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><b>Ongoing</b><span>teacher training, every year</span></div></div>
+ </div></section>
+ <section class="sec"><div class="wrap">
+  <div class="head"><span class="note">Leadership</span><h2>Led with <em>purpose</em></h2></div>
+  <div class="grid g2" style="gap:56px" id="leaders2"></div>
+ </div></section>
+ <section class="sec sage"><div class="wrap">
+  <div class="head"><span class="note">Our teachers</span><h2>Meet the <em>classroom</em> team</h2><span class="draft">Draft: trust to share each teacher's photo, name, role and years at the school</span></div>
+  <div class="tgrid" id="tgrid"></div>
+ </div></section>
+ <section class="sec"><div class="wrap cta-band">
+  <div><span class="note">Join us</span><h2>Love teaching young <em>minds?</em></h2><p class="lede" style="margin-top:16px">We're always glad to meet caring, curious educators.</p></div>
+  <div class="row" style="justify-content:flex-end"><a class="btn rust arrow" href="#careers">See open roles</a></div>
+ </div></section>
+</div>
+
 <!-- ACADEMICS -->
 <div class="route" data-r="academics" hidden>
  <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
@@ -663,7 +797,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
  <section class="sec dark"><div class="wrap split">
   <div><span class="note">Beyond the classroom</span><h2 style="margin:8px 0 20px">There's more to learning than the <em>lesson.</em></h2><p class="lede" style="margin-bottom:24px">Children are encouraged to explore their talents, interests and creativity.</p>
-   <ul class="ticks"><li>Confidence and creativity</li><li>Critical thinking</li><li>Leadership</li><li>Life skills in daily learning</li></ul></div>
+   <ul class="ticks"><li data-i="sun">Confidence and creativity</li><li data-i="mind">Critical thinking</li><li data-i="small">Leadership</li><li data-i="hand">Life skills in daily learning</li></ul></div>
   <figure class="ph arch r34" data-img="acad-motivate" data-alt="A child presenting to classmates" style="max-width:380px;width:100%;margin-left:auto;border:2px solid #3D0A0C"></figure>
  </div></section>
 </div>
@@ -692,7 +826,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="stagebar" id="admbar" role="group" aria-label="Choose a stage"></div></div></section>
  <section class="sec sage" id="enquire"><div class="wrap split" style="align-items:start">
   <div><span class="note">Let's get to know you</span><h2 style="margin:8px 0 20px">Every child's story is <em>different.</em></h2><p class="lede" style="margin-bottom:30px">Share a few details and our admissions team will call you back, answer your questions and arrange a visit.</p>
-   <ol class="ticks" style="margin-bottom:30px"><li><span><b>Enquire.</b> Send the form or call us.</span></li><li><span><b>Visit.</b> See the classrooms and meet the teachers.</span></li><li><span><b>Apply.</b> We share the application form, documents list and fee schedule.</span></li><li><span><b>Join.</b> Confirm your place and plan gentle first days.</span></li></ol>
+   <ol class="ticks" style="margin-bottom:30px"><li data-i="question"><span><b>Enquire.</b> Send the form or call us.</span></li><li data-i="explore"><span><b>Visit.</b> See the classrooms and meet the teachers.</span></li><li data-i="doc"><span><b>Apply.</b> We share the application form, documents list and fee schedule.</span></li><li data-i="heart"><span><b>Join.</b> Confirm your place and plan gentle first days.</span></li></ol>
    <p class="note">a reply within 24 hours</p><p class="mut">Prefer to talk? Call <a href="tel:+919764794124">+91 97647 94124</a>, Monday to Saturday, 9 am to 6 pm.</p></div>
   <div class="formcard" id="admForm"></div>
  </div></section>
@@ -744,7 +878,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
  <section class="sec dark" id="apply"><div class="wrap split" style="align-items:start">
   <div><span class="note">Apply</span><h2 style="margin-top:8px">We'd love to hear from <em>you.</em></h2><p class="lede" style="margin:18px 0 24px">Apply online with your CV, or write to our HR team.</p>
-   <ul class="ticks"><li>Email: <a href="mailto:hr@childrescue.net">hr@childrescue.net</a></li><li>WhatsApp: <a href="https://wa.me/917499194011" target="_blank" rel="noopener" style="white-space:nowrap">+91 74991 94011</a></li><li>Applications go to HR, separate from admissions</li></ul></div>
+   <ul class="ticks"><li data-i="mail">Email: <a href="mailto:hr@childrescue.net">hr@childrescue.net</a></li><li data-i="wa">WhatsApp: <a href="https://wa.me/917499194011" target="_blank" rel="noopener" style="white-space:nowrap">+91 74991 94011</a></li><li data-i="shield">Applications go to HR, separate from admissions</li></ul></div>
   <div class="formcard" id="jobForm"></div>
  </div></section>
 </div>
@@ -759,7 +893,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div style="display:grid;gap:24px">
    <div><h3 style="margin-bottom:8px">A little closer to our <em>world</em></h3><p class="mut" style="margin-bottom:18px">Shanti Niketan, Socol Vaddo, Assagao, Goa 403507</p>
     <div class="map"><iframe title="Map showing Shanti Niketan, Socol Vaddo, Assagao" src="https://www.google.com/maps?q=Socol+Vaddo,+Assagao,+Goa+403507&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    <div class="row" style="margin-top:16px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shanti+Niketan+School+Socol+Vaddo+Assagao+Goa" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="https://wa.me/919764794124" target="_blank" rel="noopener">WhatsApp</a><a class="btn line" href="tel:+919764794124">Call</a></div><p class="hint" style="margin-top:14px"><span class="draft">Draft: add Instagram and Facebook links</span></p></div></div>
+    <div class="row" style="margin-top:16px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shanti+Niketan+School+Socol+Vaddo+Assagao+Goa" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="https://wa.me/919764794124" target="_blank" rel="noopener"><svg class="wa-i" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="btn line" href="tel:+919764794124">Call</a></div><p class="hint" style="margin-top:14px"><span class="draft">Draft: add Instagram and Facebook links</span></p></div></div>
  </div></section>
 </div>
 
@@ -785,7 +919,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
  <section class="sec sage" id="safeguarding"><div class="wrap split" style="align-items:start">
   <div><span class="note">Safeguarding</span><h2 style="margin:8px 0 18px">Every child, <em>safe</em></h2><p class="lede" style="margin-bottom:16px">Keeping children safe comes first. Our safeguarding approach follows El Shaddai Charitable Trust's child protection policy.</p><p class="mut">If you have a concern about a child's safety or wellbeing, contact the Head Teacher, Jenifer Lobo, on +91 97647 94124 or at shantiniketan@childrescue.net.</p></div>
-  <ul class="ticks"><li><a href="https://childrescue.net/" target="_blank" rel="noopener">El Shaddai child protection policy</a> <span class="draft">Draft: link the exact policy page and adapt it for the school</span></li><li>Health and safety information <span class="draft">Draft: school to provide</span></li><li><a href="#privacy">Privacy policy</a></li><li><a href="#terms">Terms of use</a></li></ul>
+  <ul class="ticks"><li data-i="shield"><a href="https://childrescue.net/" target="_blank" rel="noopener">El Shaddai child protection policy</a> <span class="draft">Draft: link the exact policy page and adapt it for the school</span></li><li data-i="heart">Health and safety information <span class="draft">Draft: school to provide</span></li><li data-i="doc"><a href="#privacy">Privacy policy</a></li><li data-i="doc"><a href="#terms">Terms of use</a></li></ul>
  </div></section>
 </div>
 
@@ -801,19 +935,19 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 </div>
 </main>
 
-<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g2)" aria-hidden="true"><path d="M0 60V34c180-34 360-34 540-8s360 30 540 4 270-20 360-10v40z"/></svg>
+<svg class="wave" data-foot viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g2)" aria-hidden="true"><path d="M0 60V34c180-34 360-34 540-8s360 30 540 4 270-20 360-10v40z"/></svg>
 <footer class="site"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
  <div class="foot">
   <div style="display:grid;gap:14px;align-content:start"><b style="font:500 2rem var(--serif);color:#fff;font-variation-settings:'SOFT' 100">Shanti Niketan</b><p style="max-width:34ch">Learning to think through life. A school by <a href="https://childrescue.net/" target="_blank" rel="noopener" style="text-decoration:underline">El Shaddai</a>, nurturing children in Assagao since 1999.</p></div>
-  <div><h2>Explore</h2><ul><li><a href="#about">About Us</a></li><li><a href="#academics">Learning stages</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+  <div><h2>Explore</h2><ul><li><a href="#about">Our story</a></li><li><a href="#team">Our team</a></li><li><a href="#academics">Learning stages</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
   <div><h2>Join us</h2><ul><li><a href="#admissions">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#parents">Parents</a></li><li><a href="#safeguarding">Safeguarding</a></li></ul></div>
   <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a><br>Mon–Sat, 9 am–6 pm</p></div>
  </div>
  <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative.</span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
 </div></footer>
 <div class="dial" id="dial" hidden aria-hidden="true"><svg viewBox="0 0 54 32"><path d="M4 30a23 23 0 0 1 46 0" fill="none" stroke="#E6D5CD" stroke-width="2" stroke-dasharray="3 3"/><circle id="dsun" cx="4" cy="30" r="6" fill="#E8B54A" stroke="#2A1414" stroke-width="1.5"/></svg><div><b id="dtime">7:30 am</b><span id="dact">Sunrise</span></div></div>
-<a class="btn rust fab" href="#enquire">Enquire now</a>
-<nav class="dock" aria-label="Quick actions"><a href="tel:+919764794124">Call</a><a href="https://wa.me/919764794124" target="_blank" rel="noopener">WhatsApp</a><a class="p" href="#enquire">Enquire</a></nav>
+
+<nav class="dock" aria-label="Quick actions"><a href="tel:+919764794124">Call</a><a href="https://wa.me/919764794124" target="_blank" rel="noopener" class="dwa"><svg class="wa-i" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="p" href="#enquire" data-open="callback">Enquire</a></nav>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><button class="pv" id="lbp" type="button" aria-label="Previous photo">&#8592;</button><button class="nx" id="lbn" type="button" aria-label="Next photo">&#8594;</button><div class="box"><div id="lbpic"></div><p id="lbcap"></p></div></div>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Preschool","name":"Shanti Niketan School","alternateName":"Shanti Niketan Centre for Learning","foundingDate":"1999","address":{"@type":"PostalAddress","streetAddress":"Socol Vaddo","addressLocality":"Assagao","addressRegion":"Goa","postalCode":"403507","addressCountry":"IN"},"telephone":"+919764794124","email":"shantiniketan@childrescue.net","openingHours":"Mo-Sa 09:00-18:00","parentOrganization":{"@type":"NGO","name":"El Shaddai Charitable Trust","url":"https://childrescue.net/"}}</script>
@@ -858,6 +992,9 @@ $('#eqa').innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>
 const voice=l=>`<figure class="voice" style="margin:0">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><blockquote>“${l.q}”</blockquote><b>${l.n}</b><p class="mut" style="font-size:.94rem">${l.r}</p></div></figure>`;
 $('#voicesHome').innerHTML=LEAD.map(voice).join('');
 $('#leaders').innerHTML=LEAD.map(l=>`<figure class="voice" style="margin:0;align-items:start">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><h3 style="margin-bottom:4px">${l.n}</h3><p class="mut" style="font-size:.94rem;margin-bottom:14px">${l.r}</p><blockquote style="margin:0 0 12px;font:italic 400 1.25rem/1.35 var(--serif)">“${l.q}”</blockquote><p>${l.b}</p></div></figure>`).join('');
+$('#leaders2').innerHTML=LEAD.map((l,i)=>`<figure class="voice" style="margin:0;align-items:start">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><h3 style="margin-bottom:4px">${l.n}</h3><p class="mut" style="font-size:.94rem;margin-bottom:14px">${l.r}</p><blockquote style="margin:0 0 12px;font:italic 400 1.25rem/1.35 var(--serif)">“${l.q}”</blockquote><p style="margin-bottom:12px">${l.b}</p><span class="age"><svg class="ic" style="width:18px;height:18px;margin-right:6px" aria-hidden="true"><use href="#i-award"/></svg>${i==0?'Garshom International Award, 2020':'IIHM Teachers\' Day Award, 2023'}</span></div></figure>`).join('');
+$('#tgrid').innerHTML=[['Early Years','Toddler and Nursery'],['Early Years','Kindergarten'],['Primary','English'],['Primary','Mathematics'],['Primary','Science'],['Primary','Hindi'],['Primary','Global Perspectives'],['Library','Library in-charge']].map(t=>`<div class="tcard"><div class="tph"><svg aria-hidden="true"><use href="#i-small"/></svg></div><b>Teacher name</b><span>${t[1]}</span><em>${t[0]}</em></div>`).join('');
+{const tl=$('#tlist'),st=()=>tl.clientWidth*.7;$('#tlp').addEventListener('click',()=>tl.scrollBy({left:-st(),behavior:'smooth'}));$('#tln').addEventListener('click',()=>tl.scrollBy({left:st(),behavior:'smooth'}));tl.addEventListener('keydown',e=>{if(e.key=='ArrowRight')tl.scrollBy({left:st(),behavior:'smooth'});if(e.key=='ArrowLeft')tl.scrollBy({left:-st(),behavior:'smooth'});});}
 $('#thinkers').innerHTML=THINK.map(t=>`<div><div class="ph">${use(t[0],'')}</div><b>${t[1]}</b><span>${t[2]}</span></div>`).join('');
 $('#acts').innerHTML=ACTS.map((a,i)=>`<article class="card2" style="padding:14px">${ph(a[0],a[1],i==1?'arch r34':'r34')}<div style="padding:8px 8px 4px"><h3 style="margin-bottom:6px">${a[1]}</h3><p>${a[2]}</p></div></article>`).join('');
 const VS=[['Same-age classes moving at one speed','Mixed-age groups, by ability rather than age'],['Ranks, marks and comparison','A non-competitive space: each child at their own pace'],['Memorising for the test','"Checking for Understanding": applying what they learn'],['Most of the day at a desk','Play, gardens and weekly field trips'],['One teacher, many faces','Small classes where every child is known by name']];
@@ -903,12 +1040,13 @@ const enq=(p,title)=>`<h3 style="font-size:2rem;margin-bottom:4px">${title}</h3>
  <p class="hint">We use your details only to reply to this enquiry. See our <a href="#privacy">privacy policy</a>.</p><div><button class="btn rust" type="submit">Send enquiry</button></div></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
 $('#admForm').innerHTML=enq('a','Enquire about <em>admissions</em>');
 $('#homeForm').innerHTML=enq('h','Book a visit or <em>enquire</em>');
-$('#quick').innerHTML=`<span class="note">Admissions open</span><h2>Request a call back</h2><p class="hint" style="margin-bottom:14px">Three details, and we'll call you within 24 hours.</p><form novalidate data-ok="Thank you! We'll call you within 24 hours.">${fld('q-parent',"Parent's name",'text',1,'autocomplete="name"')}${fld('q-phone','Mobile number','tel',1,'autocomplete="tel" inputmode="tel"')}<div class="field gfield"><span class="lbl" id="q-glbl">Child's stage <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="q-glbl">${['Toddler','Nursery','Kindergarten','Grade 1–4'].map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div><div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="btn rust arrow" type="submit" style="width:100%">Call me back</button><p class="hint">Or WhatsApp <a href="https://wa.me/919764794124" target="_blank" rel="noopener" style="white-space:nowrap">+91 97647 94124</a></p></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
+$('#quick').innerHTML=`<span class="note">Admissions open</span><h2 id="cb-t">Request a call back</h2><p class="hint" style="margin-bottom:14px">Three details, and we'll call you within 24 hours.</p><form novalidate data-ok="Thank you! We'll call you within 24 hours.">${fld('q-parent',"Parent's name",'text',1,'autocomplete="name"')}${fld('q-phone','Mobile number','tel',1,'autocomplete="tel" inputmode="tel"')}<div class="field gfield"><span class="lbl" id="q-glbl">Child's stage <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="q-glbl">${['Toddler','Nursery','Kindergarten','Grade 1–4'].map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div><div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="btn rust arrow" type="submit" style="width:100%">Call me back</button><p class="hint"><svg class=\"wa-i\" style=\"width:16px;height:16px;vertical-align:-3px\" aria-hidden=\"true\"><use href=\"#i-wa\"/></svg> Or WhatsApp <a href="https://wa.me/919764794124" target="_blank" rel="noopener" style="white-space:nowrap">+91 97647 94124</a></p></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
 const FST=[['toddler','Toddler'],['nursery','Nursery'],['kg','Kindergarten'],['junior','Junior']];
-const fres=$('#fres');
+const fres=$('#fout'),mk=$('#mk');const AGE0=18,AGE1=120;
+const mark=(m,st)=>{$$('#ruler>div').forEach(d=>d.classList.toggle('on',d.dataset.s==st));if(m==null||m<AGE0||m>AGE1){mk.hidden=true;return;}mk.hidden=false;mk.style.left=((m-AGE0)/(AGE1-AGE0)*100).toFixed(1)+'%';};
 function finder(){const v=$('#dob').value;if(!v)return;const [y,mo,d]=v.split('-').map(Number);const b=new Date(y,mo-1,d),t=new Date();
  let m=(t.getFullYear()-b.getFullYear())*12+t.getMonth()-b.getMonth();if(t.getDate()<b.getDate())m--;
- if(m<0){fres.innerHTML='<p>That date is in the future. Please check the date of birth.</p>';return;}
+ if(m<0){mark(null);fres.innerHTML='<p>That date is in the future. Please check the date of birth.</p>';return;}
  const yrs=Math.floor(m/12),rem=m%12,age=`${yrs} year${yrs==1?'':'s'}${rem?`, ${rem} month${rem==1?'':'s'}`:''}`;
  let st=null,label='',extra='';
  if(m<18){label='A little young for now';extra='Children join from 18 months. Enquire now and we will keep a place in mind.';st='toddler';}
@@ -916,8 +1054,8 @@ function finder(){const v=$('#dob').value;if(!v)return;const [y,mo,d]=v.split('-
  else if(m<48){st='nursery';label='Nursery';extra='Making the most of the early years, 3–4 years.';}
  else if(m<72){st='kg';label='Kindergarten';extra='Independence, curiosity and values, 4–6 years.';}
  else if(m<120){st='junior';const g=Math.min(4,Math.max(1,yrs-5));label='Junior, around Grade '+g;extra='Cambridge-based primary, Grades 1–4. We will confirm the exact grade with you.';}
- else{fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>Beyond Grade 4</h3><p>Shanti Niketan teaches up to Grade 4. Call us and we can talk through options with you.</p><a class="btn line" href="tel:+919764794124">Call the school</a>`;return;}
- fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>${label}</h3><p>${extra}</p><div class="fstages">${FST.map(f=>`<span class="${f[0]==st?'on':''}">${f[1]}</span>`).join('')}</div><div class="row"><a class="btn rust arrow" href="#enquire-home" data-hgrade="${st}">Enquire for ${label.split(',')[0]}</a></div><p class="hint">Based on age today. The school will confirm the right stage.</p>`;}
+ else{mark(null);fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>Beyond Grade 4</h3><p>Shanti Niketan teaches up to Grade 4. Call us and we can talk through options with you.</p><a class="btn line" href="tel:+919764794124">Call the school</a>`;return;}
+ mark(m,st);fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>${label}</h3><p>${extra}</p><div class="row"><a class="btn rust arrow" href="#enquire-home" data-hgrade="${st}">Enquire for ${label.split(',')[0]}</a></div><p class="hint">Based on age today. The school will confirm the right stage.</p>`;}
 $('#dob').addEventListener('change',finder);$('#dob').max=new Date().toLocaleDateString('en-CA');
 document.addEventListener('click',e=>{const r=e.target.closest('[data-role]');if(r){const o=[...$('#j-role').options].find(x=>x.text==r.dataset.role);if(o)$('#j-role').value=o.text;}});
 document.addEventListener('click',e=>{const a=e.target.closest('[data-hgrade]');if(!a)return;const map={toddler:'Toddler',nursery:'Nursery',kg:'Kindergarten',junior:'Grade 1'};const r=$(`#homeForm input[value="${map[a.dataset.hgrade]}"]`);if(r)r.checked=true;});
@@ -941,38 +1079,54 @@ $$('form').forEach(f=>{
   const ok=f.nextElementSibling;ok.innerHTML=`<p class="note">${f.dataset.ok}</p><p class="hint" style="margin-top:8px">Preview only: this form is not connected yet, so nothing was sent.</p>`;f.hidden=true;ok.hidden=false;ok.focus();});});
 
 /* nav + router */
-const nav=$('#nav'),burger=$('#burger'),ddb=$('#ddb'),ddm=$('#ddm');
+const nav=$('#nav'),burger=$('#burger'),hdr=$('header.site');
 const menu=o=>{nav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu');};
-const closeDD=()=>{ddb.setAttribute('aria-expanded','false');ddm.classList.remove('open');};
+const closeDD=except=>$$('.dd').forEach(d=>{if(d===except)return;$('button',d).setAttribute('aria-expanded','false');$('.sub',d).classList.remove('open');});
 burger.addEventListener('click',()=>menu(!nav.classList.contains('open')));
-ddb.addEventListener('click',e=>{e.stopPropagation();const o=ddb.getAttribute('aria-expanded')!='true';ddb.setAttribute('aria-expanded',o);ddm.classList.toggle('open',o);});
-document.addEventListener('click',e=>{if(!e.target.closest('#dd'))closeDD();const s=e.target.closest('[data-stage]');if(s)setTimeout(()=>showStage(s.dataset.stage),0);const g=e.target.closest('[data-grade]');if(g)setTimeout(()=>pickGrade(g.dataset.grade),0);});
-document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
-const ROUTES=['home','about','academics','co-curricular','admissions','parents','gallery','careers','contact','privacy','terms'];
-const ALIAS={enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',day:'home',finder:'home','enquire-home':'home'};
-const TITLES={home:'Play-based Cambridge school in Assagao, Goa | Shanti Niketan',about:'Our story, philosophy and team | Shanti Niketan, Assagao',academics:'Learning stages: Toddler to Grade 4 | Shanti Niketan, Goa','co-curricular':'Sports and co-curricular life | Shanti Niketan, Goa',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
+$$('.dd>button').forEach(bt=>bt.addEventListener('click',e=>{e.stopPropagation();const d=bt.parentNode,o=bt.getAttribute('aria-expanded')!='true';closeDD(d);bt.setAttribute('aria-expanded',o);$('.sub',d).classList.toggle('open',o);}));
+document.addEventListener('click',e=>{if(!e.target.closest('.dd'))closeDD();const s=e.target.closest('[data-stage]');if(s)setTimeout(()=>showStage(s.dataset.stage),0);const g=e.target.closest('[data-grade]');if(g)setTimeout(()=>pickGrade(g.dataset.grade),0);});
+/* call-back drawer */
+const drawer=$('#callback');let dOpener=null;
+const openD=()=>{dOpener=document.activeElement;drawer.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>$('#q-parent').focus(),50);};
+const closeD=()=>{drawer.hidden=true;document.body.style.overflow='';dOpener&&dOpener.focus();};
+document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"]')){e.preventDefault();openD();}if(e.target.closest('[data-close]')||e.target===drawer)closeD();});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
+const ROUTES=['home','about','team','academics','co-curricular','admissions','parents','gallery','careers','contact','privacy','terms'];
+const ALIAS={enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
+const TITLES={home:'Play-based Cambridge school in Assagao, Goa | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',team:'Our team: leaders and teachers | Shanti Niketan, Goa',academics:'Learning stages: Toddler to Grade 4 | Shanti Niketan, Goa','co-curricular':'Sports and co-curricular life | Shanti Niketan, Goa',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
+const GROUPS={about:['about','team'],learn:['academics','co-curricular']};
+const wave=$('svg.wave[data-foot]');
 let last=null;
+function blendFoot(r){const secs=$$(`[data-r="${r}"] > section`);const lastSec=secs[secs.length-1];if(!lastSec||!wave)return;let bg=getComputedStyle(lastSec).backgroundColor;if(bg=='rgba(0, 0, 0, 0)')bg='transparent';wave.style.background=lastSec.classList.contains('dusk')?'#6E1216':bg;}
 function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(!ROUTES.includes(r))r='home';
  ROUTES.forEach(x=>{$(`[data-r="${x}"]`).hidden=x!=r;});
  $$('nav.main a').forEach(a=>a.getAttribute('href')=='#'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- ddb.classList.toggle('on',r=='academics'||r=='co-curricular');
- menu(false);closeDD();document.title=TITLES[r];photos($(`[data-r="${r}"]`));
+ $$('.dd').forEach(d=>$('button',d).classList.toggle('on',(GROUPS[d.dataset.g]||[]).includes(r)));
+ document.body.classList.toggle('onhome',r=='home');
+ menu(false);closeDD();document.title=TITLES[r];photos($(`[data-r="${r}"]`));blendFoot(r);
  if(ALIAS[h])setTimeout(()=>{const el=document.getElementById(h=='enquire-home'?'homeForm':h);el&&el.scrollIntoView({behavior:'smooth'});},30);
- else if(r!=last)window.scrollTo(0,0);last=r;}
-window.addEventListener('hashchange',go);go();
-/* day dial + rising sun (home only) */
-const dial=$('#dial'),sun=$('#sun'),dsun=$('#dsun'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const slots=$$('[data-r="home"] [data-time]');let curSlot=0,ticking=false;
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){curSlot=slots.indexOf(en.target);$('#dtime').textContent=en.target.dataset.time;$('#dact').textContent=en.target.dataset.act;}}),{rootMargin:'-45% 0px -45% 0px'});
+ else if(r!=last)window.scrollTo(0,0);last=r;onScroll();}
+/* day dial, parallax, header state */
+const dial=$('#dial'),dsun=$('#dsun'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const layers=$$('[data-par]');let ticking=false,mx=0;
+const slots=$$('[data-r="home"] [data-time]');
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){$('#dtime').textContent=en.target.dataset.time;$('#dact').textContent=en.target.dataset.act;}}),{rootMargin:'-45% 0px -45% 0px'});
 slots.forEach(x=>io.observe(x));
-function onScroll(){ticking=false;if(last!=='home'){dial.hidden=true;return;}
- const y=scrollY,max=document.documentElement.scrollHeight-innerHeight||1,pr=Math.min(1,y/max);
- dial.hidden=y<innerHeight*.6;
+function onScroll(){ticking=false;const y=scrollY;
+ hdr.classList.toggle('clear',last==='home'&&y<30);
+ if(last!=='home'){dial.hidden=true;return;}
+ const max=document.documentElement.scrollHeight-innerHeight||1,pr=Math.min(1,y/max);
+ dial.hidden=y<innerHeight*.7||y>max-260;
  const th=Math.PI*(1-pr);dsun.setAttribute('cx',(27+23*Math.cos(th)).toFixed(1));dsun.setAttribute('cy',(30-23*Math.sin(th)).toFixed(1));
- if(!RM)sun.style.transform=`translateY(${-Math.min(y*.35,160)}px)`;}
+ if(!RM&&innerWidth>700&&y<innerHeight*1.2)layers.forEach(l=>{const f=+l.dataset.par;l.style.transform=`translate3d(${(mx*f*40).toFixed(1)}px,${(y*f).toFixed(1)}px,0)`;});}
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
-addEventListener('hashchange',()=>setTimeout(onScroll,50));
-
+if(!RM&&matchMedia('(pointer:fine)').matches)$('.hero3').addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5);if(!ticking){ticking=true;requestAnimationFrame(onScroll);}});
+/* context icons on list items */
+$$('li[data-i]').forEach(li=>{li.classList.add('hasi');const w=document.createElement('span');while(li.firstChild)w.appendChild(li.firstChild);li.append(w);li.insertAdjacentHTML('afterbegin',`<svg class="li-i" aria-hidden="true"><use href="#i-${li.dataset.i}"/></svg>`);});
+const io2=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('seen');io2.unobserve(en.target);}}),{threshold:.3});
+$$('ul.ticks,ol.ticks').forEach(x=>io2.observe(x));
+{const h3=$('.hero3'),tr=$('.trust');const fit=()=>h3.style.setProperty('--tb',innerWidth<=700?tr.offsetHeight+'px':'0px');fit();addEventListener('resize',fit);}
+window.addEventListener('hashchange',go);go();
 }
 </script>
 </body>
