@@ -303,13 +303,19 @@ svg.wave[data-foot]{background:var(--cream)}
 .dusk .moonhills{display:none}.dusk{padding-bottom:clamp(40px,6vh,72px)}
 @media(prefers-reduced-motion:reduce){.ticks.seen li .li-i,.hero3 .kite{animation:none}}
 .fres{align-content:start;gap:16px;min-height:0}
-.ruler{position:relative;display:flex;gap:6px;padding-top:6px}
-.ruler>div{flex:var(--w);background:var(--sage);border-radius:14px;padding:10px 8px 12px;display:grid;justify-items:center;text-align:center;gap:2px;transition:background .3s,transform .3s;min-width:0}
-.ruler>div svg{width:34px;height:46px;filter:brightness(.55) saturate(1.6)}
-.ruler>div b{font:500 .95rem/1.1 var(--serif)}.ruler>div span{font-size:.74rem;color:var(--mut)}
-.ruler>div.on{background:var(--g);color:#fff;transform:translateY(-4px)}.ruler>div.on span{color:#F1D6D0}.ruler>div.on svg{filter:none}
-.ruler .mk{position:absolute;top:-10px;width:18px;height:18px;margin-left:-9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--rust);border:2px solid #fff;z-index:2;transition:left .5s}
-@media(max-width:560px){.ruler{flex-wrap:wrap}.ruler>div{flex:1 1 40%}.ruler .mk{display:none}}
+.ruler{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ruler>div{background:var(--sage);border-radius:14px;padding:12px 8px;display:grid;justify-items:center;text-align:center;gap:3px;transition:background .3s,transform .3s;min-width:0}
+.ruler>div svg{width:30px;height:42px;filter:brightness(.55) saturate(1.6)}
+.ruler>div b{font:500 .95rem/1.15 var(--serif);overflow-wrap:anywhere;hyphens:auto}
+.ruler>div span{font-size:.74rem;line-height:1.25;color:var(--mut)}
+.ruler>div.on{background:var(--g);color:#fff;transform:translateY(-3px)}.ruler>div.on span{color:#F1D6D0}.ruler>div.on svg{filter:none}
+.agebar{padding:14px 4px 22px}
+.segs{position:relative;display:flex;gap:3px;height:10px}
+.segs i{flex:var(--w);background:#EDD3CC;border-radius:99px;transition:background .3s}.segs i.on{background:var(--g)}
+.segs .mk{position:absolute;top:-6px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--rust);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:left .5s}
+.ticks2{position:relative;height:16px;margin-top:6px;font-size:.72rem;color:var(--mut)}
+.ticks2 span{position:absolute;transform:translateX(-50%);white-space:nowrap}.ticks2 span:first-child{transform:none}.ticks2 span:last-child{transform:translateX(-100%)}
+@media(max-width:1100px){.ruler{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .dock a{display:flex!important;align-items:center;justify-content:center;gap:6px}
 .tl2{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding:10px 4px 22px;grid-template-columns:none}
 .tl2::before{display:none}
@@ -639,12 +645,13 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <div><span class="note">For parents</span><h2 style="margin:8px 0 14px">Which programme is right for my <em>child?</em></h2><p class="lede">Enter your child's date of birth and we'll show the stage they would join.</p>
     <div class="field" style="max-width:320px;margin-top:22px"><label for="dob">Child's date of birth</label><input type="date" id="dob" name="dob"></div></div>
    <div class="fres" id="fres"><p class="note" style="font-size:1.3rem">Four stages, one journey</p>
-    <div class="ruler" id="ruler"><span class="mk" id="mk" hidden></span>
-     <div style="--w:1.5" data-s="toddler"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p1"/></svg><b>Toddler</b><span>18 mo–3</span></div>
-     <div style="--w:1" data-s="nursery"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg><b>Nursery</b><span>3–4</span></div>
-     <div style="--w:2" data-s="kg"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p3"/></svg><b>Kindergarten</b><span>4–6</span></div>
-     <div style="--w:4" data-s="junior"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg><b>Junior</b><span>Grades 1–4 · 6–10</span></div>
+    <div class="ruler" id="ruler">
+     <div data-s="toddler"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p1"/></svg><b>Toddler</b><span>18 months – 3</span></div>
+     <div data-s="nursery"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg><b>Nursery</b><span>3 – 4 years</span></div>
+     <div data-s="kg"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p3"/></svg><b>Kindergarten</b><span>4 – 6 years</span></div>
+     <div data-s="junior"><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg><b>Junior</b><span>Grades 1 – 4</span></div>
     </div>
+    <div class="agebar" aria-hidden="true"><div class="segs"><i style="--w:1.5" data-s="toddler"></i><i style="--w:1" data-s="nursery"></i><i style="--w:2" data-s="kg"></i><i style="--w:4" data-s="junior"></i><span class="mk" id="mk" hidden></span></div><div class="ticks2"><span style="left:0">1½</span><span style="left:17.6%">3</span><span style="left:29.4%">4</span><span style="left:52.9%">6</span><span style="left:100%">10 yrs</span></div></div>
     <div id="fout" aria-live="polite"><p class="mut">Enter a date of birth to see where your child fits.</p></div></div>
   </div>
  </div></section>
@@ -980,7 +987,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div><h2>Join us</h2><ul><li><a href="#admissions">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#parents">Parents</a></li><li><a href="#safeguarding">Safeguarding</a></li></ul></div>
   <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a><br>Mon–Sat, 9 am–6 pm</p></div>
  </div>
- <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative. <span style="opacity:.6">· Draft v7, 4 Dec</span></span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
+ <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative. <span style="opacity:.6">· Draft v8, 4 Dec</span></span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
 </div></footer>
 <div class="dial" id="dial" hidden aria-hidden="true"><svg viewBox="0 0 54 32"><path d="M4 30a23 23 0 0 1 46 0" fill="none" stroke="#E6D5CD" stroke-width="2" stroke-dasharray="3 3"/><circle id="dsun" cx="4" cy="30" r="6" fill="#E8B54A" stroke="#2A1414" stroke-width="1.5"/></svg><div><b id="dtime">7:30 am</b><span id="dact">Sunrise</span></div></div>
 
@@ -1080,7 +1087,7 @@ $('#homeForm').innerHTML=enq('h','Book a visit or <em>enquire</em>');
 $('#quick').innerHTML=`<span class="note">Admissions open</span><h2 id="cb-t">Request a call back</h2><p class="hint" style="margin-bottom:14px">Three details, and we'll call you within 24 hours.</p><form novalidate data-ok="Thank you! We'll call you within 24 hours.">${fld('q-parent',"Parent's name",'text',1,'autocomplete="name"')}${fld('q-phone','Mobile number','tel',1,'autocomplete="tel" inputmode="tel"')}<div class="field gfield"><span class="lbl" id="q-glbl">Child's stage <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="q-glbl">${['Toddler','Nursery','Kindergarten','Grade 1–4'].map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div><div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="btn rust arrow" type="submit" style="width:100%">Call me back</button><p class="hint"><svg class=\"wa-i\" style=\"width:16px;height:16px;vertical-align:-3px\" aria-hidden=\"true\"><use href=\"#i-wa\"/></svg> Or WhatsApp <a href="https://wa.me/919764794124" target="_blank" rel="noopener" style="white-space:nowrap">+91 97647 94124</a></p></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
 const FST=[['toddler','Toddler'],['nursery','Nursery'],['kg','Kindergarten'],['junior','Junior']];
 const fres=$('#fout'),mk=$('#mk');const AGE0=18,AGE1=120;
-const mark=(m,st)=>{$$('#ruler>div').forEach(d=>d.classList.toggle('on',d.dataset.s==st));if(m==null||m<AGE0||m>AGE1){mk.hidden=true;return;}mk.hidden=false;mk.style.left=((m-AGE0)/(AGE1-AGE0)*100).toFixed(1)+'%';};
+const mark=(m,st)=>{$$('#ruler>div,.segs i').forEach(d=>d.classList.toggle('on',d.dataset.s==st));if(m==null||m<AGE0||m>AGE1){mk.hidden=true;return;}mk.hidden=false;mk.style.left=((m-AGE0)/(AGE1-AGE0)*100).toFixed(1)+'%';};
 function finder(){const v=$('#dob').value;if(!v)return;const [y,mo,d]=v.split('-').map(Number);const b=new Date(y,mo-1,d),t=new Date();
  let m=(t.getFullYear()-b.getFullYear())*12+t.getMonth()-b.getMonth();if(t.getDate()<b.getDate())m--;
  if(m<0){mark(null);fres.innerHTML='<p>That date is in the future. Please check the date of birth.</p>';return;}
