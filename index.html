@@ -363,6 +363,42 @@ svg.wave[data-foot]{background:var(--cream)}
 @media(max-width:1000px){.bento{grid-template-columns:1fr 1fr;grid-template-areas:"a a" "b c" "d e" "f f" "g g"}.bx-photo{min-height:340px}}
 @media(max-width:600px){.bento{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"a a" "b c" "d e" "f f" "g g"}.bx{padding:16px;border-radius:18px}.bx b{font-size:1.08rem}.bx span{font-size:.86rem;line-height:1.45}.bx-ic{width:36px;height:36px;border-radius:10px}.bx-ic svg{width:20px;height:20px}.bx-photo{min-height:300px}.bx-photo b{font-size:1.6rem}.bx-wide{grid-template-columns:auto minmax(0,1fr)}.bx-wide .tlink{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.bx{transition:none}}
+/* Cambridge section */
+.cam{background:linear-gradient(180deg,#FFFBF7,#F7E6E0)}
+.cam-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.cert{margin:0;display:grid;gap:12px}
+.cert-in{aspect-ratio:1.414/1;background:#fff;border:1px solid #E6D5CD;border-radius:6px;box-shadow:0 30px 60px -30px rgba(94,15,18,.45),0 0 0 10px #FBF6F0,0 0 0 11px #E6D5CD;display:grid;place-content:center;justify-items:center;text-align:center;gap:6px;padding:8%;position:relative;transform:rotate(-1.2deg);background-image:repeating-linear-gradient(45deg,rgba(137,24,26,.025) 0 2px,transparent 2px 14px)}
+.cert-in::before{content:"";position:absolute;inset:14px;border:1.5px solid rgba(137,24,26,.25);border-radius:3px}
+.cert-seal{width:56px;height:56px;border-radius:50%;background:var(--g);display:grid;place-items:center;margin-bottom:6px}
+.cert-seal svg{width:30px;height:30px;color:#FFD9A8}
+.cert-k{font:600 .78rem var(--sans);color:var(--mut)}
+.cert-t{font:500 clamp(1.3rem,2.2vw,1.8rem)/1.15 var(--serif);color:var(--g)}
+.cert-n{font:italic 400 1.05rem var(--serif)}
+.cert-m{font-size:.85rem;color:var(--mut)}
+.cert figcaption{text-align:center}
+.cam-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+.cam-facts div{background:#fff;border:1px solid #EBD9D2;border-radius:16px;padding:14px 16px}
+.cam-facts dt{font:600 .8rem var(--sans);color:var(--rust);margin-bottom:4px}
+.cam-facts dd{margin:0;font-weight:500}
+@media(max-width:800px){.cam-grid{grid-template-columns:minmax(0,1fr)}.cert{max-width:440px}}
+@media(max-width:460px){.cam-facts{grid-template-columns:minmax(0,1fr)}}
+.trust-a{color:inherit;text-decoration:none;display:block}.trust-a:hover span{text-decoration:underline}
+.cam-grid{align-items:start!important}
+.cam-left{display:grid;gap:18px;position:sticky;top:100px}
+.cam-logo{border:1.5px dashed #C2611F;border-radius:16px;background:#fff;min-height:110px;display:grid;place-items:center;text-align:center;padding:16px;font:600 .9rem var(--sans);color:var(--mut)}
+.cam-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cam-stats div{background:#fff;border:1px solid #EBD9D2;border-radius:16px;padding:14px;text-align:center}
+.cam-stats b{display:block;font:500 1.7rem/1 var(--serif);color:var(--g)}.cam-stats span{font-size:.85rem;color:var(--mut)}
+.cert-in{aspect-ratio:1/1.414!important;transform:rotate(-1deg)!important;max-width:300px;margin:0 auto;padding:12%!important}
+.cam-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cam-cards>div{background:#fff;border:1px solid #EBD9D2;border-left:4px solid var(--g);border-radius:16px;padding:18px;display:grid;gap:6px;align-content:start}
+.cam-cards>div:nth-child(even){border-left-color:#C2611F}
+.cam-cards b{font:500 1.15rem var(--serif)}.cam-cards span:not(.bx-ic){color:var(--mut);font-size:.94rem}
+@media(max-width:800px){.cam-left{position:static}}
+@media(max-width:560px){.cam-cards{grid-template-columns:minmax(0,1fr)}}
+.cam-badge{display:grid;line-height:1.05;text-decoration:none;color:var(--g);border-left:2px solid #E6D5CD;padding:2px 0 2px 12px;margin-right:6px}
+.cam-badge span{font:600 1.05rem var(--serif)}.cam-badge small{font-size:.68rem;color:var(--mut)}
+@media(max-width:1250px){.cam-badge{display:none}}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -571,10 +607,10 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="dd" data-g="about"><button type="button" aria-expanded="false">About <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
    <div class="sub"><a href="#about">Our story</a><a href="#team">Our team</a><a href="#journey">Our journey</a><a href="#campus">Campus</a></div></div>
   <div class="dd" data-g="learn"><button type="button" aria-expanded="false">Learning <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-   <div class="sub"><a href="#academics">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div></div>
+   <div class="sub"><a href="#academics">Learning stages</a><a href="#cambridge">Cambridge curriculum</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div></div>
   <a href="#admissions">Admissions</a><a href="#parents">Parents</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
  </nav>
- <div class="row"><button type="button" class="btn rust hdr-cta" data-open="callback">Enquire now</button>
+ <div class="row"><a class="cam-badge" href="#cambridge" aria-label="Cambridge International School"><span>Cambridge</span><small>International School</small></a><button type="button" class="btn rust hdr-cta" data-open="callback">Enquire now</button>
  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </div></header>
 
@@ -622,7 +658,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <div><b>27</b><span>years of nurturing children, since 1999</span></div>
    <div><b>3,000+</b><span>children reached through El Shaddai</span></div>
    <div><b>18 mo – Gr 4</b><span>one caring school, four stages</span></div>
-   <div><b>Cambridge</b><span>based curriculum, play-led</span></div>
+   <div><a class="trust-a" href="#cambridge"><b>Cambridge</b><span>International School · see certificate</span></a></div>
    <div><b>Award-winning</b><span>founder and head teacher</span></div>
   </div>
  </section>
@@ -830,6 +866,35 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="subnav"><a href="#academics" class="on">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Academics</span><h1 style="margin:8px 0 22px">Big questions. Brighter <em>beginnings.</em></h1><p class="lede" style="margin-bottom:14px">A Cambridge-based curriculum that builds knowledge, confidence, creativity and values, starting in the Early Years, with ongoing teacher training.</p><span class="draft">Draft: confirm the exact Cambridge stage, e.g. Cambridge Primary</span></div>
   <figure class="ph arch framed r34" data-img="prog-4" data-alt="Children in a hands-on lesson"></figure></div></div></section>
+ <section class="sec cam" id="cambridge"><div class="wrap">
+  <div class="cam-grid">
+   <div class="cam-left">
+    <div class="cam-logo"><span>Official Cambridge International School logo</span></div>
+    <div class="cam-stats"><div><b>160+</b><span>countries</span></div><div><b>10,000+</b><span>Cambridge schools</span></div><div><b>1858</b><span>first Cambridge exams</span></div><div><b>3–19</b><span>ages the pathway covers</span></div></div>
+    <figure class="cert"><div class="cert-in"><span class="cert-seal" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-award"/></svg></span><p class="cert-k">Certificate of Registration</p><p class="cert-t">Shanti Niketan's Cambridge certificate</p><p class="cert-n">Scan to be added</p></div><figcaption><span class="draft">Draft: add the certificate scan and official logo files from the school; check the four Cambridge figures</span></figcaption></figure>
+   </div>
+   <div>
+    <span class="note">Cambridge International Education</span>
+    <h2 style="margin:8px 0 16px">Why Cambridge at Shanti <em>Niketan?</em></h2>
+    <p class="lede" style="margin-bottom:12px">Cambridge gives us a clear, internationally recognised structure. Our approach shapes how children live it: small mixed-age groups, play, nature, projects and teachers who know every child by name. A strong academic base, without the race.</p>
+    <dl class="cam-facts" style="margin-top:20px">
+     <div><dt>Centre number</dt><dd>IN·····</dd></div>
+     <div><dt>Registered since</dt><dd>Year to confirm</dd></div>
+     <div><dt>Programmes</dt><dd>Cambridge Early Years · Cambridge Primary (Grades 1–4)</dd></div>
+     <div><dt>Awarding body</dt><dd>Cambridge University Press &amp; Assessment</dd></div>
+    </dl>
+    <p style="margin-top:10px"><span class="draft">Draft: confirm centre number, year and programmes exactly as on the certificate</span></p>
+    <h3 style="margin:30px 0 14px;font-size:1.6rem">What this means for your <em>child</em></h3>
+    <div class="cam-cards">
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-book"/></svg></span><b>A strong foundation</b><span>Core subjects built step by step, so children understand, explain and apply what they learn.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><b>Options that stay open</b><span>A recognised international pathway if your family moves cities or countries.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-mind"/></svg></span><b>More than marks</b><span>Curiosity, communication and problem-solving grow alongside subject knowledge.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><b>Shaped around your child</b><span>The same Cambridge framework, lived the Shanti Niketan way: gently and at each child's pace.</span></div>
+    </div>
+    <div class="row" style="margin-top:24px"><a class="btn line arrow" href="#stages">See our learning stages</a><button type="button" class="btn rust" data-open="callback">Ask about the curriculum</button></div>
+   </div>
+  </div>
+ </div></section>
  <section class="sec sage"><div class="wrap">
   <div class="head"><span class="note">Our teaching</span><h2>Active minds. <em>Meaningful</em> learning.</h2><p class="lede">Classwork, homework and regular assessments follow a "Checking for Understanding" approach, so children apply what they learn instead of memorising it.</p></div>
   <div class="notes" id="approaches"></div>
@@ -987,7 +1052,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div><h2>Join us</h2><ul><li><a href="#admissions">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#parents">Parents</a></li><li><a href="#safeguarding">Safeguarding</a></li></ul></div>
   <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a><br>Mon–Sat, 9 am–6 pm</p></div>
  </div>
- <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative. <span style="opacity:.6">· Draft v8, 4 Dec</span></span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
+ <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative. <span style="opacity:.6">· Draft v9, 11 Dec</span></span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
 </div></footer>
 <div class="dial" id="dial" hidden aria-hidden="true"><svg viewBox="0 0 54 32"><path d="M4 30a23 23 0 0 1 46 0" fill="none" stroke="#E6D5CD" stroke-width="2" stroke-dasharray="3 3"/><circle id="dsun" cx="4" cy="30" r="6" fill="#E8B54A" stroke="#2A1414" stroke-width="1.5"/></svg><div><b id="dtime">7:30 am</b><span id="dact">Sunrise</span></div></div>
 
@@ -1136,7 +1201,7 @@ const closeD=()=>{drawer.hidden=true;document.body.style.overflow='';dOpener&&dO
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"]')){e.preventDefault();openD();}if(e.target.closest('[data-close]')||e.target===drawer)closeD();});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
 const ROUTES=['home','about','team','academics','co-curricular','admissions','parents','gallery','careers','contact','privacy','terms'];
-const ALIAS={enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
+const ALIAS={cambridge:'academics',enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
 const TITLES={home:'Play-based Cambridge school in Assagao, Goa | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',team:'Our team: leaders and teachers | Shanti Niketan, Goa',academics:'Learning stages: Toddler to Grade 4 | Shanti Niketan, Goa','co-curricular':'Sports and co-curricular life | Shanti Niketan, Goa',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
 const GROUPS={about:['about','team'],learn:['academics','co-curricular']};
 const wave=$('svg.wave[data-foot]');
