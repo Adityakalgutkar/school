@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v11 13-Dec">
+<meta name="build" content="v12 13-Dec">
 <meta name="description" content="Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Caveat:wght@500;700&family=Jost:wght@400;500;600&display=swap">
@@ -419,6 +419,14 @@ svg.wave[data-foot]{background:var(--cream)}
 .tt li.w{border-top-color:#C2611F}
 .tt b{font:500 1.3rem/1 var(--serif);color:var(--g)}.tt span{font-size:.88rem;font-weight:500}.tt em{font-style:normal;font-size:.76rem;color:var(--mut)}
 @media(max-width:800px){.tt{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:460px){.tt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cstages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cst{background:#fff;border:1px solid #EBD9D2;border-top:6px solid var(--g);border-radius:24px;padding:28px;display:grid;gap:12px;align-content:start;box-shadow:0 18px 40px -28px rgba(94,15,18,.35)}
+.cst-b{border-top-color:#C2611F}
+.cst-top{display:flex;justify-content:space-between;align-items:flex-start}
+.cst-top svg{width:56px;height:80px;filter:brightness(.55) saturate(1.6)}
+.cst h3{font-size:clamp(1.7rem,2.6vw,2.2rem)}.cst>p{color:var(--mut)}
+.cst .ticks{margin-top:6px}
+@media(max-width:760px){.cstages{grid-template-columns:minmax(0,1fr)}}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -894,8 +902,8 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    </div>
    <div>
     <span class="note">Cambridge International Education</span>
-    <h2 style="margin:8px 0 16px">Why Cambridge at Shanti <em>Niketan?</em></h2>
-    <p class="lede" style="margin-bottom:12px">In 2026, Shanti Niketan moved to the Cambridge curriculum, combining its child-centred philosophy with an internationally recognised framework. Cambridge gives us a clear structure. Our approach shapes how children live it: small mixed-age groups, play, nature, projects and teachers who know every child by name. A strong academic base, without the race.</p>
+    <h2 style="margin:8px 0 16px">Why choose Cambridge at Shanti <em>Niketan?</em></h2>
+    <p class="lede" style="margin-bottom:12px">For parents seeking a strong academic foundation with a more individual approach to learning. Our Cambridge curriculum is enriched through smaller class groups, hands-on projects, Atelier experiences and practical learning, combining academic rigour with creativity, curiosity and personal attention.</p>
     <dl class="cam-facts" style="margin-top:20px">
      <div><dt>Centre number</dt><dd>IA983</dd></div>
      <div><dt>Registered since</dt><dd>13 July 2026</dd></div>
@@ -903,15 +911,24 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
      <div><dt>Awarding body</dt><dd>Cambridge University Press &amp; Assessment</dd></div>
     </dl>
     
-    <h3 style="margin:30px 0 14px;font-size:1.6rem">What this means for your <em>child</em></h3>
+    <h3 style="margin:30px 0 14px;font-size:1.6rem">What does this mean for your <em>child?</em></h3>
     <div class="cam-cards">
-     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-book"/></svg></span><b>A strong foundation</b><span>Core subjects built step by step, so children understand, explain and apply what they learn.</span></div>
-     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><b>Options that stay open</b><span>A recognised international pathway if your family moves cities or countries.</span></div>
-     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-mind"/></svg></span><b>More than marks</b><span>Curiosity, communication and problem-solving grow alongside subject knowledge.</span></div>
-     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><b>Shaped around your child</b><span>The same Cambridge framework, lived the Shanti Niketan way: gently and at each child's pace.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-book"/></svg></span><b>A strong foundation in learning</b><span>Children build subject knowledge, develop understanding and learn to apply what they know with confidence.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><b>Opportunities for the future</b><span>A Cambridge education opens pathways to further studies and opportunities in India and around the world.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-mind"/></svg></span><b>Skills for life</b><span>Critical thinking, communication, creativity and problem-solving grow alongside academic learning.</span></div>
+     <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><b>Learning that values every child</b><span>Smaller groups, individual attention and hands-on experiences help children discover their strengths and develop at their own pace.</span></div>
     </div>
     <div class="row" style="margin-top:24px"><a class="btn line arrow" href="#stages">See our learning stages</a><button type="button" class="btn rust" data-open="callback">Ask about the curriculum</button></div>
    </div>
+  </div>
+ </div></section>
+ <section class="sec" id="cam-stages"><div class="wrap">
+  <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Our Cambridge stages</span><h2>Two stages, one <em>journey</em></h2></div>
+  <div class="cstages">
+   <article class="cst"><div class="cst-top"><span class="age">Ages 3–6</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg></div><h3>Early Years</h3><p>A happy and nurturing beginning where children learn through play, discovery and meaningful experiences. We encourage curiosity, creativity, communication and confidence in a caring environment.</p>
+    <ul class="ticks"><li data-i="play">Play-based learning</li><li data-i="sun">Nature and sensory exploration</li><li data-i="book">Language and early literacy</li><li data-i="hand">Creative activities</li><li data-i="heart">Social and emotional development</li></ul></article>
+   <article class="cst cst-b"><div class="cst-top"><span class="age">Ages 6–11</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg></div><h3>Primary Years</h3><p>An exciting stage of learning where children build knowledge, independence and critical thinking. The Cambridge Primary curriculum is enriched through projects, Atelier experiences and practical activities that connect learning to everyday life.</p>
+    <ul class="ticks"><li data-i="grad">Cambridge Primary curriculum</li><li data-i="hand">Atelier and creative learning</li><li data-i="explore">Project-based learning</li><li data-i="heart">Social and emotional development</li><li data-i="mind">Digital learning support</li></ul></article>
   </div>
  </div></section>
  <section class="sec sage"><div class="wrap">
@@ -1220,7 +1237,7 @@ const closeD=()=>{drawer.hidden=true;document.body.style.overflow='';dOpener&&dO
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"]')){e.preventDefault();openD();}if(e.target.closest('[data-close]')||e.target===drawer)closeD();});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
 const ROUTES=['home','about','team','academics','co-curricular','admissions','parents','gallery','careers','contact','privacy','terms'];
-const ALIAS={cambridge:'academics',enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
+const ALIAS={'cam-stages':'academics',cambridge:'academics',enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
 const TITLES={home:'Play-based Cambridge school in Assagao, Goa | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',team:'Our team: leaders and teachers | Shanti Niketan, Goa',academics:'Learning stages: Toddler to Grade 4 | Shanti Niketan, Goa','co-curricular':'Sports and co-curricular life | Shanti Niketan, Goa',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
 const GROUPS={about:['about','team'],learn:['academics','co-curricular']};
 const wave=$('svg.wave[data-foot]');
