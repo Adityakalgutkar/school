@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v13 13-Dec">
+<meta name="build" content="v14 13-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Caveat:wght@500;700&family=Jost:wght@400;500;600&display=swap">
@@ -452,6 +452,16 @@ nav.main a.nav-cam{color:var(--g);font-weight:600}
 @media(min-width:1101px) and (max-width:1320px){nav.main a,.dd>button{padding:8px 6px;font-size:.86rem}}
 @media(max-width:700px){.ann .acall{display:none}}
 @media(max-width:1400px){.brand small{display:none}.cam-badge{display:none!important}}
+/* contrast fixes: light cards inside dark sections */
+.formcard,.stage .card,.card2{color:var(--ink)}
+.formcard h3,.formcard label,.formcard .lbl{color:var(--ink)}
+.formcard .hint{color:var(--mut)}
+.dark .formcard a,.dusk .formcard a,.dark .stage .card a,.dark .card2 a{color:var(--g)}
+.dark .stage .card .tlink{color:var(--g)}
+.peach em,.peach .clock b,.peach .note{color:#9A4614}
+input[type=file]{font-size:.95rem;color:var(--ink)}
+input[type=file]::file-selector-button{font:500 .9rem var(--sans);border:1.5px solid var(--g);background:#fff;color:var(--g);border-radius:99px;padding:8px 16px;margin-right:12px;cursor:pointer}
+input[type=file]::file-selector-button:hover{background:var(--g);color:#fff}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
