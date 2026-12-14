@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v14 13-Dec">
+<meta name="build" content="v15 14-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Caveat:wght@500;700&family=Jost:wght@400;500;600&display=swap">
@@ -462,6 +462,27 @@ nav.main a.nav-cam{color:var(--g);font-weight:600}
 input[type=file]{font-size:.95rem;color:var(--ink)}
 input[type=file]::file-selector-button{font:500 .9rem var(--sans);border:1.5px solid var(--g);background:#fff;color:var(--g);border-radius:99px;padding:8px 16px;margin-right:12px;cursor:pointer}
 input[type=file]::file-selector-button:hover{background:var(--g);color:#fff}
+/* v15 designer pass */
+.wafloat{position:fixed;right:20px;bottom:20px;z-index:46;display:flex;align-items:center;gap:0;height:58px;min-width:58px;padding:0 15px;border-radius:99px;background:#1F8F4E;color:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:600;text-decoration:none;transition:gap .25s,padding .25s}
+.wafloat svg{width:26px;height:26px;flex:none;fill:currentColor}
+.wafloat span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .3s}
+.wafloat:hover,.wafloat:focus-visible{gap:10px;padding-right:20px}.wafloat:hover span,.wafloat:focus-visible span{max-width:140px}
+@media(max-width:700px){.wafloat{display:none}}
+.dial{bottom:92px!important}
+.tt{grid-template-columns:repeat(6,minmax(0,1fr))!important;align-items:stretch}
+.tt li{align-content:start;min-height:96px}
+@media(max-width:800px){.tt{grid-template-columns:repeat(3,minmax(0,1fr))!important}}@media(max-width:460px){.tt{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.clock,.why-head .clock{margin:0 0 22px!important}
+.clock+.head,.clock+.headrow,.clock+h2,.clock+.split{margin-top:0!important}
+.clock+.head h2,.clock+.headrow h2,.why-head .clock+h2{margin-top:0}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.mv article{display:grid;gap:18px;align-content:start}
+.mv p{font:400 clamp(1.5rem,2.6vw,2.1rem)/1.25 var(--serif);margin:0}
+.phold{margin:0;aspect-ratio:16/9;border-radius:22px;border:2px dashed rgba(251,246,240,.45);background:rgba(251,246,240,.08);display:grid;place-items:center;align-content:center;gap:8px;color:#F3DCCF;text-align:center;font-size:.92rem}
+.phold svg{width:40px;height:40px;stroke:currentColor;fill:none;stroke-width:1.6}
+@media(max-width:800px){.mv{grid-template-columns:minmax(0,1fr)}}
+.clock+.split{align-items:start!important}
+.toteam{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -687,35 +708,56 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <svg class="lay" data-par=".10" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 560C180 470 360 520 560 540S900 450 1120 500 1440 470 1440 470V900H0z" fill="#EBD9C8"/><path d="M0 610C260 560 520 600 760 590S1200 540 1440 600V900H0z" fill="#CFD8C0"/></svg>
   <svg class="lay" data-par=".18" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
    <path d="M0 660C240 620 520 650 760 645S1200 610 1440 650V900H0z" fill="#A9C2A3"/>
-   <g transform="translate(700 420) scale(.85)"><path d="M60 330C70 230 40 120 80 30" fill="none" stroke="#6B4F3A" stroke-width="13" stroke-linecap="round"/><g fill="#3E6B4C"><ellipse cx="30" cy="30" rx="70" ry="13" transform="rotate(22 80 30)"/><ellipse cx="130" cy="28" rx="70" ry="13" transform="rotate(-22 80 30)"/><ellipse cx="80" cy="-6" rx="13" ry="46"/><ellipse cx="24" cy="58" rx="62" ry="12" transform="rotate(48 80 30)"/><ellipse cx="136" cy="58" rx="62" ry="12" transform="rotate(-48 80 30)"/></g><circle cx="72" cy="44" r="8" fill="#6B4F3A"/><circle cx="88" cy="46" r="8" fill="#6B4F3A"/></g>
-   <g transform="translate(1330 430) scale(.8)"><path d="M60 330C50 230 90 120 70 30" fill="none" stroke="#6B4F3A" stroke-width="12" stroke-linecap="round"/><g fill="#335C40"><ellipse cx="20" cy="30" rx="68" ry="13" transform="rotate(26 70 30)"/><ellipse cx="120" cy="30" rx="68" ry="13" transform="rotate(-18 70 30)"/><ellipse cx="70" cy="-4" rx="12" ry="44"/><ellipse cx="14" cy="60" rx="60" ry="12" transform="rotate(52 70 30)"/><ellipse cx="126" cy="60" rx="60" ry="12" transform="rotate(-46 70 30)"/></g></g>
-   <g transform="translate(1250 590) scale(.9)"><rect x="-12" y="40" width="24" height="110" rx="4" fill="#6B4F3A"/><circle r="70" fill="#3E6B4C"/><circle cx="-54" cy="34" r="46" fill="#335C40"/><circle cx="56" cy="30" r="48" fill="#335C40"/><g fill="#E8B54A"><ellipse cx="-26" cy="18" rx="7" ry="10"/><ellipse cx="30" cy="-10" rx="7" ry="10"/><ellipse cx="54" cy="44" rx="7" ry="10"/><ellipse cx="-6" cy="-40" rx="7" ry="10"/></g></g>
+   <g transform="translate(610 430) scale(.82)"><path d="M60 330C70 230 40 120 80 30" fill="none" stroke="#6B4F3A" stroke-width="13" stroke-linecap="round"/><g fill="#3E6B4C"><ellipse cx="30" cy="30" rx="70" ry="13" transform="rotate(22 80 30)"/><ellipse cx="130" cy="28" rx="70" ry="13" transform="rotate(-22 80 30)"/><ellipse cx="80" cy="-6" rx="13" ry="46"/><ellipse cx="24" cy="58" rx="62" ry="12" transform="rotate(48 80 30)"/><ellipse cx="136" cy="58" rx="62" ry="12" transform="rotate(-48 80 30)"/></g><circle cx="72" cy="44" r="8" fill="#6B4F3A"/><circle cx="88" cy="46" r="8" fill="#6B4F3A"/></g>
+   <g transform="translate(1370 440) scale(.78)"><path d="M60 330C50 230 90 120 70 30" fill="none" stroke="#6B4F3A" stroke-width="12" stroke-linecap="round"/><g fill="#335C40"><ellipse cx="20" cy="30" rx="68" ry="13" transform="rotate(26 70 30)"/><ellipse cx="120" cy="30" rx="68" ry="13" transform="rotate(-18 70 30)"/><ellipse cx="70" cy="-4" rx="12" ry="44"/><ellipse cx="14" cy="60" rx="60" ry="12" transform="rotate(52 70 30)"/><ellipse cx="126" cy="60" rx="60" ry="12" transform="rotate(-46 70 30)"/></g></g>
+   <g transform="translate(1320 600) scale(.85)"><rect x="-12" y="40" width="24" height="110" rx="4" fill="#6B4F3A"/><circle r="70" fill="#3E6B4C"/><circle cx="-54" cy="34" r="46" fill="#335C40"/><circle cx="56" cy="30" r="48" fill="#335C40"/><g fill="#E8B54A"><ellipse cx="-26" cy="18" rx="7" ry="10"/><ellipse cx="30" cy="-10" rx="7" ry="10"/><ellipse cx="54" cy="44" rx="7" ry="10"/><ellipse cx="-6" cy="-40" rx="7" ry="10"/></g></g>
   </svg>
-  <svg class="lay" data-par=".26" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Shanti Niketan as a Goan house among palms, with a child raising their arms in the courtyard">
-   <g transform="translate(790 520)" stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M-30 70L210 -18 450 70z" fill="#89181A"/><path d="M-30 70L210 -18 450 70" fill="none" stroke-width="3"/>
-    <path d="M10 56l24-9M70 34l24-9M140 9l24-9M250 2l24 9M320 27l24 9M390 52l24 9" stroke="#E7B9A9" stroke-width="3"/>
-    <rect x="0" y="68" width="420" height="190" fill="#F4E2C6"/>
-    <rect x="150" y="96" width="120" height="30" rx="4" fill="#89181A"/><text x="210" y="116" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="15" fill="#FBF6F0" stroke="none" letter-spacing=".5">Shanti Niketan</text>
-    <g fill="#5E0F12"><path d="M30 214v-60a26 26 0 0 1 52 0v60z"/><path d="M106 214v-60a26 26 0 0 1 52 0v60z"/><path d="M262 214v-60a26 26 0 0 1 52 0v60z"/><path d="M338 214v-60a26 26 0 0 1 52 0v60z"/></g>
-    <g fill="none" stroke="#FBF6F0" stroke-width="4"><path d="M30 154a26 26 0 0 1 52 0M106 154a26 26 0 0 1 52 0M262 154a26 26 0 0 1 52 0M338 154a26 26 0 0 1 52 0"/></g>
-    <path d="M182 258v-82a28 28 0 0 1 56 0v82z" fill="#E8B54A"/>
-    <rect x="-20" y="236" width="460" height="24" fill="#E7B9A9"/><rect x="-20" y="230" width="460" height="10" fill="#FBF6F0"/>
-    <g fill="#FBF6F0"><rect x="-6" y="196" width="10" height="40"/><rect x="96" y="196" width="10" height="40"/><rect x="316" y="196" width="10" height="40"/><rect x="416" y="196" width="10" height="40"/></g>
+  <svg class="lay" data-par=".26" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Shanti Niketan School: a two-storey Goan school with an arched verandah, red tiled roof and the school emblem, among palms">
+   <g transform="translate(730 452) scale(.88)" stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round">
+    <!-- main roof (Mangalore tiles) -->
+    <path d="M-24 116L44 62H496L564 116z" fill="#89181A"/>
+    <g stroke="#E7B9A9" stroke-width="2" fill="none"><path d="M20 112L40 66"/><path d="M64 112L80 66"/><path d="M108 112L120 66"/><path d="M152 112L160 66"/><path d="M196 112L200 66"/><path d="M240 112L240 66"/><path d="M284 112L280 66"/><path d="M328 112L320 66"/><path d="M372 112L360 66"/><path d="M416 112L400 66"/><path d="M460 112L440 66"/><path d="M504 112L480 66"/></g>
+    <path d="M-24 116H564" stroke-width="3"/>
+    <!-- upper floor -->
+    <rect x="0" y="116" width="540" height="84" fill="#F4E2C6"/>
+    <g fill="#5E0F12"><rect x="30" y="132" width="40" height="48" rx="3"/><rect x="98" y="132" width="40" height="48" rx="3"/><rect x="166" y="132" width="40" height="48" rx="3"/><rect x="370" y="132" width="40" height="48" rx="3"/><rect x="438" y="132" width="40" height="48" rx="3"/><rect x="506" y="132" width="40" height="48" rx="3"/></g><g fill="none" stroke="#FBF6F0" stroke-width="4"><path d="M26 130h48"/><path d="M94 130h48"/><path d="M162 130h48"/><path d="M366 130h48"/><path d="M434 130h48"/><path d="M502 130h48"/></g>
+    <rect x="-8" y="198" width="556" height="10" fill="#FBF6F0"/>
+    <!-- ground floor arched verandah -->
+    <rect x="0" y="208" width="540" height="92" fill="#F4E2C6"/>
+    <g fill="#5E0F12"><path d="M28 300v-52a22 22 0 0 1 44 0v52z"/><path d="M96 300v-52a22 22 0 0 1 44 0v52z"/><path d="M164 300v-52a22 22 0 0 1 44 0v52z"/><path d="M368 300v-52a22 22 0 0 1 44 0v52z"/><path d="M436 300v-52a22 22 0 0 1 44 0v52z"/><path d="M504 300v-52a22 22 0 0 1 44 0v52z"/></g>
+    <g fill="#FBF6F0" stroke="none"><rect x="20" y="232" width="8" height="68"/><rect x="88" y="232" width="8" height="68"/><rect x="156" y="232" width="8" height="68"/><rect x="224" y="232" width="8" height="68"/><rect x="360" y="232" width="8" height="68"/><rect x="428" y="232" width="8" height="68"/><rect x="496" y="232" width="8" height="68"/><rect x="564" y="232" width="8" height="68"/></g>
+    <rect x="-12" y="300" width="564" height="18" fill="#E7B9A9"/>
+    <!-- central entrance block -->
+    <rect x="200" y="44" width="140" height="274" fill="#FAEDD8"/>
+    <path d="M188 52L270 -4 352 52z" fill="#89181A"/>
+    <path d="M188 52H352" stroke-width="3"/>
+    <circle cx="270" cy="86" r="27" fill="#89181A" stroke="#FBF6F0" stroke-width="4"/>
+    <g fill="none" stroke="#FBF6F0" stroke-width="2.6" stroke-linecap="round"><path d="M256 96c5-3 9-3 14 0 5-3 9-3 14 0M256 91c5-3 9-3 14 0 5-3 9-3 14 0"/><path d="M270 88v-8M270 80l-7-8M270 80l7-8"/></g>
+    <circle cx="270" cy="69" r="3.2" fill="#FBF6F0" stroke="none"/>
+    <rect x="212" y="124" width="116" height="26" rx="3" fill="#89181A"/>
+    <text x="270" y="142" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="13" fill="#FBF6F0" stroke="none" letter-spacing=".6">SHANTI NIKETAN</text>
+    <path d="M238 200v-24a32 32 0 0 1 64 0v24z" fill="#5E0F12"/><path d="M238 176a32 32 0 0 1 64 0" fill="none" stroke="#FBF6F0" stroke-width="4"/>
+    <path d="M232 318v-72a38 38 0 0 1 76 0v72z" fill="#E8B54A"/><path d="M270 246v72" stroke-width="2"/>
+    <path d="M222 318h96v8h-96zM214 326h112v8H214z" fill="#E7B9A9"/>
+    <!-- flagpole -->
+    <path d="M-46 318V40" stroke="#6B4F3A" stroke-width="4"/>
+    <g stroke="none"><rect x="-44" y="42" width="48" height="11" fill="#F28C28"/><rect x="-44" y="53" width="48" height="11" fill="#FFFFFF"/><rect x="-44" y="64" width="48" height="11" fill="#138808"/><circle cx="-20" cy="58.5" r="4" fill="none" stroke="#000080" stroke-width="1.2"/></g>
    </g>
   </svg>
   <svg class="lay" data-par=".34" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
    <path d="M0 790C300 740 600 800 900 770S1300 750 1440 780V900H0z" fill="#2F4A37"/>
-   <g transform="translate(880 772)"><circle cy="-62" r="11" fill="#2A1414"/><path d="M0-50v40M0-44l-20-28M0-44l20-28M0-10l-12 30M0-10l12 30" stroke="#2A1414" stroke-width="7" stroke-linecap="round" fill="none"/></g>
-   <g transform="translate(930 780) scale(.85)"><circle cy="-62" r="11" fill="#5E0F12"/><path d="M0-50v40M0-40l-18 14M0-40l20-10M0-10l-10 30M0-10l10 30" stroke="#5E0F12" stroke-width="7" stroke-linecap="round" fill="none"/></g>
-   <path d="M960 900C976 860 1000 810 1012 780H1058C1070 810 1100 860 1130 900z" fill="#E7B9A9"/>
+   <g transform="translate(870 752)"><circle cy="-62" r="11" fill="#2A1414"/><path d="M0-50v40M0-44l-20-28M0-44l20-28M0-10l-12 30M0-10l12 30" stroke="#2A1414" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+   <g transform="translate(1200 760) scale(.85)"><circle cy="-62" r="11" fill="#5E0F12"/><path d="M0-50v40M0-40l-18 14M0-40l20-10M0-10l-10 30M0-10l10 30" stroke="#5E0F12" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+   <path d="M900 900C920 850 950 780 955 760H990C996 780 1020 850 1040 900z" fill="#E7B9A9"/>
+   <g stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round"><path d="M640 760H935V744H640z" fill="#F4E2C6"/><path d="M1005 760H1290V744H1005z" fill="#F4E2C6"/><rect x="923" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="993" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="919" y="698" width="32" height="10" fill="#89181A"/><rect x="989" y="698" width="32" height="10" fill="#89181A"/></g>
+   <g stroke="#2A1414" stroke-width="3" fill="none" stroke-linecap="round"><path d="M1150 760l-70-58h-14v58M1066 702v-14"/><path d="M1070 760v-60" stroke="#C2611F" stroke-width="6"/><path d="M1078 704l64 50" stroke="#C2611F" stroke-width="10"/></g>
    <g color="#FBF6F0"><use href="#champa" x="230" y="800" width="26" height="26"/><use href="#champa" x="1120" y="790" width="22" height="22"/><use href="#champa" x="1290" y="815" width="28" height="28"/><use href="#champa" x="90" y="822" width="20" height="20"/><use href="#champa" x="560" y="815" width="18" height="18"/></g>
   </svg>
   <div class="wrap hero3-copy">
    <a class="cam-pill rv" href="#cambridge"><span class="cp-ic"><svg aria-hidden="true"><use href="#i-award"/></svg></span><span><b>Registered Cambridge International School</b><small>Centre IA983 · Assagao, Goa</small></span></a>
    <h1 class="rv">Learning to think through <span class="squig">life.<svg aria-hidden="true"><use href="#squig"/></svg></span></h1>
    <p class="lede rv">A Cambridge International School in Assagao, where children from 18 months to Grade 4 learn through play, nature and real experiences, at their own pace.</p>
-   <div class="row rv"><button type="button" class="btn rust arrow" data-open="callback">Request a call back</button><a class="btn line" href="#cambridge">Our Cambridge curriculum</a><a class="btn wa" href="https://wa.me/919764794124" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
+   <div class="row rv"><button type="button" class="btn rust arrow" data-open="callback">Request a call back</button><a class="btn line" href="#cambridge">Our Cambridge curriculum</a></div>
   </div>
   <div class="trust" aria-label="Shanti Niketan at a glance">
    <div class="t-cam"><a class="trust-a" href="#cambridge"><b>Cambridge</b><span>International School · centre IA983</span></a></div>
@@ -725,6 +767,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <div><b>Award-winning</b><span>founder and head teacher</span></div>
   </div>
  </section>
+ <a class="wafloat" href="https://wa.me/919764794124" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Chat with us</span></a>
  <div class="drawer" id="callback" hidden role="dialog" aria-modal="true" aria-labelledby="cb-t"><div class="drawer-box"><button type="button" class="drawer-x" data-close aria-label="Close">&times;</button><div class="quick" id="quick"></div></div></div>
  <div class="marq" aria-hidden="true"><div class="track" id="marq"></div></div>
  <!-- cambridge on home -->
@@ -803,16 +846,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   </div>
  </div></section>
 
- <!-- 10:00 learning -->
- <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g);background:var(--sage)" aria-hidden="true"><path d="M0 60V30c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v30z"/></svg>
- <section class="sec dark slot" data-time="10:00 am" data-act="Academic hours" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
-  <div class="clock"><b>10:00</b><span>am · academic hours</span></div>
-  <div class="headrow"><div class="head" style="margin:0"><h2>Little steps. <em>Lasting</em> foundations.</h2><p class="lede">Four programmes, one path, from first sprout to strong roots.</p></div><a class="btn light" href="#academics">Explore academics</a></div>
-  <div class="path" id="progs"></div>
- </div></section>
- <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g);transform:scaleY(-1)" aria-hidden="true"><path d="M0 60V30c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v30z"/></svg>
 
- <!-- 11:30 explore -->
  <section class="sec slot" data-time="11:30 am" data-act="After the short break"><div class="wrap">
   <div class="clock"><b>11:30</b><span>am · back from the short break</span></div>
   <div class="head" style="text-align:center;margin-inline:auto"><h2>Explore. Question. <em>Apply.</em></h2><p class="lede" style="margin-inline:auto">Every idea moves through three stages, so learning connects to a child's own life.</p></div>
@@ -820,20 +854,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
 
 
- <!-- different -->
- <section class="sec sage" data-time="1:20 pm" data-act="Lunch break"><div class="wrap">
-  <div class="clock"><b>1:20</b><span>pm · lunch break</span></div>
-  <div class="head"><h2>Why a day here feels <em>different</em></h2><p class="lede">The same school hours can be spent very differently. Here's how ours are spent.</p></div>
-  <div class="vs" id="vs"><div class="vs-h"><span>In many classrooms</span><span>At Shanti Niketan</span></div></div>
- </div></section>
 
- <!-- rooted -->
- <section class="sec dark"><div class="wrap split">
-  <div><span class="note">Rooted in Goa since 1999</span><h2 style="margin:8px 0 20px">Of Goa, for Goa's <em>children</em></h2><p class="lede" style="margin-bottom:28px">Shanti Niketan isn't new to Goa. It grew from El Shaddai's work with children and families across the state, and that heart still shapes every day.</p>
-   <div class="roots"><div><b>27</b><span>years in North Goa, first in Saligao, now in Assagao</span></div><div><b>3,000+</b><span>students reached across Goa through El Shaddai</span></div><div><b>1999</b><span>founded to support children from vulnerable families</span></div></div></div>
-  <figure class="ph arch r34" data-img="g08" data-alt="Children and teachers together at Shanti Niketan" style="max-width:380px;width:100%;margin-left:auto;border:2px solid #3D0A0C;box-shadow:8px 8px 0 var(--rust)"></figure>
- </div></section>
- <!-- 1:00 play -->
  <section class="sec peach slot" data-time="1:50 pm" data-act="Co-curricular time" style="overflow:hidden"><div class="wrap">
   <div class="clock"><b>1:50</b><span>pm · co-curricular time</span></div>
   <div class="headrow"><div class="head" style="margin:0"><h2>Room to play. Space to <em>become.</em></h2><p class="lede">Hover or tap a panel to step inside: sport, art, nature, stories and more.</p></div>
@@ -841,15 +862,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="panels" id="panels"></div>
  </div></section>
 
- <!-- 2:30 story -->
- <section class="sec"><div class="wrap">
-  <div class="head"><h2>Led with <em>purpose</em></h2></div>
-  <div class="grid g2" style="gap:56px" id="voicesHome"></div>
- </div></section>
 
-
-
- <!-- parent voices -->
  <section class="sec sage"><div class="wrap">
   <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Parent voices</span><h2>What families <em>say</em></h2></div>
   <div class="grid g3" aria-label="Parent stories coming soon"><figure class="quote"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H10zm18 0c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H28z" fill="currentColor"/></svg><span class="sk w90"></span><span class="sk w80"></span><span class="sk w60"></span><figcaption><span class="sk w40"></span></figcaption></figure><figure class="quote"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H10zm18 0c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H28z" fill="currentColor"/></svg><span class="sk w90"></span><span class="sk w80"></span><span class="sk w60"></span><figcaption><span class="sk w40"></span></figcaption></figure><figure class="quote"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H10zm18 0c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H28z" fill="currentColor"/></svg><span class="sk w90"></span><span class="sk w80"></span><span class="sk w60"></span><figcaption><span class="sk w40"></span></figcaption></figure></div>
@@ -859,13 +872,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Admissions made simple</span><h2>Joining takes four easy <em>steps</em></h2></div>
   <div class="steps"><div><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg><h3>Enquire</h3><p>Fill in the short form or WhatsApp us. We reply within 24 hours.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-explore"/></svg><h3>Visit</h3><p>Walk through the classrooms and garden and meet the teachers.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><h3>Apply</h3><p>We share the form, documents list and fee schedule.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>Join</h3><p>Complete the forms and we'll plan your child's first gentle days.</p></div></div>
   <div class="row" style="justify-content:center;margin-top:36px"><a class="btn rust arrow" href="#enquire-home">Start with an enquiry</a><a class="btn line" href="tel:+919764794124">Call +91 97647 94124</a></div>
-  <div class="faq" style="max-width:820px;margin:64px auto 0">
-   <details><summary>What ages do you take?</summary><p>From 18 months (Toddler) through Nursery, Kindergarten and Junior Grades 1 to 4.</p></details>
-   <details><summary>Which curriculum do you follow?</summary><p>The Cambridge curriculum. Shanti Niketan is a registered Cambridge International School (centre IA983), and we teach through play, activity and inquiry, with Montessori, Waldorf and Froebel ideas in the early years.</p></details>
-   <details><summary>What are the school hours?</summary><p>School runs from 9 am to 4 pm.</p></details>
-   <details><summary>How big are the classes?</summary><p>Classes are small and mixed-age, so teachers know every child well. Ask us for the exact numbers for your child's stage.</p></details>
-   <details><summary>Can we visit first?</summary><p>Yes. Enquire or call and we'll arrange a time that suits you, Monday to Saturday.</p></details>
-  </div>
+  <p style="text-align:center;margin-top:28px"><a class="tlink arrow" href="#admissions">Read common questions about admissions&nbsp;</a></p>
  </div></section>
  <!-- 4:00 dusk -->
  <section class="dusk slot" data-time="4:00 pm" data-act="Home time"><div class="wrap">
@@ -888,19 +895,16 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="head"><span class="note">Our journey</span><h2>Big ideas begin with a little <em>care</em></h2><p class="lede">Established in 1999 in Saligao by Julia Kurian, Shanti Niketan Centre for Learning is an initiative of El Shaddai Charitable Trust. It began by providing education to children from slum and street-connected communities through a play-way, child-centred approach. The school later moved to Assagao and, in 2026, transitioned to the Cambridge curriculum, combining its child-centred philosophy with an internationally recognised educational framework.</p></div>
   <ol class="tl tl2" id="tlist" tabindex="0" aria-label="Our journey, scroll sideways"><li><b>1999</b><h3>A small house in Saligao</h3><p>Shanti Niketan Centre for Learning opens as an El Shaddai initiative, using a play-way, child-centred approach.</p></li><li><b>2001</b><h3>A new home in Assagao</h3><p>The school moves to Socol Vaddo, Assagao, with room for classrooms, a courtyard and play.</p></li><li><b>2004</b><h3>Jenifer Lobo joins</h3><p>She starts as a pre-primary teacher and goes on to teach the higher classes.</p></li><li><b>2011</b><h3>A new Head Teacher</h3><p>Jenifer Lobo becomes Head Teacher and leads the teaching team.</p></li><li><b>2020</b><h3>Recognition for the founder</h3><p>Julia Kurian receives the Garshom International Award.</p></li><li><b>2023</b><h3>Recognition for teaching</h3><p>Jenifer Lobo receives an IIHM Teachers' Day Award.</p></li><li><b>2026</b><h3>A Cambridge International School</h3><p>Shanti Niketan registers with Cambridge (centre IA983) and moves to the Cambridge curriculum.</p></li><li><b>Today</b><h3>18 months to Grade 4</h3><p>A Cambridge school with a child-centred heart, part of El Shaddai's work that reaches 3,000+ students across Goa.</p></li></ol><div class="row" style="margin-top:18px"><div class="strip-nav"><button type="button" id="tlp" aria-label="Earlier">&#8592;</button><button type="button" id="tln" aria-label="Later">&#8594;</button></div><span class="hint">Scroll sideways through our story</span></div>
  </div></section>
- <section class="sec dark"><div class="wrap grid g2" style="gap:56px">
-  <div><span class="note">Our mission</span><p style="font:400 clamp(1.6rem,2.8vw,2.3rem)/1.25 var(--serif);margin-top:10px">To work together towards excellence through critical thinking, problem-solving and creative learning.</p></div>
-  <div><span class="note">Our vision</span><p style="font:400 clamp(1.6rem,2.8vw,2.3rem)/1.25 var(--serif);margin:10px 0 12px">A school where every child learns to think, question and care.</p></div>
+ <section class="sec dark"><div class="wrap mv">
+  <article><figure class="phold" role="img" aria-label="Mission photo coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Photo coming soon</figure><span class="note">Our mission</span><p>To work together towards excellence through critical thinking, problem-solving and creative learning.</p></article>
+  <article><figure class="phold" role="img" aria-label="Vision photo coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Photo coming soon</figure><span class="note">Our vision</span><p>A school where every child learns to think, question and care.</p></article>
  </div></section>
  <section class="sec"><div class="wrap">
   <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Our philosophy</span><h2>Less comparison. More <em>connection.</em></h2><p class="lede" style="margin-inline:auto">Inspired by four thinkers, we help children respect life, think independently and reflect on why they learn, not just what.</p></div>
   <div class="thinkers" id="thinkers"></div>
   <div class="notes" style="margin-top:64px" id="values"></div>
  </div></section>
- <section class="sec peach"><div class="wrap">
-  <div class="head"><span class="note">Leadership</span><h2>Led with <em>purpose</em></h2></div>
-  <div class="grid g2" style="gap:56px" id="leaders"></div>
- </div></section>
+ <section class="sec peach"><div class="wrap toteam"><div><span class="note">Our people</span><h2 style="margin-top:6px">The people behind <em>Shanti Niketan</em></h2><p class="lede" style="margin-top:10px">Meet our founder, head teacher and the teachers who know every child by name.</p></div><a class="btn rust arrow" href="#team">Meet the team</a></div></section>
  <section class="sec"><div class="wrap split">
   <div><span class="note">SNS Plus</span><h2 style="margin:8px 0 20px">Growing beyond the <em>here and now</em></h2><p class="lede" style="margin-bottom:14px">Through the SNS Plus programme, children can prepare for future educational pathways when they need it.</p></div>
   <figure class="ph r43 framed" data-img="prog-3" data-alt="Children working on an abacus together"></figure>
@@ -1180,18 +1184,16 @@ const m=MARQ.map(w=>`<span>${w}<svg aria-hidden="true"><use href="#champa"/></sv
 $('#stats').innerHTML=STATS.map(s=>`<div class="stamp"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
 const pn=w=>`<div class="pn"><span class="pin"></span>${use(w[0])}<h3>${w[1]}</h3><p>${w[2]}</p></div>`;
 $('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROACH.map(pn).join('');
-$('#progs').insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
+$('#progs')?.insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
 $('#eqa').innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
 const voice=l=>`<figure class="voice" style="margin:0">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><blockquote>“${l.q}”</blockquote><b>${l.n}</b><p class="mut" style="font-size:.94rem">${l.r}</p></div></figure>`;
-$('#voicesHome').innerHTML=LEAD.map(voice).join('');
-$('#leaders').innerHTML=LEAD.map(l=>`<figure class="voice" style="margin:0;align-items:start">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><h3 style="margin-bottom:4px">${l.n}</h3><p class="mut" style="font-size:.94rem;margin-bottom:14px">${l.r}</p><blockquote style="margin:0 0 12px;font:italic 400 1.25rem/1.35 var(--serif)">“${l.q}”</blockquote><p>${l.b}</p></div></figure>`).join('');
 $('#leaders2').innerHTML=LEAD.map((l,i)=>`<figure class="voice" style="margin:0;align-items:start">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><h3 style="margin-bottom:4px">${l.n}</h3><p class="mut" style="font-size:.94rem;margin-bottom:14px">${l.r}</p><blockquote style="margin:0 0 12px;font:italic 400 1.25rem/1.35 var(--serif)">“${l.q}”</blockquote><p style="margin-bottom:12px">${l.b}</p><span class="age"><svg class="ic" style="width:18px;height:18px;margin-right:6px" aria-hidden="true"><use href="#i-award"/></svg>${i==0?'Garshom International Award, 2020':'IIHM Teachers\' Day Award, 2023'}</span></div></figure>`).join('');
 $('#tgrid').innerHTML=[['Early Years','Toddler and Nursery'],['Early Years','Kindergarten'],['Primary','English'],['Primary','Mathematics'],['Primary','Science'],['Primary','Hindi'],['Primary','Global Perspectives'],['Library','Library in-charge']].map(t=>`<div class="tcard"><div class="tph"><svg aria-hidden="true"><use href="#i-small"/></svg></div><b><span class="sk w70"></span></b><span>${t[1]}</span><em>${t[0]}</em></div>`).join('');
 {const tl=$('#tlist'),st=()=>tl.clientWidth*.7;$('#tlp').addEventListener('click',()=>tl.scrollBy({left:-st(),behavior:'smooth'}));$('#tln').addEventListener('click',()=>tl.scrollBy({left:st(),behavior:'smooth'}));tl.addEventListener('keydown',e=>{if(e.key=='ArrowRight')tl.scrollBy({left:st(),behavior:'smooth'});if(e.key=='ArrowLeft')tl.scrollBy({left:-st(),behavior:'smooth'});});}
 $('#thinkers').innerHTML=THINK.map(t=>`<div><div class="ph">${use(t[0],'')}</div><b>${t[1]}</b><span>${t[2]}</span></div>`).join('');
 $('#acts').innerHTML=ACTS.map((a,i)=>`<article class="card2" style="padding:14px">${ph(a[0],a[1],i==1?'arch r34':'r34')}<div style="padding:8px 8px 4px"><h3 style="margin-bottom:6px">${a[1]}</h3><p>${a[2]}</p></div></article>`).join('');
 const VS=[['Same-age classes moving at one speed','Mixed-age groups, by ability rather than age'],['Ranks, marks and comparison','A non-competitive space: each child at their own pace'],['Memorising for the test','"Checking for Understanding": applying what they learn'],['Most of the day at a desk','Play, gardens and weekly field trips'],['One teacher, many faces','Small classes where every child is known by name']];
-$('#vs').insertAdjacentHTML('beforeend',VS.map(v=>`<div class="vs-r"><div>${v[0]}</div><div><span>${v[1]}</span></div></div>`).join(''));
+$('#vs')?.insertAdjacentHTML('beforeend',VS.map(v=>`<div class="vs-r"><div>${v[0]}</div><div><span>${v[1]}</span></div></div>`).join(''));
 const PANELS=[['g13','Sport','Teamwork, discipline and perseverance, on campus and in inter-school matches.','#co-curricular'],['g07','Art and expression','Painting, colour and making with hands.','#co-curricular'],['g11','Nature','Gardens, trees and weekly field trips around Assagao.','#academics'],['g01','Dance and stories','Movement, rhythm and stories told together.','#co-curricular'],['prog-4','Discovery','Hands-on, theme-based learning driven by questions.','#academics']];
 $('#panels').innerHTML=PANELS.map((x,i)=>`<a class="panel${i==0?' on':''}" href="${x[3]}">${ph(x[0],x[1],'')}<span class="vt">${x[1]}</span><span class="cap"><b>${x[1]}</b><span>${x[2]}</span><span class="go arrow">Explore&nbsp;</span></span></a>`).join('');
 $$('#panels .panel').forEach(pn=>{const on=()=>$$('#panels .panel').forEach(x=>x.classList.toggle('on',x==pn));pn.addEventListener('mouseenter',on);pn.addEventListener('focus',on);});
