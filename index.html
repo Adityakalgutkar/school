@@ -8,10 +8,10 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v15 14-Dec">
+<meta name="build" content="v16 14-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Caveat:wght@500;700&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
 <style>
 /* VOICE: warm, playful, grounded: a small school that grows children like a garden grows plants.
    IDEA: a child's nature journal from Assagao: paper, pressed leaves, taped photos, pencil notes, Goan arched windows.
@@ -483,6 +483,62 @@ input[type=file]::file-selector-button:hover{background:var(--g);color:#fff}
 @media(max-width:800px){.mv{grid-template-columns:minmax(0,1fr)}}
 .clock+.split{align-items:start!important}
 .toteam{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+/* v16 simplify: calmer type, no heavy effects */
+:root{--grain:none;--hand:var(--sans)}
+*,*::before,*::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.rv,.grow,.badge,.kite,.marq .track,.sk,.ticks li .li-i,.ticks.seen li .li-i{animation:none!important}
+html{scroll-behavior:auto}
+body{font:400 17px/1.7 var(--sans);text-rendering:optimizeLegibility}
+h1,h2,h3{letter-spacing:-.012em;font-variation-settings:"SOFT" 50,"opsz" 72}
+h1{font-size:clamp(2.35rem,5vw,4.2rem);line-height:1.06}
+h2{font-size:clamp(1.8rem,3.1vw,2.6rem);line-height:1.14}
+h3{font-size:clamp(1.15rem,1.6vw,1.3rem);line-height:1.3;font-variation-settings:"SOFT" 50,"opsz" 24}
+p{text-wrap:pretty}
+.lede{font-size:1.1rem;line-height:1.7;max-width:60ch}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.head{margin-bottom:clamp(28px,3.5vw,44px)}
+.head .lede,.headrow .lede{margin-top:12px}
+.note{font:600 .78rem/1.3 var(--sans)!important;letter-spacing:.13em;text-transform:uppercase;color:var(--g3)!important;margin-bottom:10px}
+.dark .note,.dusk .note{color:var(--peach)!important}
+.note+h1,.note+h2{margin-top:6px!important}
+.brand small{font:500 .78rem/1.2 var(--sans)!important;letter-spacing:.04em;color:var(--mut)!important}
+.ph .fb{font:500 .95rem/1.3 var(--sans)!important}
+.glance b,.vs-h span,.ann .hn,.pol figcaption,.lb p,.info b{font-family:var(--sans)!important;font-size:1rem!important;font-weight:600}
+.foot h2{font:600 .82rem/1.3 var(--sans)!important;letter-spacing:.12em;text-transform:uppercase}
+.clock{display:inline-flex!important;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:var(--sage);margin:0 0 18px!important}
+.clock b{font:600 .92rem/1 var(--sans)!important;color:var(--g)!important;letter-spacing:.02em}
+.clock span{font:500 .92rem/1 var(--sans)!important;color:var(--g3)!important}
+.sage .clock,.peach .clock{background:#fff}
+.dark .clock,.dusk .clock,.clock.light{background:rgba(255,255,255,.12)}.dark .clock b,.dusk .clock b,.clock.light b{color:#fff!important}.dark .clock span,.dusk .clock span,.clock.light span{color:#F1D6D0!important}
+.why-head .clock{margin-bottom:14px!important}
+header.site,header.site.clear{transition:background .2s}
+header.site{background:#FBF6F0}
+.dial{display:none!important}
+@media(max-width:700px){body{font-size:16px}.sec{padding-block:48px}.lede{font-size:1.04rem}h1{font-size:clamp(2.1rem,9vw,2.6rem)}h2{font-size:clamp(1.6rem,7vw,2rem)}}
+/* v16b layout calm-down */
+@media(max-width:1100px){.ann .hn-cam{display:none}}
+@media(max-width:700px){.eqa>div,.eqa h3,.eqa p{text-align:left}}
+.cam-badge{display:none!important}
+.gtk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 40px;border:1.5px solid #EAD8D0;border-radius:18px;background:var(--paper);overflow:hidden}
+.gtk div{padding:18px 22px;border-right:1px solid #EAD8D0;border-bottom:1px solid #EAD8D0}
+.gtk div:nth-child(3n){border-right:0}.gtk div:nth-last-child(-n+3){border-bottom:0}
+.gtk dt{font:600 .76rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin-bottom:4px}
+.gtk dd{margin:0;font-weight:500}.gtk a{color:var(--g)}
+.steps{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px}
+.steps>div{text-align:left;justify-items:start;padding:22px;box-shadow:none;border:1.5px solid #EAD8D0;gap:6px}
+.steps .ic{width:36px;height:36px}
+.eqa .disc{width:96px!important;box-shadow:3px 3px 0 var(--g)!important;margin-bottom:16px}
+.eqa h3{font-size:1.35rem!important}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))!important}.gtk{grid-template-columns:repeat(2,minmax(0,1fr))}.gtk div{border-right:1px solid #EAD8D0!important;border-bottom:1px solid #EAD8D0!important}.gtk div:nth-child(2n){border-right:0!important}.gtk div:nth-last-child(-n+2){border-bottom:0!important}}
+@media(max-width:700px){
+ .eqa{grid-template-columns:minmax(0,1fr)!important;gap:14px;text-align:left}
+ .eqa>div{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:16px;align-items:center}
+ .eqa .disc{width:64px!important;margin:0!important;grid-row:span 2;box-shadow:2px 2px 0 var(--g)!important}
+ .eqa h3{font-size:1.2rem!important;margin:0}.eqa p{margin:0}
+ .steps{gap:12px}.steps>div{padding:16px}
+ .panels{height:auto!important}.panel{min-height:200px}
+ .collage{max-width:300px;margin-inline:auto}
+}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -682,7 +738,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </defs>
 </svg>
 
-<div class="ann"><div class="wrap"><a class="hn-cam" href="#cambridge"><svg aria-hidden="true"><use href="#i-award"/></svg>Registered Cambridge International School · IA983</a><span><span class="amsg">Admissions open, Toddler to Grade 4 · </span><span class="acall"><a href="#contact">Book a visit</a> · <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a></span></span></div></div>
+<div class="ann"><div class="wrap"><a class="hn-cam" href="#contact"><svg aria-hidden="true"><use href="#i-pin"/></svg>Socol Vaddo, Assagao, Goa · School hours 9 am – 4 pm</a><span><span class="amsg">Admissions open, Toddler to Grade 4 · </span><span class="acall"><a href="#contact">Book a visit</a> · <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a></span></span></div></div>
 <header class="site"><div class="wrap bar">
  <a class="brand" href="#home" aria-label="Shanti Niketan, home">
   <span class="logo"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#89181A" stroke="#fff" stroke-width="2"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 36c5-3 10-3 14 0 4-3 9-3 14 0M14 31c5-3 10-3 14 0 4-3 9-3 14 0"/><path d="M28 28v-7M28 21l-6-7M28 21l6-7"/></g><circle cx="28" cy="15" r="3" fill="#fff"/></svg><img src="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/logo.webp" alt="" width="102" height="65"></span>
@@ -703,7 +759,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="home">
  <!-- 7:30 am · sunrise -->
  <section class="hero3" id="top" data-time="7:30 am" data-act="Sunrise in Assagao">
-  <div class="sky" aria-hidden="true"><div class="sun3" data-par=".06"></div><svg class="kite" viewBox="0 0 120 220"><path d="M60 4l34 40-34 46-34-46z" fill="#C2611F" stroke="#2A1414" stroke-width="2"/><path d="M60 4v86M26 44h68" stroke="#F6E3DE" stroke-width="2"/><path d="M60 90c-10 20 12 30 0 50s14 30 2 52" fill="none" stroke="#2A1414" stroke-width="1.5"/><path d="M52 118l-8 6 10 2zM66 150l9 5-10 3zM56 182l-9 4 9 4z" fill="#E8B54A"/></svg><svg class="birds" viewBox="0 0 160 60"><path d="M10 30q10-12 20 0q10-12 20 0M70 14q8-10 16 0q8-10 16 0M118 38q7-8 14 0q7-8 14 0" fill="none" stroke="#5E0F12" stroke-width="2" stroke-linecap="round"/></svg></div>
+  <div class="sky" aria-hidden="true"><div class="sun3" data-par=".06"></div></div>
   <!-- layered scene: far hills, trees, school, foreground -->
   <svg class="lay" data-par=".10" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 560C180 470 360 520 560 540S900 450 1120 500 1440 470 1440 470V900H0z" fill="#EBD9C8"/><path d="M0 610C260 560 520 600 760 590S1200 540 1440 600V900H0z" fill="#CFD8C0"/></svg>
   <svg class="lay" data-par=".18" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -751,11 +807,10 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <path d="M900 900C920 850 950 780 955 760H990C996 780 1020 850 1040 900z" fill="#E7B9A9"/>
    <g stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round"><path d="M640 760H935V744H640z" fill="#F4E2C6"/><path d="M1005 760H1290V744H1005z" fill="#F4E2C6"/><rect x="923" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="993" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="919" y="698" width="32" height="10" fill="#89181A"/><rect x="989" y="698" width="32" height="10" fill="#89181A"/></g>
    <g stroke="#2A1414" stroke-width="3" fill="none" stroke-linecap="round"><path d="M1150 760l-70-58h-14v58M1066 702v-14"/><path d="M1070 760v-60" stroke="#C2611F" stroke-width="6"/><path d="M1078 704l64 50" stroke="#C2611F" stroke-width="10"/></g>
-   <g color="#FBF6F0"><use href="#champa" x="230" y="800" width="26" height="26"/><use href="#champa" x="1120" y="790" width="22" height="22"/><use href="#champa" x="1290" y="815" width="28" height="28"/><use href="#champa" x="90" y="822" width="20" height="20"/><use href="#champa" x="560" y="815" width="18" height="18"/></g>
   </svg>
   <div class="wrap hero3-copy">
    <a class="cam-pill rv" href="#cambridge"><span class="cp-ic"><svg aria-hidden="true"><use href="#i-award"/></svg></span><span><b>Registered Cambridge International School</b><small>Centre IA983 · Assagao, Goa</small></span></a>
-   <h1 class="rv">Learning to think through <span class="squig">life.<svg aria-hidden="true"><use href="#squig"/></svg></span></h1>
+   <h1 class="rv">Learning to think through life.</h1>
    <p class="lede rv">A Cambridge International School in Assagao, where children from 18 months to Grade 4 learn through play, nature and real experiences, at their own pace.</p>
    <div class="row rv"><button type="button" class="btn rust arrow" data-open="callback">Request a call back</button><a class="btn line" href="#cambridge">Our Cambridge curriculum</a></div>
   </div>
@@ -769,7 +824,6 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </section>
  <a class="wafloat" href="https://wa.me/919764794124" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Chat with us</span></a>
  <div class="drawer" id="callback" hidden role="dialog" aria-modal="true" aria-labelledby="cb-t"><div class="drawer-box"><button type="button" class="drawer-x" data-close aria-label="Close">&times;</button><div class="quick" id="quick"></div></div></div>
- <div class="marq" aria-hidden="true"><div class="track" id="marq"></div></div>
  <!-- cambridge on home -->
  <section class="sec camhome"><div class="wrap camhome-grid">
   <a class="ch-cert" href="docs/cambridge-certificate.pdf" target="_blank" rel="noopener" aria-label="View Shanti Niketan's Cambridge certificate (PDF)"><img src="img/cambridge-certificate.jpg" alt="Cambridge International Education Certificate of Registration for Shanti Niketan School, registered school IA983, issued 13 July 2026" width="900" height="1274" loading="lazy"><span class="ch-tag"><svg aria-hidden="true"><use href="#i-award"/></svg>Registered 13 July 2026</span></a>
@@ -786,13 +840,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 
  <!-- name -->
- <section class="sec" style="padding-bottom:0"><div class="wrap">
-  <div class="namecard">
-   <div class="nm-word"><span class="note">What's in a name?</span><p class="big">Shanti Niketan</p><p class="pron">shaan-tee  ·  ni-kay-tun</p></div>
-   <div class="nm-parts"><div><b>shanti</b><span>peace</span></div><div class="plus">+</div><div><b>niketan</b><span>home, abode</span></div><div class="plus">=</div><div class="res"><b>an abode of peace</b><span>a calm home for learning</span></div></div>
-   <p class="nm-note">The name echoes Rabindranath Tagore's open-air school in Bengal, where children learned under the trees. In Assagao, we carry that idea forward: learning in harmony with nature, at a child's own pace.</p>
-  </div>
- </div></section>
+ 
 
  <!-- finder -->
  <section class="sec" id="finder" style="padding-bottom:0"><div class="wrap">
@@ -822,14 +870,10 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
     <p class="mut" style="margin-bottom:24px">Now at home in Socol Vaddo, Assagao, it is a non-formal learning space: no rush and no ranks, just children discovering how to think.</p>
     <a class="tlink arrow" href="#about">Read our story&nbsp;</a></div>
    <div class="collage rv" aria-label="Photos of school life">
-    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="58" fill="#FBF6F0" stroke="#2A1414" stroke-width="2"/><text><textPath href="#circ">Shanti Niketan · since 1999 · Assagao ·</textPath></text><use href="#champa" x="42" y="42" width="36" height="36" color="#C2611F"/></svg>
-    <span class="tape t1"></span>
     <figure class="ph arch framed a" data-img="hero-bg" data-alt="Children learning together"></figure>
     <figure class="ph circ framed b" data-img="g05" data-alt="A Shanti Niketan classroom"></figure>
     <figure class="ph arch framed c" data-img="g04" data-alt="A child playing in the courtyard"></figure>
-    <span class="lbl note">every child, known by name<svg aria-hidden="true"><use href="#arrowh"/></svg></span>
    </div></div>
-  <div class="stamps" id="stats"></div>
  </div></section>
 
  <!-- 9:00 circle -->
@@ -863,13 +907,18 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div></section>
 
 
- <section class="sec sage"><div class="wrap">
-  <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Parent voices</span><h2>What families <em>say</em></h2></div>
-  <div class="grid g3" aria-label="Parent stories coming soon"><figure class="quote"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H10zm18 0c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H28z" fill="currentColor"/></svg><span class="sk w90"></span><span class="sk w80"></span><span class="sk w60"></span><figcaption><span class="sk w40"></span></figcaption></figure><figure class="quote"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H10zm18 0c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H28z" fill="currentColor"/></svg><span class="sk w90"></span><span class="sk w80"></span><span class="sk w60"></span><figcaption><span class="sk w40"></span></figcaption></figure><figure class="quote"><svg class="qmark" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H10zm18 0c0-9 4-16 12-20l2 4c-5 3-7 7-7 10h6v10H28z" fill="currentColor"/></svg><span class="sk w90"></span><span class="sk w80"></span><span class="sk w60"></span><figcaption><span class="sk w40"></span></figcaption></figure></div>
- </div></section>
+ 
  <!-- how to join -->
  <section class="sec"><div class="wrap">
   <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Admissions made simple</span><h2>Joining takes four easy <em>steps</em></h2></div>
+  <dl class="gtk" aria-label="Good to know">
+   <div><dt>Ages</dt><dd>18 months to Grade 4</dd></div>
+   <div><dt>Curriculum</dt><dd>Cambridge, centre IA983</dd></div>
+   <div><dt>School hours</dt><dd>9 am to 4 pm</dd></div>
+   <div><dt>Classes</dt><dd>Small and mixed-age</dd></div>
+   <div><dt>Campus</dt><dd>Socol Vaddo, Assagao · <a href="#campus">See facilities</a></dd></div>
+   <div><dt>Fees</dt><dd>Shared when you enquire</dd></div>
+  </dl>
   <div class="steps"><div><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg><h3>Enquire</h3><p>Fill in the short form or WhatsApp us. We reply within 24 hours.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-explore"/></svg><h3>Visit</h3><p>Walk through the classrooms and garden and meet the teachers.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><h3>Apply</h3><p>We share the form, documents list and fee schedule.</p></div><div><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>Join</h3><p>Complete the forms and we'll plan your child's first gentle days.</p></div></div>
   <div class="row" style="justify-content:center;margin-top:36px"><a class="btn rust arrow" href="#enquire-home">Start with an enquiry</a><a class="btn line" href="tel:+919764794124">Call +91 97647 94124</a></div>
   <p style="text-align:center;margin-top:28px"><a class="tlink arrow" href="#admissions">Read common questions about admissions&nbsp;</a></p>
@@ -888,7 +937,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- ABOUT -->
 <div class="route" data-r="about" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
+ <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About Us</p><span class="note">About Us</span><h1 style="margin:8px 0 22px">A school with heart. A world of <em>possibility.</em></h1><p class="lede">Inspired by Tagore, Gandhi, Russell and Freire, we aim to create an environment where children respect life, think independently and connect learning to their own experience.</p></div>
   <figure class="ph arch framed r34" data-img="g04" data-alt="A child playing skittles in the courtyard"></figure></div></section>
  <section class="sec sage" id="journey"><div class="wrap">
@@ -917,7 +966,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- TEAM -->
 <div class="route" data-r="team" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
+ <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About / Our team</p><span class="note">Our team</span><h1 style="margin:8px 0 22px">The people who know your child by <em>name</em></h1><p class="lede">Experienced, trained teachers who keep learning together, led by a founder and a head teacher who have shaped the school for over two decades.</p></div>
   <figure class="ph arch framed r34" data-img="g14" data-alt="A teacher with children"></figure></div></section>
  <section class="sec dark"><div class="wrap">
@@ -940,7 +989,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- ACADEMICS -->
 <div class="route" data-r="academics" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Learning / Learning stages</p>
   <div class="subnav"><a href="#academics" class="on">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Academics</span><h1 style="margin:8px 0 22px">Big questions. Brighter <em>beginnings.</em></h1><p class="lede" style="margin-bottom:14px">The Cambridge curriculum, from Early Learners to Primary Years, building knowledge, confidence, creativity and values, with ongoing teacher training.</p></div>
@@ -1001,7 +1050,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- CO-CURRICULAR -->
 <div class="route" data-r="co-curricular" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Learning / Life at Shanti Niketan</p>
   <div class="subnav"><a href="#academics">Learning stages</a><a href="#co-curricular" class="on">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Life at Shanti Niketan</span><h1 style="margin:8px 0 22px">Sports and co-curricular <em>life</em></h1><p class="lede">Learning goes beyond books and classrooms. Sport and activities help children become confident, responsible and well-rounded.</p></div>
@@ -1018,7 +1067,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- ADMISSIONS -->
 <div class="route" data-r="admissions" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Admissions</p><span class="note">Admissions</span><h1 style="margin:8px 0 22px;max-width:16ch">Their next chapter starts with a <em>hello.</em></h1><p class="lede" style="margin-bottom:36px">Children join from 18 months through Grade 4. Choose a stage, tell us about your child, and we will reply within 24 hours.</p>
   <div class="stagebar" id="admbar" role="group" aria-label="Choose a stage"></div></div></section>
  <section class="sec sage" id="enquire"><div class="wrap split" style="align-items:start">
@@ -1053,14 +1102,14 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- GALLERY -->
 <div class="route" data-r="gallery" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Gallery</p><span class="note">Gallery</span><h1 style="margin:8px 0 22px">Glimpses of our <em>campus.</em></h1><p class="lede" style="margin-bottom:14px">Everyday moments of learning, making, playing and growing together. Select a photo to enlarge it; swipe on your phone.</p></div></section>
  <section class="sec" style="padding-top:0"><div class="wrap"><div class="chips" id="chips" role="group" aria-label="Filter photos"></div><div class="gal" id="gal"></div></div></section>
 </div>
 
 <!-- CAREERS -->
 <div class="route" data-r="careers" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap split">
+ <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / Careers</p><span class="note">Careers</span><h1 style="margin:8px 0 22px">A place to grow alongside young <em>minds.</em></h1><p class="lede">We look for enthusiastic, dedicated educators with relevant experience, strong communication skills and a desire to inspire.</p></div>
   <figure class="ph arch framed r34" data-img="g14" data-alt="A teacher with children"></figure></div></section>
  <section class="sec sage"><div class="wrap">
@@ -1082,7 +1131,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- CONTACT -->
 <div class="route" data-r="contact" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Contact Us</p><span class="note">Contact Us</span><h1 style="margin:8px 0 22px">Get in touch. We're here to <em>listen.</em></h1><p class="lede" style="margin-bottom:36px">A question about admissions, a visit or something else? Call, write or drop by.</p>
   <div class="info"><div><b>Visit</b>Socol Vaddo, Assagao, Goa 403507</div><div><b>Call</b><a href="tel:+919764794124">+91 97647 94124</a></div><div><b>Email</b><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a></div><div><b>Hours</b>Mon–Sat, 9 am–6 pm</div></div></div></section>
  <section class="sec sage"><div class="wrap split" style="align-items:start">
@@ -1107,7 +1156,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
 <!-- PARENTS -->
 <div class="route" data-r="parents" hidden>
- <section class="pagehead"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+ <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Parents</p><span class="note">For our families</span><h1 style="margin:8px 0 22px">Everything parents <em>need</em></h1><p class="lede">Calendar, circulars and the policies that keep every child safe.</p></div></section>
  <section class="sec" style="padding-top:0"><div class="wrap grid g3">
   <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-sun"/></svg><h3>Academic calendar</h3><p>Term dates, holidays and events for the year. The 2027–28 calendar will be shared here.</p></div>
@@ -1133,7 +1182,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 </main>
 
 <svg class="wave" data-foot viewBox="0 0 1440 60" preserveAspectRatio="none" style="color:var(--g2)" aria-hidden="true"><path d="M0 60V34c180-34 360-34 540-8s360 30 540 4 270-20 360-10v40z"/></svg>
-<footer class="site"><svg class="frond" viewBox="0 0 200 200" aria-hidden="true"><use href="#frond"/></svg><div class="wrap">
+<footer class="site"><div class="wrap">
  <div class="foot">
   <div style="display:grid;gap:14px;align-content:start"><b style="font:500 2rem var(--serif);color:#fff;font-variation-settings:'SOFT' 100">Shanti Niketan</b><p style="max-width:34ch">Learning to think through life. A school by <a href="https://childrescue.net/" target="_blank" rel="noopener" style="text-decoration:underline">El Shaddai</a>, nurturing children in Assagao since 1999.</p></div>
   <div><h2>Explore</h2><ul><li><a href="#about">Our story</a></li><li><a href="#team">Our team</a></li><li><a href="#academics">Learning stages</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
@@ -1142,7 +1191,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  </div>
  <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative.</span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
 </div></footer>
-<div class="dial" id="dial" hidden aria-hidden="true"><svg viewBox="0 0 54 32"><path d="M4 30a23 23 0 0 1 46 0" fill="none" stroke="#E6D5CD" stroke-width="2" stroke-dasharray="3 3"/><circle id="dsun" cx="4" cy="30" r="6" fill="#E8B54A" stroke="#2A1414" stroke-width="1.5"/></svg><div><b id="dtime">7:30 am</b><span id="dact">Sunrise</span></div></div>
+
 
 <nav class="dock" aria-label="Quick actions"><a href="tel:+919764794124">Call</a><a href="https://wa.me/919764794124" target="_blank" rel="noopener" class="dwa"><svg class="wa-i" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="p" href="#enquire" data-open="callback">Enquire</a></nav>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><button class="pv" id="lbp" type="button" aria-label="Previous photo">&#8592;</button><button class="nx" id="lbn" type="button" aria-label="Next photo">&#8594;</button><div class="box"><div id="lbpic"></div><p id="lbcap"></p></div></div>
@@ -1180,8 +1229,8 @@ const GAL=[['g01','Birthday balloons in the classroom','Events'],['g02','A guest
 const CAPS=['muddy hands, happy hearts','story time!','our garden','building tall','friends forever','paint everywhere','run, run, run','quiet reading'];
 const JOBS=[['Homeroom Teachers, Grades 1–4','English, Mathematics and Science. Minimum: graduate; trained graduate with a B.Ed. preferred.'],['Librarian, Early Years and Primary','Well-read in children\'s literature. Preferably a graduate.']];
 
-const m=MARQ.map(w=>`<span>${w}<svg aria-hidden="true"><use href="#champa"/></svg></span>`).join('');$('#marq').innerHTML=m+m;
-$('#stats').innerHTML=STATS.map(s=>`<div class="stamp"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+
+$('#stats')&&($('#stats').innerHTML=STATS.map(s=>`<div class="stamp"><b>${s[0]}</b><span>${s[1]}</span></div>`).join(''));
 const pn=w=>`<div class="pn"><span class="pin"></span>${use(w[0])}<h3>${w[1]}</h3><p>${w[2]}</p></div>`;
 $('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROACH.map(pn).join('');
 $('#progs')?.insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
@@ -1301,25 +1350,12 @@ function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(!RO
  menu(false);closeDD();document.title=TITLES[r];photos($(`[data-r="${r}"]`));blendFoot(r);
  if(ALIAS[h])setTimeout(()=>{const el=document.getElementById(h=='enquire-home'?'homeForm':h);el&&el.scrollIntoView({behavior:'smooth'});},30);
  else if(r!=last)window.scrollTo(0,0);last=r;onScroll();}
-/* day dial, parallax, header state */
-const dial=$('#dial'),dsun=$('#dsun'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const layers=$$('[data-par]');let ticking=false,mx=0;
-const slots=$$('[data-r="home"] [data-time]');
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){$('#dtime').textContent=en.target.dataset.time;$('#dact').textContent=en.target.dataset.act;}}),{rootMargin:'-45% 0px -45% 0px'});
-slots.forEach(x=>io.observe(x));
-function onScroll(){ticking=false;const y=scrollY;
- hdr.classList.toggle('clear',last==='home'&&y<30);
- if(last!=='home'){dial.hidden=true;return;}
- const max=document.documentElement.scrollHeight-innerHeight||1,pr=Math.min(1,y/max);
- dial.hidden=y<innerHeight*.7||y>max-260;
- const th=Math.PI*(1-pr);dsun.setAttribute('cx',(27+23*Math.cos(th)).toFixed(1));dsun.setAttribute('cy',(30-23*Math.sin(th)).toFixed(1));
- if(!RM&&innerWidth>700&&y<innerHeight*1.2)layers.forEach(l=>{const f=+l.dataset.par;l.style.transform=`translate3d(${(mx*f*40).toFixed(1)}px,${(y*f).toFixed(1)}px,0)`;});}
+/* header state */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;let ticking=false;
+function onScroll(){ticking=false;hdr.classList.toggle('clear',last==='home'&&scrollY<30);}
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
-if(!RM&&matchMedia('(pointer:fine)').matches)$('.hero3').addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5);if(!ticking){ticking=true;requestAnimationFrame(onScroll);}});
 /* context icons on list items */
 $$('li[data-i]').forEach(li=>{li.classList.add('hasi');const w=document.createElement('span');while(li.firstChild)w.appendChild(li.firstChild);li.append(w);li.insertAdjacentHTML('afterbegin',`<svg class="li-i" aria-hidden="true"><use href="#i-${li.dataset.i}"/></svg>`);});
-const io2=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('seen');io2.unobserve(en.target);}}),{threshold:.3});
-$$('ul.ticks,ol.ticks').forEach(x=>io2.observe(x));
 {const h3=$('.hero3'),tr=$('.trust');const fit=()=>h3.style.setProperty('--tb',innerWidth<=700?tr.offsetHeight+'px':'0px');fit();addEventListener('resize',fit);}
 window.addEventListener('hashchange',go);go();
 }
