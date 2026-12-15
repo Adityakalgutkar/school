@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v16 14-Dec">
+<meta name="build" content="v17 15-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -539,6 +539,10 @@ header.site{background:#FBF6F0}
  .panels{height:auto!important}.panel{min-height:200px}
  .collage{max-width:300px;margin-inline:auto}
 }
+/* v17 gutters */
+.wrap{max-width:1200px;padding-inline:clamp(24px,6vw,72px)}
+.sec{padding-block:clamp(64px,8vw,112px)}
+@media(max-width:700px){.wrap{padding-inline:24px}.sec{padding-block:56px}}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -769,6 +773,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <g transform="translate(1320 600) scale(.85)"><rect x="-12" y="40" width="24" height="110" rx="4" fill="#6B4F3A"/><circle r="70" fill="#3E6B4C"/><circle cx="-54" cy="34" r="46" fill="#335C40"/><circle cx="56" cy="30" r="48" fill="#335C40"/><g fill="#E8B54A"><ellipse cx="-26" cy="18" rx="7" ry="10"/><ellipse cx="30" cy="-10" rx="7" ry="10"/><ellipse cx="54" cy="44" rx="7" ry="10"/><ellipse cx="-6" cy="-40" rx="7" ry="10"/></g></g>
   </svg>
   <svg class="lay" data-par=".26" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Shanti Niketan School: a two-storey Goan school with an arched verandah, red tiled roof and the school emblem, among palms">
+   <defs><clipPath id="heroLogo"><circle cx="270" cy="84" r="30"/></clipPath></defs>
    <g transform="translate(730 452) scale(.88)" stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round">
     <!-- main roof (Mangalore tiles) -->
     <path d="M-24 116L44 62H496L564 116z" fill="#89181A"/>
@@ -787,12 +792,12 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
     <rect x="200" y="44" width="140" height="274" fill="#FAEDD8"/>
     <path d="M188 52L270 -4 352 52z" fill="#89181A"/>
     <path d="M188 52H352" stroke-width="3"/>
-    <circle cx="270" cy="86" r="27" fill="#89181A" stroke="#FBF6F0" stroke-width="4"/>
-    <g fill="none" stroke="#FBF6F0" stroke-width="2.6" stroke-linecap="round"><path d="M256 96c5-3 9-3 14 0 5-3 9-3 14 0M256 91c5-3 9-3 14 0 5-3 9-3 14 0"/><path d="M270 88v-8M270 80l-7-8M270 80l7-8"/></g>
-    <circle cx="270" cy="69" r="3.2" fill="#FBF6F0" stroke="none"/>
-    <rect x="212" y="124" width="116" height="26" rx="3" fill="#89181A"/>
-    <text x="270" y="142" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="13" fill="#FBF6F0" stroke="none" letter-spacing=".6">SHANTI NIKETAN</text>
-    <path d="M238 200v-24a32 32 0 0 1 64 0v24z" fill="#5E0F12"/><path d="M238 176a32 32 0 0 1 64 0" fill="none" stroke="#FBF6F0" stroke-width="4"/>
+    <circle cx="270" cy="84" r="34" fill="#FBF6F0" stroke="#2A1414" stroke-width="2.5"/>
+    <svg x="240" y="54" width="60" height="60" viewBox="0 0 56 56" overflow="visible" stroke="none"><circle cx="28" cy="28" r="27" fill="#89181A" stroke="#fff" stroke-width="2"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 36c5-3 10-3 14 0 4-3 9-3 14 0M14 31c5-3 10-3 14 0 4-3 9-3 14 0"/><path d="M28 28v-7M28 21l-6-7M28 21l6-7"/></g><circle cx="28" cy="15" r="3" fill="#fff"/></svg>
+    <image class="hero-logo" data-href="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/logo.webp" x="234.4" y="48.4" width="113.3" height="72.2" clip-path="url(#heroLogo)" preserveAspectRatio="xMinYMin meet"/>
+    <rect x="208" y="126" width="124" height="24" rx="3" fill="#89181A"/>
+    <text x="270" y="142.5" text-anchor="middle" font-family="Jost,system-ui,sans-serif" font-weight="600" font-size="10.5" fill="#FBF6F0" stroke="none" textLength="100" lengthAdjust="spacingAndGlyphs">SHANTI NIKETAN</text>
+    <path d="M246 200v-14a24 24 0 0 1 48 0v14z" fill="#5E0F12"/><path d="M246 186a24 24 0 0 1 48 0" fill="none" stroke="#FBF6F0" stroke-width="3.5"/>
     <path d="M232 318v-72a38 38 0 0 1 76 0v72z" fill="#E8B54A"/><path d="M270 246v72" stroke-width="2"/>
     <path d="M222 318h96v8h-96zM214 326h112v8H214z" fill="#E7B9A9"/>
     <!-- flagpole -->
@@ -802,8 +807,8 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   </svg>
   <svg class="lay" data-par=".34" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
    <path d="M0 790C300 740 600 800 900 770S1300 750 1440 780V900H0z" fill="#2F4A37"/>
-   <g transform="translate(870 752)"><circle cy="-62" r="11" fill="#2A1414"/><path d="M0-50v40M0-44l-20-28M0-44l20-28M0-10l-12 30M0-10l12 30" stroke="#2A1414" stroke-width="7" stroke-linecap="round" fill="none"/></g>
-   <g transform="translate(1200 760) scale(.85)"><circle cy="-62" r="11" fill="#5E0F12"/><path d="M0-50v40M0-40l-18 14M0-40l20-10M0-10l-10 30M0-10l10 30" stroke="#5E0F12" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+   
+   
    <path d="M900 900C920 850 950 780 955 760H990C996 780 1020 850 1040 900z" fill="#E7B9A9"/>
    <g stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round"><path d="M640 760H935V744H640z" fill="#F4E2C6"/><path d="M1005 760H1290V744H1005z" fill="#F4E2C6"/><rect x="923" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="993" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="919" y="698" width="32" height="10" fill="#89181A"/><rect x="989" y="698" width="32" height="10" fill="#89181A"/></g>
    <g stroke="#2A1414" stroke-width="3" fill="none" stroke-linecap="round"><path d="M1150 760l-70-58h-14v58M1066 702v-14"/><path d="M1070 760v-60" stroke="#C2611F" stroke-width="6"/><path d="M1078 704l64 50" stroke="#C2611F" stroke-width="10"/></g>
@@ -1359,6 +1364,9 @@ $$('li[data-i]').forEach(li=>{li.classList.add('hasi');const w=document.createEl
 {const h3=$('.hero3'),tr=$('.trust');const fit=()=>h3.style.setProperty('--tb',innerWidth<=700?tr.offsetHeight+'px':'0px');fit();addEventListener('resize',fit);}
 window.addEventListener('hashchange',go);go();
 }
+
+/* real logo on the hero school, once it has loaded */
+document.querySelectorAll('image.hero-logo').forEach(el=>{const im=new Image();im.onload=()=>el.setAttribute('href',im.src);im.src=el.dataset.href;});
 </script>
 </body>
 </html>
