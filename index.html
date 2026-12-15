@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v25 15-Dec">
+<meta name="build" content="v26 15-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -597,6 +597,25 @@ header.site{background:#FBF6F0}
 .phd{margin:0 14px 14px auto;width:calc(100% - 14px);max-width:440px;aspect-ratio:5/4;border-radius:140px 24px 24px 24px;box-shadow:14px 14px 0 var(--peach)}
 @media(max-width:800px){.phd{max-width:320px;margin:8px auto 0;aspect-ratio:4/3;border-radius:110px 24px 24px 24px;box-shadow:10px 10px 0 var(--peach)}}
 .cam-cards>div{padding:14px 16px}.cam-cards b{font-size:1.05rem}.cam-cards span:not(.bx-ic){font-size:.9rem}
+/* v26 school-themed header shapes */
+@media(min-width:801px){.pagehead .split{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;align-items:center}}
+.phw{position:relative;width:100%;max-width:500px;margin:0 14px 14px auto;aspect-ratio:1}
+.phw.s-bubble{aspect-ratio:6/5}
+.phw::before{content:"";position:absolute;inset:0;transform:translate(14px,14px);background:var(--peach)}
+.phw .phd{position:absolute!important;inset:0;width:100%!important;height:100%;max-width:none!important;aspect-ratio:auto!important;margin:0!important;border-radius:0!important;box-shadow:none!important}
+.s-heart::before,.s-heart .phd{clip-path:url(#c-heart)}
+.s-bubble::before,.s-bubble .phd{clip-path:url(#c-bubble)}
+.s-apple::before,.s-apple .phd{clip-path:url(#c-apple)}
+.s-medal::before,.s-medal .phd{clip-path:url(#c-medal)}
+.s-house::before,.s-house .phd{clip-path:url(#c-house)}
+.phw::after{content:"";position:absolute;z-index:2;pointer-events:none}
+.s-apple::after{left:52%;top:-4%;width:16%;height:13%;background:#3F7A4E;border-radius:0 100% 0 100%;transform:rotate(-20deg)}
+.s-bubble::after{content:"?";right:-2%;top:-4%;width:64px;height:64px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:600 2rem/1 var(--serif);box-shadow:3px 3px 0 var(--ink)}
+.s-heart::after{content:"✦";right:2%;top:-2%;color:var(--rust);font-size:2.4rem;line-height:1}
+.s-medal::after{left:50%;top:-2%;width:36%;height:24%;transform:translateX(-50%);background:repeating-linear-gradient(90deg,var(--g) 0 20%,var(--rust) 20% 40%);clip-path:polygon(0 0,34% 0,50% 70%,66% 0,100% 0,62% 100%,38% 100%);z-index:0}
+.s-medal .phd{z-index:1}
+.s-house::after{left:50%;top:22%;width:34px;height:34px;transform:translateX(-50%);border-radius:50%;background:#FBF6F0;border:3px solid var(--g);box-shadow:inset 0 0 0 6px #FBF6F0,inset 0 0 0 20px var(--g)}
+@media(max-width:800px){.pagehead .split{grid-template-columns:minmax(0,1fr)!important}.phw{max-width:280px;margin:16px auto 14px}}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -756,6 +775,14 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+ <clipPath id="c-heart" clipPathUnits="objectBoundingBox"><path d="M.5,.97 C.18,.76 0,.57 0,.31 C0,.13 .14,.01 .3,.01 C.4,.01 .46,.06 .5,.14 C.54,.06 .6,.01 .7,.01 C.86,.01 1,.13 1,.31 C1,.57 .82,.76 .5,.97 Z"/></clipPath>
+ <clipPath id="c-bubble" clipPathUnits="objectBoundingBox"><path d="M.09,0 H.91 Q1,0 1,.1 V.7 Q1,.8 .91,.8 H.4 L.2,1 L.24,.8 H.09 Q0,.8 0,.7 V.1 Q0,0 .09,0 Z"/></clipPath>
+ <clipPath id="c-apple" clipPathUnits="objectBoundingBox"><path d="M.5,.2 C.61,.1 .79,.08 .9,.2 C1.02,.33 1,.6 .9,.78 C.8,.96 .66,1 .5,.93 C.34,1 .2,.96 .1,.78 C0,.6 -.02,.33 .1,.2 C.21,.08 .39,.1 .5,.2 Z"/></clipPath>
+ <clipPath id="c-medal" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".58" r=".42"/></clipPath>
+ <clipPath id="c-house" clipPathUnits="objectBoundingBox"><path d="M.5,0 L1,.34 V.95 Q1,1 .95,1 H.05 Q0,1 0,.95 V.34 Z"/></clipPath>
+</defs></svg>
+
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
@@ -999,7 +1026,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="about" hidden>
  <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About Us</p><span class="note">About Us</span><h1 style="margin:8px 0 22px">A school with heart. A world of <em>possibility.</em></h1><p class="lede">Inspired by Tagore, Gandhi, Russell and Freire, we aim to create an environment where children respect life, think independently and connect learning to their own experience.</p></div>
-  <figure class="ph phd" data-img="g04" data-alt="A child playing skittles in the courtyard"></figure></div></section>
+  <div class="phw s-heart"><figure class="ph phd" data-img="g04" data-alt="A child playing skittles in the courtyard"></figure></div></div></section>
  <section class="sec sage" id="journey"><div class="wrap">
   <div class="head"><span class="note">Our journey</span><h2>Big ideas begin with a little <em>care</em></h2><p class="lede">Established in 1999 in Saligao by Julia Kurian, Shanti Niketan Centre for Learning is an initiative of El Shaddai Charitable Trust. It began by providing education to children from slum and street-connected communities through a play-way, child-centred approach. The school later moved to Assagao and, in 2026, transitioned to the Cambridge curriculum, combining its child-centred philosophy with an internationally recognised educational framework.</p></div>
   <ol class="tl tl2" id="tlist" tabindex="0" aria-label="Our journey, scroll sideways"><li><b>1999</b><h3>A small house in Saligao</h3><p>Shanti Niketan Centre for Learning opens as an El Shaddai initiative, using a play-way, child-centred approach.</p></li><li><b>2001</b><h3>A new home in Assagao</h3><p>The school moves to Socol Vaddo, Assagao, with room for classrooms, a courtyard and play.</p></li><li><b>2004</b><h3>Jenifer Lobo joins</h3><p>She starts as a pre-primary teacher and goes on to teach the higher classes.</p></li><li><b>2011</b><h3>A new Head Teacher</h3><p>Jenifer Lobo becomes Head Teacher and leads the teaching team.</p></li><li><b>2020</b><h3>Recognition for the founder</h3><p>Julia Kurian receives the Garshom International Award.</p></li><li><b>2023</b><h3>Recognition for teaching</h3><p>Jenifer Lobo receives an IIHM Teachers' Day Award.</p></li><li><b>2026</b><h3>A Cambridge International School</h3><p>Shanti Niketan registers with Cambridge (centre IA983) and moves to the Cambridge curriculum.</p></li><li><b>Today</b><h3>18 months to Grade 4</h3><p>A Cambridge school with a child-centred heart, part of El Shaddai's work that reaches 3,000+ students across Goa.</p></li></ol><div class="row" style="margin-top:18px"><div class="strip-nav"><button type="button" id="tlp" aria-label="Earlier">&#8592;</button><button type="button" id="tln" aria-label="Later">&#8594;</button></div><span class="hint">Scroll sideways through our story</span></div>
@@ -1028,7 +1055,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="team" hidden>
  <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About / Our team</p><span class="note">Our team</span><h1 style="margin:8px 0 22px">The people who know your child by <em>name</em></h1><p class="lede">Experienced, trained teachers who keep learning together, led by a founder and a head teacher who have shaped the school for over two decades.</p></div>
-  <figure class="ph phd" data-img="g14" data-alt="A teacher with children"></figure></div></section>
+  <div class="phw s-apple"><figure class="ph phd" data-img="g12" data-alt="An event in the courtyard"></figure></div></div></section>
  <section class="sec dark"><div class="wrap">
   <div class="head"><span class="note">Our team in numbers</span><h2>Small team. Deep <em>roots.</em></h2></div>
   <div class="tnums"><div><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><b>20+</b><span>teachers and staff</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><b>22 yrs</b><span>our Head Teacher has been with the school</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg><b>2</b><span>awards for our leaders, in 2020 and 2023</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><b>Ongoing</b><span>teacher training, every year</span></div></div>
@@ -1053,7 +1080,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <p class="crumbs"><a href="#home">Home</a> / Learning / Learning stages</p>
   <div class="subnav"><a href="#academics" class="on">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Academics</span><h1 style="margin:8px 0 22px">Big questions. Brighter <em>beginnings.</em></h1><p class="lede" style="margin-bottom:14px">The Cambridge curriculum, from Early Learners to Primary Years, building knowledge, confidence, creativity and values, with ongoing teacher training.</p></div>
-  <figure class="ph phd" data-img="prog-4" data-alt="Children in a hands-on lesson"></figure></div></div></section>
+  <div class="phw s-bubble"><figure class="ph phd" data-img="prog-4" data-alt="Children in a hands-on lesson"></figure></div></div></div></section>
  <section class="sec cam" id="cambridge"><div class="wrap">
   <div class="cam-grid">
    <div class="cam-left">
@@ -1107,7 +1134,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <p class="crumbs"><a href="#home">Home</a> / Learning / Life at Shanti Niketan</p>
   <div class="subnav"><a href="#academics">Learning stages</a><a href="#co-curricular" class="on">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Life at Shanti Niketan</span><h1 style="margin:8px 0 22px">Sports and co-curricular <em>life</em></h1><p class="lede">Learning goes beyond books and classrooms. Sport and activities help children become confident, responsible and well-rounded.</p></div>
-  <figure class="ph phd" data-img="g14" data-alt="Children playing sport"></figure></div></div></section>
+  <div class="phw s-medal"><figure class="ph phd" data-img="g14" data-alt="Children playing sport"></figure></div></div></div></section>
  <section class="sec sage"><div class="wrap split">
   <div><span class="note">Sport</span><h2 style="margin:8px 0 20px">Skills for the game. Lessons for <em>life.</em></h2><p class="lede" style="margin-bottom:18px">Sport teaches teamwork, discipline, leadership and perseverance. Children learn to support each other and give their best.</p><p class="mut">Every child takes part and builds healthy habits, through on-campus activities and inter-school matches.</p></div>
   <div class="grid" style="gap:18px"><div class="card2"><h3>Together, not alone</h3><p>Teamwork and support, on and off the field.</p></div><div class="card2"><h3>Practice over perfection</h3><p>Discipline and perseverance grow with every try.</p></div><div class="card2"><h3>Confidence through doing</h3><p>Leadership and a positive attitude, built by taking part.</p></div></div>
@@ -1164,7 +1191,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="careers" hidden>
  <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / Careers</p><span class="note">Careers</span><h1 style="margin:8px 0 22px">A place to grow alongside young <em>minds.</em></h1><p class="lede">We look for enthusiastic, dedicated educators with relevant experience, strong communication skills and a desire to inspire.</p></div>
-  <figure class="ph phd" data-img="g14" data-alt="A teacher with children"></figure></div></section>
+  <div class="phw s-house"><figure class="ph phd" data-img="g07" data-alt="Drawing with crayons"></figure></div></div></section>
  <section class="sec sage"><div class="wrap">
   <div class="head"><span class="note">Life at Shanti Niketan</span><h2>Good teaching begins with <em>belonging</em></h2></div>
   <div class="notes"><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>A child-centred purpose</h3><p>Quality teaching and learning, with every child at the centre.</p></div><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><h3>Keep learning, too</h3><p>Continuous learning, training and professional development.</p></div><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><h3>A community of care</h3><p>A nurturing team that grows together.</p></div></div>
