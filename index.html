@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v23 15-Dec">
+<meta name="build" content="v25 15-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -578,6 +578,25 @@ header.site{background:#FBF6F0}
  .trust>div:last-child{grid-column:1/-1}
  .trust b{font-size:1.15rem!important}.trust span{font-size:.76rem!important}
 }
+/* v25 */
+.ruler>div b{overflow-wrap:normal!important;hyphens:none!important;white-space:nowrap;font-size:clamp(.8rem,1vw,.92rem)!important}
+.ruler>div{padding:12px 4px!important}
+.lgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.5vw,32px)}
+.lcard{display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:0;background:var(--paper);border:1.5px solid #EAD8D0;border-radius:24px;overflow:hidden}
+.lphoto{position:relative}
+.lph{margin:0;aspect-ratio:16/9;width:100%;border-radius:0}
+.lph img{object-position:50% 25%}
+.laward{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(251,246,240,.95);color:var(--g);font:600 .8rem/1.2 var(--sans);padding:8px 14px;border-radius:99px}
+.laward svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none}
+.lcard header{padding:24px 28px 0}
+.lcard h3{font-size:1.45rem;margin:0 0 4px}
+.lcard header p{margin:0;color:var(--mut);font-size:.92rem}
+.lcard blockquote{margin:18px 28px 0;padding-left:16px;border-left:3px solid var(--rust);font:italic 400 1.18rem/1.4 var(--serif);color:var(--ink)}
+.lcard .lbio{margin:14px 28px 26px;color:var(--mut)}
+@media(max-width:800px){.lgrid{grid-template-columns:minmax(0,1fr)}.lcard{grid-row:auto;grid-template-rows:auto}}
+.phd{margin:0 14px 14px auto;width:calc(100% - 14px);max-width:440px;aspect-ratio:5/4;border-radius:140px 24px 24px 24px;box-shadow:14px 14px 0 var(--peach)}
+@media(max-width:800px){.phd{max-width:320px;margin:8px auto 0;aspect-ratio:4/3;border-radius:110px 24px 24px 24px;box-shadow:10px 10px 0 var(--peach)}}
+.cam-cards>div{padding:14px 16px}.cam-cards b{font-size:1.05rem}.cam-cards span:not(.bx-ic){font-size:.9rem}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -980,7 +999,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="about" hidden>
  <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About Us</p><span class="note">About Us</span><h1 style="margin:8px 0 22px">A school with heart. A world of <em>possibility.</em></h1><p class="lede">Inspired by Tagore, Gandhi, Russell and Freire, we aim to create an environment where children respect life, think independently and connect learning to their own experience.</p></div>
-  <figure class="ph arch framed r34" data-img="g04" data-alt="A child playing skittles in the courtyard"></figure></div></section>
+  <figure class="ph phd" data-img="g04" data-alt="A child playing skittles in the courtyard"></figure></div></section>
  <section class="sec sage" id="journey"><div class="wrap">
   <div class="head"><span class="note">Our journey</span><h2>Big ideas begin with a little <em>care</em></h2><p class="lede">Established in 1999 in Saligao by Julia Kurian, Shanti Niketan Centre for Learning is an initiative of El Shaddai Charitable Trust. It began by providing education to children from slum and street-connected communities through a play-way, child-centred approach. The school later moved to Assagao and, in 2026, transitioned to the Cambridge curriculum, combining its child-centred philosophy with an internationally recognised educational framework.</p></div>
   <ol class="tl tl2" id="tlist" tabindex="0" aria-label="Our journey, scroll sideways"><li><b>1999</b><h3>A small house in Saligao</h3><p>Shanti Niketan Centre for Learning opens as an El Shaddai initiative, using a play-way, child-centred approach.</p></li><li><b>2001</b><h3>A new home in Assagao</h3><p>The school moves to Socol Vaddo, Assagao, with room for classrooms, a courtyard and play.</p></li><li><b>2004</b><h3>Jenifer Lobo joins</h3><p>She starts as a pre-primary teacher and goes on to teach the higher classes.</p></li><li><b>2011</b><h3>A new Head Teacher</h3><p>Jenifer Lobo becomes Head Teacher and leads the teaching team.</p></li><li><b>2020</b><h3>Recognition for the founder</h3><p>Julia Kurian receives the Garshom International Award.</p></li><li><b>2023</b><h3>Recognition for teaching</h3><p>Jenifer Lobo receives an IIHM Teachers' Day Award.</p></li><li><b>2026</b><h3>A Cambridge International School</h3><p>Shanti Niketan registers with Cambridge (centre IA983) and moves to the Cambridge curriculum.</p></li><li><b>Today</b><h3>18 months to Grade 4</h3><p>A Cambridge school with a child-centred heart, part of El Shaddai's work that reaches 3,000+ students across Goa.</p></li></ol><div class="row" style="margin-top:18px"><div class="strip-nav"><button type="button" id="tlp" aria-label="Earlier">&#8592;</button><button type="button" id="tln" aria-label="Later">&#8594;</button></div><span class="hint">Scroll sideways through our story</span></div>
@@ -1009,14 +1028,14 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="team" hidden>
  <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / About / Our team</p><span class="note">Our team</span><h1 style="margin:8px 0 22px">The people who know your child by <em>name</em></h1><p class="lede">Experienced, trained teachers who keep learning together, led by a founder and a head teacher who have shaped the school for over two decades.</p></div>
-  <figure class="ph arch framed r34" data-img="g14" data-alt="A teacher with children"></figure></div></section>
+  <figure class="ph phd" data-img="g14" data-alt="A teacher with children"></figure></div></section>
  <section class="sec dark"><div class="wrap">
   <div class="head"><span class="note">Our team in numbers</span><h2>Small team. Deep <em>roots.</em></h2></div>
   <div class="tnums"><div><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><b>20+</b><span>teachers and staff</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><b>22 yrs</b><span>our Head Teacher has been with the school</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg><b>2</b><span>awards for our leaders, in 2020 and 2023</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><b>Ongoing</b><span>teacher training, every year</span></div></div>
  </div></section>
  <section class="sec"><div class="wrap">
   <div class="head"><span class="note">Leadership</span><h2>Led with <em>purpose</em></h2></div>
-  <div class="grid g2" style="gap:56px" id="leaders2"></div>
+  <div class="lgrid" id="leaders2"></div>
  </div></section>
  <section class="sec sage"><div class="wrap">
   <div class="head"><span class="note">Our teachers</span><h2>Meet the <em>classroom</em> team</h2></div>
@@ -1034,7 +1053,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <p class="crumbs"><a href="#home">Home</a> / Learning / Learning stages</p>
   <div class="subnav"><a href="#academics" class="on">Learning stages</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Academics</span><h1 style="margin:8px 0 22px">Big questions. Brighter <em>beginnings.</em></h1><p class="lede" style="margin-bottom:14px">The Cambridge curriculum, from Early Learners to Primary Years, building knowledge, confidence, creativity and values, with ongoing teacher training.</p></div>
-  <figure class="ph arch framed r34" data-img="prog-4" data-alt="Children in a hands-on lesson"></figure></div></div></section>
+  <figure class="ph phd" data-img="prog-4" data-alt="Children in a hands-on lesson"></figure></div></div></section>
  <section class="sec cam" id="cambridge"><div class="wrap">
   <div class="cam-grid">
    <div class="cam-left">
@@ -1046,14 +1065,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
     <span class="note">Cambridge International Education</span>
     <h2 style="margin:8px 0 16px">Why choose Cambridge at Shanti <em>Niketan?</em></h2>
     <p class="lede" style="margin-bottom:12px">For parents seeking a strong academic foundation with a more individual approach to learning. Our Cambridge curriculum is enriched through smaller class groups, hands-on projects, Atelier experiences and practical learning, combining academic rigour with creativity, curiosity and personal attention.</p>
-    <dl class="cam-facts" style="margin-top:20px">
-     <div><dt>Centre number</dt><dd>IA983</dd></div>
-     <div><dt>Registered since</dt><dd>13 July 2026</dd></div>
-     <div><dt>Programmes</dt><dd>Early Learners (Nursery to Kindergarten II) · Primary Years (Grades 1–4)</dd></div>
-     <div><dt>Awarding body</dt><dd>Cambridge University Press &amp; Assessment</dd></div>
-    </dl>
-    
-    <h3 style="margin:30px 0 14px;font-size:1.6rem">What does this mean for your <em>child?</em></h3>
+    <h3 style="margin:26px 0 12px;font-size:1.4rem">What does this mean for your <em>child?</em></h3>
     <div class="cam-cards">
      <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-book"/></svg></span><b>A strong foundation in learning</b><span>Children build subject knowledge, develop understanding and learn to apply what they know with confidence.</span></div>
      <div><span class="bx-ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><b>Opportunities for the future</b><span>A Cambridge education opens pathways to further studies and opportunities in India and around the world.</span></div>
@@ -1095,7 +1107,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <p class="crumbs"><a href="#home">Home</a> / Learning / Life at Shanti Niketan</p>
   <div class="subnav"><a href="#academics">Learning stages</a><a href="#co-curricular" class="on">Life at Shanti Niketan</a><a href="#day">A typical day</a></div>
   <div class="split"><div><span class="note">Life at Shanti Niketan</span><h1 style="margin:8px 0 22px">Sports and co-curricular <em>life</em></h1><p class="lede">Learning goes beyond books and classrooms. Sport and activities help children become confident, responsible and well-rounded.</p></div>
-  <figure class="ph arch framed r34" data-img="g14" data-alt="Children playing sport"></figure></div></div></section>
+  <figure class="ph phd" data-img="g14" data-alt="Children playing sport"></figure></div></div></section>
  <section class="sec sage"><div class="wrap split">
   <div><span class="note">Sport</span><h2 style="margin:8px 0 20px">Skills for the game. Lessons for <em>life.</em></h2><p class="lede" style="margin-bottom:18px">Sport teaches teamwork, discipline, leadership and perseverance. Children learn to support each other and give their best.</p><p class="mut">Every child takes part and builds healthy habits, through on-campus activities and inter-school matches.</p></div>
   <div class="grid" style="gap:18px"><div class="card2"><h3>Together, not alone</h3><p>Teamwork and support, on and off the field.</p></div><div class="card2"><h3>Practice over perfection</h3><p>Discipline and perseverance grow with every try.</p></div><div class="card2"><h3>Confidence through doing</h3><p>Leadership and a positive attitude, built by taking part.</p></div></div>
@@ -1152,7 +1164,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="careers" hidden>
  <section class="pagehead"><div class="wrap split">
   <div><p class="crumbs"><a href="#home">Home</a> / Careers</p><span class="note">Careers</span><h1 style="margin:8px 0 22px">A place to grow alongside young <em>minds.</em></h1><p class="lede">We look for enthusiastic, dedicated educators with relevant experience, strong communication skills and a desire to inspire.</p></div>
-  <figure class="ph arch framed r34" data-img="g14" data-alt="A teacher with children"></figure></div></section>
+  <figure class="ph phd" data-img="g14" data-alt="A teacher with children"></figure></div></section>
  <section class="sec sage"><div class="wrap">
   <div class="head"><span class="note">Life at Shanti Niketan</span><h2>Good teaching begins with <em>belonging</em></h2></div>
   <div class="notes"><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg><h3>A child-centred purpose</h3><p>Quality teaching and learning, with every child at the centre.</p></div><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><h3>Keep learning, too</h3><p>Continuous learning, training and professional development.</p></div><div class="pn"><span class="pin"></span><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><h3>A community of care</h3><p>A nurturing team that grows together.</p></div></div>
@@ -1277,7 +1289,7 @@ $('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROA
 $('#progs')?.insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
 $('#eqa').innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
 const voice=l=>`<figure class="voice" style="margin:0">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><blockquote>“${l.q}”</blockquote><b>${l.n}</b><p class="mut" style="font-size:.94rem">${l.r}</p></div></figure>`;
-$('#leaders2').innerHTML=LEAD.map((l,i)=>`<figure class="voice" style="margin:0;align-items:start">${ph(l.k,'Portrait of '+l.n,'arch framed r34')}<div><h3 style="margin-bottom:4px">${l.n}</h3><p class="mut" style="font-size:.94rem;margin-bottom:14px">${l.r}</p><blockquote style="margin:0 0 12px;font:italic 400 1.25rem/1.35 var(--serif)">“${l.q}”</blockquote><p style="margin-bottom:12px">${l.b}</p><span class="age"><svg class="ic" style="width:18px;height:18px;margin-right:6px" aria-hidden="true"><use href="#i-award"/></svg>${i==0?'Garshom International Award, 2020':'IIHM Teachers\' Day Award, 2023'}</span></div></figure>`).join('');
+$('#leaders2').innerHTML=LEAD.map((l,i)=>`<article class="lcard"><div class="lphoto">${ph(l.k,'Portrait of '+l.n,'lph')}<span class="laward"><svg aria-hidden="true"><use href="#i-award"/></svg>${i==0?'Garshom International Award, 2020':'IIHM Teachers\' Day Award, 2023'}</span></div><header><h3>${l.n}</h3><p>${l.r}</p></header><blockquote>“${l.q}”</blockquote><p class="lbio">${l.b}</p></article>`).join('');
 $('#tgrid').innerHTML=[['Early Years','Toddler and Nursery'],['Early Years','Kindergarten'],['Primary','English'],['Primary','Mathematics'],['Primary','Science'],['Primary','Hindi'],['Primary','Global Perspectives'],['Library','Library in-charge']].map(t=>`<div class="tcard"><div class="tph"><svg aria-hidden="true"><use href="#i-small"/></svg></div><b><span class="sk w70"></span></b><span>${t[1]}</span><em>${t[0]}</em></div>`).join('');
 {const tl=$('#tlist'),st=()=>tl.clientWidth*.7;$('#tlp').addEventListener('click',()=>tl.scrollBy({left:-st(),behavior:'smooth'}));$('#tln').addEventListener('click',()=>tl.scrollBy({left:st(),behavior:'smooth'}));tl.addEventListener('keydown',e=>{if(e.key=='ArrowRight')tl.scrollBy({left:st(),behavior:'smooth'});if(e.key=='ArrowLeft')tl.scrollBy({left:-st(),behavior:'smooth'});});}
 $('#thinkers').innerHTML=THINK.map(t=>`<div><div class="ph">${use(t[0],'')}</div><b>${t[1]}</b><span>${t[2]}</span></div>`).join('');
