@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v21 15-Dec">
+<meta name="build" content="v22 15-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -562,6 +562,22 @@ header.site{background:#FBF6F0}
 @media(max-width:900px){.split.story{grid-template-columns:minmax(0,1fr)!important}.mosaic{aspect-ratio:4/3}.mosaic .m-tag{left:12px}}
 .sec:has(>.wrap>.split.story){padding-bottom:clamp(40px,5vw,64px)!important}
 .sec.joined,.slot+.why2{padding-top:clamp(8px,2vw,24px)!important}
+/* v22 phone hero: fits one screen */
+@media(max-width:700px){
+ body.onhome .ann{display:none}
+ .hero3{min-height:calc(100svh - 72px)!important;display:flex!important;flex-direction:column}
+ .hero3-copy{padding-top:calc(75px + 14px)!important;padding-bottom:calc(48vw + 10px)!important;flex:1}
+ .cam-pill{padding:5px 14px 5px 5px;gap:9px}.cam-pill .cp-ic{width:30px;height:30px}.cam-pill small{display:none}.cam-pill b{font-size:.8rem}
+ .hero3 h1{font-size:clamp(2rem,9.4vw,2.5rem)!important;line-height:1.04;margin:14px 0 12px!important;max-width:none}
+ .hero3 .lede{font-size:.98rem!important;line-height:1.55;margin-bottom:18px!important}
+ .hero3-copy .row .btn.line{display:none}
+ .lay{height:51.2vw!important;min-height:0!important}
+ .trust{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;flex:none}
+ .trust::-webkit-scrollbar{display:none}
+ .trust>div{flex:0 0 auto;min-width:46%;scroll-snap-align:start;border-top:0!important;border-left:1px solid rgba(246,227,222,.16)!important;padding:12px 16px!important}
+ .trust>div:first-child{border-left:0!important}
+ .trust b{font-size:1.15rem!important}.trust span{font-size:.74rem!important;white-space:nowrap}
+}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -1390,6 +1406,9 @@ document.querySelectorAll('image.hero-logo').forEach(el=>{const im=new Image();i
 
 /* same-coloured sections back to back: don't double the space between them */
 document.querySelectorAll('section.sec').forEach(sec=>{const pr=sec.previousElementSibling;if(!pr||!pr.matches('section.sec'))return;const a=getComputedStyle(pr),b=getComputedStyle(sec);if(a.backgroundColor===b.backgroundColor&&a.backgroundImage===b.backgroundImage)sec.classList.add('joined');});
+
+/* phones: zoom the hero drawing in on the school */
+(()=>{const L=document.querySelectorAll('.hero3 svg.lay');const set=()=>L.forEach(v=>v.setAttribute('viewBox',innerWidth<=700?'600 425 840 430':'0 0 1440 900'));set();addEventListener('resize',set,{passive:true});})();
 </script>
 </body>
 </html>
