@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v17 15-Dec">
+<meta name="build" content="v18 15-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -543,6 +543,13 @@ header.site{background:#FBF6F0}
 .wrap{max-width:1200px;padding-inline:clamp(24px,6vw,72px)}
 .sec{padding-block:clamp(64px,8vw,112px)}
 @media(max-width:700px){.wrap{padding-inline:24px}.sec{padding-block:56px}}
+/* v18 hero: keep text clear of the drawing, never under the trust strip */
+@media(min-width:701px){
+ .hero3{height:auto!important;min-height:max(600px,calc(100svh - 39px))}
+ .hero3-copy{padding-bottom:calc(120px + clamp(24px,5vh,64px))}
+ .hero3-copy>*{max-width:min(600px,46vw)}
+ .hero3 h1{font-size:clamp(2.4rem,4.4vw,4.2rem)}
+}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -765,16 +772,16 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="hero3" id="top" data-time="7:30 am" data-act="Sunrise in Assagao">
   <div class="sky" aria-hidden="true"><div class="sun3" data-par=".06"></div></div>
   <!-- layered scene: far hills, trees, school, foreground -->
-  <svg class="lay" data-par=".10" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 560C180 470 360 520 560 540S900 450 1120 500 1440 470 1440 470V900H0z" fill="#EBD9C8"/><path d="M0 610C260 560 520 600 760 590S1200 540 1440 600V900H0z" fill="#CFD8C0"/></svg>
-  <svg class="lay" data-par=".18" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <svg class="lay" data-par=".10" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M0 560C180 470 360 520 560 540S900 450 1120 500 1440 470 1440 470V900H0z" fill="#EBD9C8"/><path d="M0 610C260 560 520 600 760 590S1200 540 1440 600V900H0z" fill="#CFD8C0"/></svg>
+  <svg class="lay" data-par=".18" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
    <path d="M0 660C240 620 520 650 760 645S1200 610 1440 650V900H0z" fill="#A9C2A3"/>
-   <g transform="translate(610 430) scale(.82)"><path d="M60 330C70 230 40 120 80 30" fill="none" stroke="#6B4F3A" stroke-width="13" stroke-linecap="round"/><g fill="#3E6B4C"><ellipse cx="30" cy="30" rx="70" ry="13" transform="rotate(22 80 30)"/><ellipse cx="130" cy="28" rx="70" ry="13" transform="rotate(-22 80 30)"/><ellipse cx="80" cy="-6" rx="13" ry="46"/><ellipse cx="24" cy="58" rx="62" ry="12" transform="rotate(48 80 30)"/><ellipse cx="136" cy="58" rx="62" ry="12" transform="rotate(-48 80 30)"/></g><circle cx="72" cy="44" r="8" fill="#6B4F3A"/><circle cx="88" cy="46" r="8" fill="#6B4F3A"/></g>
+
    <g transform="translate(1370 440) scale(.78)"><path d="M60 330C50 230 90 120 70 30" fill="none" stroke="#6B4F3A" stroke-width="12" stroke-linecap="round"/><g fill="#335C40"><ellipse cx="20" cy="30" rx="68" ry="13" transform="rotate(26 70 30)"/><ellipse cx="120" cy="30" rx="68" ry="13" transform="rotate(-18 70 30)"/><ellipse cx="70" cy="-4" rx="12" ry="44"/><ellipse cx="14" cy="60" rx="60" ry="12" transform="rotate(52 70 30)"/><ellipse cx="126" cy="60" rx="60" ry="12" transform="rotate(-46 70 30)"/></g></g>
    <g transform="translate(1320 600) scale(.85)"><rect x="-12" y="40" width="24" height="110" rx="4" fill="#6B4F3A"/><circle r="70" fill="#3E6B4C"/><circle cx="-54" cy="34" r="46" fill="#335C40"/><circle cx="56" cy="30" r="48" fill="#335C40"/><g fill="#E8B54A"><ellipse cx="-26" cy="18" rx="7" ry="10"/><ellipse cx="30" cy="-10" rx="7" ry="10"/><ellipse cx="54" cy="44" rx="7" ry="10"/><ellipse cx="-6" cy="-40" rx="7" ry="10"/></g></g>
   </svg>
-  <svg class="lay" data-par=".26" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Shanti Niketan School: a two-storey Goan school with an arched verandah, red tiled roof and the school emblem, among palms">
+  <svg class="lay" data-par=".26" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Illustration of Shanti Niketan School: a two-storey Goan school with an arched verandah, red tiled roof and the school emblem, among palms">
    <defs><clipPath id="heroLogo"><circle cx="270" cy="84" r="30"/></clipPath></defs>
-   <g transform="translate(730 452) scale(.88)" stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round">
+   <g transform="translate(790 452) scale(.88)" stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round">
     <!-- main roof (Mangalore tiles) -->
     <path d="M-24 116L44 62H496L564 116z" fill="#89181A"/>
     <g stroke="#E7B9A9" stroke-width="2" fill="none"><path d="M20 112L40 66"/><path d="M64 112L80 66"/><path d="M108 112L120 66"/><path d="M152 112L160 66"/><path d="M196 112L200 66"/><path d="M240 112L240 66"/><path d="M284 112L280 66"/><path d="M328 112L320 66"/><path d="M372 112L360 66"/><path d="M416 112L400 66"/><path d="M460 112L440 66"/><path d="M504 112L480 66"/></g>
@@ -801,17 +808,17 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
     <path d="M232 318v-72a38 38 0 0 1 76 0v72z" fill="#E8B54A"/><path d="M270 246v72" stroke-width="2"/>
     <path d="M222 318h96v8h-96zM214 326h112v8H214z" fill="#E7B9A9"/>
     <!-- flagpole -->
-    <path d="M-46 318V40" stroke="#6B4F3A" stroke-width="4"/>
-    <g stroke="none"><rect x="-44" y="42" width="48" height="11" fill="#F28C28"/><rect x="-44" y="53" width="48" height="11" fill="#FFFFFF"/><rect x="-44" y="64" width="48" height="11" fill="#138808"/><circle cx="-20" cy="58.5" r="4" fill="none" stroke="#000080" stroke-width="1.2"/></g>
+    <path d="M590 318V40" stroke="#6B4F3A" stroke-width="4"/>
+    <g stroke="none"><rect x="592" y="42" width="48" height="11" fill="#F28C28"/><rect x="592" y="53" width="48" height="11" fill="#FFFFFF"/><rect x="592" y="64" width="48" height="11" fill="#138808"/><circle cx="616" cy="58.5" r="4" fill="none" stroke="#000080" stroke-width="1.2"/></g>
    </g>
   </svg>
-  <svg class="lay" data-par=".34" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <svg class="lay" data-par=".34" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
    <path d="M0 790C300 740 600 800 900 770S1300 750 1440 780V900H0z" fill="#2F4A37"/>
    
    
-   <path d="M900 900C920 850 950 780 955 760H990C996 780 1020 850 1040 900z" fill="#E7B9A9"/>
-   <g stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round"><path d="M640 760H935V744H640z" fill="#F4E2C6"/><path d="M1005 760H1290V744H1005z" fill="#F4E2C6"/><rect x="923" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="993" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="919" y="698" width="32" height="10" fill="#89181A"/><rect x="989" y="698" width="32" height="10" fill="#89181A"/></g>
-   <g stroke="#2A1414" stroke-width="3" fill="none" stroke-linecap="round"><path d="M1150 760l-70-58h-14v58M1066 702v-14"/><path d="M1070 760v-60" stroke="#C2611F" stroke-width="6"/><path d="M1078 704l64 50" stroke="#C2611F" stroke-width="10"/></g>
+   <path d="M960 900C980 850 1010 780 1015 760H1050C1056 780 1080 850 1100 900z" fill="#E7B9A9"/>
+   <g stroke="#2A1414" stroke-width="2.5" stroke-linejoin="round"><path d="M700 760H995V744H700z" fill="#F4E2C6"/><path d="M1065 760H1330V744H1065z" fill="#F4E2C6"/><rect x="983" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="1053" y="706" width="24" height="56" fill="#FAEDD8"/><rect x="979" y="698" width="32" height="10" fill="#89181A"/><rect x="1049" y="698" width="32" height="10" fill="#89181A"/></g>
+   <g stroke="#2A1414" stroke-width="3" fill="none" stroke-linecap="round"><path d="M1210 760l-70-58h-14v58M1126 702v-14"/><path d="M1130 760v-60" stroke="#C2611F" stroke-width="6"/><path d="M1138 704l64 50" stroke="#C2611F" stroke-width="10"/></g>
   </svg>
   <div class="wrap hero3-copy">
    <a class="cam-pill rv" href="#cambridge"><span class="cp-ic"><svg aria-hidden="true"><use href="#i-award"/></svg></span><span><b>Registered Cambridge International School</b><small>Centre IA983 · Assagao, Goa</small></span></a>
