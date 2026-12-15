@@ -566,12 +566,12 @@ header.site{background:#FBF6F0}
 @media(max-width:700px){
  body.onhome .ann{display:none}
  .hero3{min-height:calc(100svh - 72px)!important;display:flex!important;flex-direction:column}
- .hero3-copy{padding-top:calc(75px + 14px)!important;padding-bottom:calc(48vw + 20px)!important;flex:1}
+ .hero3-copy{padding-top:calc(75px + 14px)!important;padding-bottom:calc(51vw + 14px)!important;flex:1}
  .cam-pill{padding:5px 14px 5px 5px;gap:9px}.cam-pill .cp-ic{width:30px;height:30px}.cam-pill small{display:none}.cam-pill b{font-size:.8rem}
  .hero3 h1{font-size:clamp(2rem,9.4vw,2.5rem)!important;line-height:1.04;margin:14px 0 12px!important;max-width:none}
  .hero3 .lede{font-size:.98rem!important;line-height:1.55;margin-bottom:18px!important}
  .hero3-copy .row .btn.line{display:none}
- .lay{height:51.2vw!important;min-height:0!important}
+ .lay{height:54.4vw!important;min-height:0!important}
  .trust{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));flex:none}
  .trust>div{border-left:0!important;border-top:1px solid rgba(246,227,222,.14)!important;padding:12px 18px!important}
  .trust>div:nth-child(even){border-left:1px solid rgba(246,227,222,.14)!important}
@@ -1408,7 +1408,7 @@ document.querySelectorAll('image.hero-logo').forEach(el=>{const im=new Image();i
 document.querySelectorAll('section.sec').forEach(sec=>{const pr=sec.previousElementSibling;if(!pr||!pr.matches('section.sec'))return;const a=getComputedStyle(pr),b=getComputedStyle(sec);if(a.backgroundColor===b.backgroundColor&&a.backgroundImage===b.backgroundImage)sec.classList.add('joined');});
 
 /* phones: zoom the hero drawing in on the school */
-(()=>{const L=document.querySelectorAll('.hero3 svg.lay');const set=()=>L.forEach(v=>v.setAttribute('viewBox',innerWidth<=700?'600 425 840 430':'0 0 1440 900'));set();addEventListener('resize',set,{passive:true});})();
+(()=>{const L=document.querySelectorAll('.hero3 svg.lay');const set=()=>L.forEach(v=>v.setAttribute('viewBox',innerWidth<=700?'600 398 840 457':'0 0 1440 900'));set();addEventListener('resize',set,{passive:true});})();
 </script>
 </body>
 </html>
