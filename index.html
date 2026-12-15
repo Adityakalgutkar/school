@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v19 15-Dec">
+<meta name="build" content="v20 15-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -550,6 +550,16 @@ header.site{background:#FBF6F0}
  .hero3-copy>*{max-width:min(600px,46vw)}
  .hero3 h1{font-size:clamp(2.4rem,4.4vw,4.2rem)}
 }
+/* v20 story mosaic */
+.split.story{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)!important;gap:clamp(32px,5vw,72px);align-items:center!important}
+.mosaic{position:relative;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:14px;aspect-ratio:5/4;width:100%}
+.mosaic .ph{margin:0;border-radius:20px;overflow:hidden;width:100%;height:100%;min-height:0;box-shadow:none;border:0}
+.mosaic .ph img{width:100%;height:100%;object-fit:cover}
+.mosaic .m1{grid-row:1/3;border-radius:20px 20px 20px 120px}
+.mosaic .m2{border-radius:20px 120px 20px 20px}
+.mosaic .m3{border-radius:20px}
+.mosaic .m-tag{position:absolute;left:-14px;top:24px;background:var(--g);color:#fff;font:600 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;border-radius:99px}
+@media(max-width:900px){.split.story{grid-template-columns:minmax(0,1fr)!important}.mosaic{aspect-ratio:4/3}.mosaic .m-tag{left:12px}}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -876,15 +886,16 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <!-- 8:30 gate -->
  <section class="sec slot" data-time="9:00 am" data-act="Form time"><div class="wrap">
   <div class="clock"><b>9:00</b><span>am · form time</span></div>
-  <div class="split">
+  <div class="split story">
    <div class="rv"><h2 style="margin-bottom:22px">It began in a little house in <em>Saligao.</em></h2>
     <p class="lede" style="margin-bottom:16px">In 1999, Julia Kurian opened Shanti Niketan as an El Shaddai initiative, caring for children from economically vulnerable families and their communities.</p>
     <p class="mut" style="margin-bottom:24px">Now at home in Socol Vaddo, Assagao, it is a non-formal learning space: no rush and no ranks, just children discovering how to think.</p>
     <a class="tlink arrow" href="#about">Read our story&nbsp;</a></div>
-   <div class="collage rv" aria-label="Photos of school life">
-    <figure class="ph arch framed a" data-img="hero-bg" data-alt="Children learning together"></figure>
-    <figure class="ph circ framed b" data-img="g05" data-alt="A Shanti Niketan classroom"></figure>
-    <figure class="ph arch framed c" data-img="g04" data-alt="A child playing in the courtyard"></figure>
+   <div class="mosaic" aria-label="Photos of school life">
+    <figure class="ph m1" data-img="g03" data-alt="Painting with hands"></figure>
+    <figure class="ph m2" data-img="g05" data-alt="Friends at the sand table"></figure>
+    <figure class="ph m3" data-img="g17" data-alt="A toddler colouring"></figure>
+    <span class="m-tag">Since 1999</span>
    </div></div>
  </div></section>
 
