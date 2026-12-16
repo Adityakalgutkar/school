@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v28 16-Dec">
+<meta name="build" content="v29 16-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -616,25 +616,19 @@ header.site{background:#FBF6F0}
 .s-medal .phd{z-index:1}
 .s-house::after{left:50%;top:22%;width:34px;height:34px;transform:translateX(-50%);border-radius:50%;background:#FBF6F0;border:3px solid var(--g);box-shadow:inset 0 0 0 6px #FBF6F0,inset 0 0 0 20px var(--g)}
 @media(max-width:800px){.pagehead .split{grid-template-columns:minmax(0,1fr)!important}.phw{max-width:280px;margin:16px auto 14px}}
-/* v28 photo hero (no illustration) */
+/* v29 hero: text left, real school photo right */
 .hero3 svg.lay,.hero3 .sky,.hero3 .sun3{display:none!important}
-.hero-photo{position:absolute!important;inset:0;margin:0!important;border-radius:0!important;z-index:0;width:auto!important;height:auto!important;max-width:none!important;aspect-ratio:auto!important;box-shadow:none!important;border:0!important}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
-.hero3{background:#3A1012!important}
-.hero3::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(42,10,12,.88) 0%,rgba(42,10,12,.7) 38%,rgba(42,10,12,.15) 70%,rgba(42,10,12,0) 100%),linear-gradient(0deg,rgba(42,10,12,.55),rgba(42,10,12,0) 35%)}
-.hero3-copy{z-index:4}
-.hero3 h1,.hero3 .lede{color:#fff!important}
-.hero3 .lede{opacity:.92}
-.hero3 .btn.line{background:transparent;color:#fff;border-color:#fff;box-shadow:none}
-.trust{z-index:5}
+.hero3{background:linear-gradient(180deg,#F6E1D6 0%,#FBF6F0 100%)!important}
+.hero-photo{position:absolute!important;z-index:2;margin:0!important;top:calc(75px + 28px);bottom:150px;right:max(24px,calc((100vw - 1280px)/2 + 48px));width:min(40vw,500px)!important;height:auto!important;max-width:none!important;aspect-ratio:auto!important;border-radius:220px 28px 28px 28px!important;box-shadow:16px 16px 0 var(--peach)!important;border:0!important}
+.hero-photo img{object-position:50% 62%}
 body.onhome header.site.clear{background:#FBF6F0!important;border-bottom-color:#EAD8D0!important}
-@media(min-width:701px){.hero3-copy{padding-top:calc(75px + clamp(40px,8vh,96px))!important}}
+@media(min-width:701px){.hero3-copy{padding-top:calc(75px + clamp(40px,8vh,96px))!important}.hero3-copy>*{max-width:min(560px,48vw)!important}}
 @media(max-width:700px){
- .hero3::after{background:linear-gradient(180deg,rgba(42,10,12,.55) 0%,rgba(42,10,12,.82) 55%,rgba(42,10,12,.9) 100%)}
- .hero3-copy{padding-bottom:40px!important}
- .hero-photo img{object-position:65% 50%}
+ .hero-photo{position:relative!important;order:2;top:auto;bottom:auto;right:auto;width:auto!important;height:68vw!important;margin:0 20px 22px!important;border-radius:120px 20px 20px 20px!important;box-shadow:10px 10px 0 var(--peach)!important}
+ .hero-photo img{object-position:50% 55%}
+ .hero3-copy{order:1;padding-bottom:22px!important;flex:none!important}
+ .trust{order:3}
 }
-.s-round::before,.s-round .phd{border-radius:140px 24px 24px 24px!important;overflow:hidden}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -863,7 +857,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="home">
  <!-- 7:30 am · sunrise -->
  <section class="hero3" id="top" data-time="7:30 am" data-act="Sunrise in Assagao">
-  <figure class="ph hero-photo" data-img="acad-kg" data-alt="Children reading in the school library" aria-hidden="true"></figure>
+  <figure class="ph hero-photo" data-img="img/hero-veranda.jpg" data-alt="Shanti Niketan pupils in uniform on the school veranda"></figure>
   <div class="sky" aria-hidden="true"><div class="sun3" data-par=".06"></div></div>
   <!-- layered scene: far hills, trees, school, foreground -->
   <svg class="lay" data-par=".10" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M0 560C180 470 360 520 560 540S900 450 1120 500 1440 470 1440 470V900H0z" fill="#EBD9C8"/><path d="M0 610C260 560 520 600 760 590S1200 540 1440 600V900H0z" fill="#CFD8C0"/></svg>
@@ -937,9 +931,9 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
     <p class="lede" style="margin-bottom:22px">Established in 1999 in Saligao by Julia Kurian, Shanti Niketan Centre for Learning is an initiative of El Shaddai Charitable Trust. It began by providing education to children from slum and street-connected communities through a play-way, child-centred approach. The school later moved to Assagao and, in 2026, transitioned to the Cambridge curriculum, combining its child-centred philosophy with an internationally recognised educational framework.</p>
     <a class="tlink arrow" href="#about">Read our story&nbsp;</a></div>
    <div class="mosaic" aria-label="Photos of school life">
-    <figure class="ph m1" data-img="g03" data-alt="Painting with hands"></figure>
-    <figure class="ph m2" data-img="g05" data-alt="Friends at the sand table"></figure>
-    <figure class="ph m3" data-img="g17" data-alt="A toddler colouring"></figure>
+    <figure class="ph m1" data-img="img/class-group.jpg" data-alt="Pupils in their classroom"></figure>
+    <figure class="ph m2" data-img="img/portrait-boy.jpg" data-alt="A pupil holding a class photo frame"></figure>
+    <figure class="ph m3" data-img="img/portrait-girl.jpg" data-alt="A pupil holding a class photo frame"></figure>
     <span class="m-tag">Since 1999</span>
    </div>
   </div>
@@ -1269,7 +1263,7 @@ const use=(id,cls='ic')=>`<svg class="${cls}" aria-hidden="true"><use href="#${i
 {const li=document.querySelector('.logo img');if(li){li.addEventListener('error',()=>li.remove());if(li.complete&&!li.naturalWidth)li.remove();}}
 function photos(root=document){$$('figure.ph[data-img]:not([data-done])',root).forEach(f=>{f.dataset.done=1;
  const fb=document.createElement('span');fb.className='fb';fb.innerHTML='<svg aria-hidden="true"><use href="#cam"/></svg>';fb.append(document.createTextNode(f.dataset.alt));f.prepend(fb);
- const im=new Image();im.alt=f.dataset.alt;im.loading='lazy';im.decoding='async';im.addEventListener('error',()=>f.classList.add('nf'));im.src=U+f.dataset.img+'.webp';f.prepend(im);});}
+ const im=new Image();im.alt=f.dataset.alt;im.loading='lazy';im.decoding='async';im.addEventListener('error',()=>f.classList.add('nf'));im.src=f.dataset.img.includes('/')?f.dataset.img:U+f.dataset.img+'.webp';f.prepend(im);});}
 
 const MARQ=['Play','Wonder','Kindness','Nature','Curiosity','Belonging','Courage','Joy'];
 const STATS=[['1999','founded in Saligao'],['18 mo','to Grade 4'],['20+','team members'],['Small','mixed-age classes']];
