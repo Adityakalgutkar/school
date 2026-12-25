@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v31 19-Dec">
+<meta name="build" content="v32 25-Dec">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Jost:wght@400;500;600&display=swap">
@@ -644,6 +644,10 @@ body.onhome header.site.clear{background:#FBF6F0!important;border-bottom-color:#
 .campcard .cph{margin:0;aspect-ratio:4/3;border-radius:0}
 .campcard h3,.campcard p{padding-inline:20px}.campcard h3{margin-top:18px}.campcard p{padding-bottom:20px}
 .phw.s-round::before,.phw.s-round .phd{border-radius:140px 24px 24px 24px!important;overflow:hidden}
+/* 26 Dec demo fixes */
+.cst-sub{margin:-4px 0 12px!important;font:600 .82rem/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--g3)}
+.off-gallery{display:none!important}
+section[hidden]{display:none!important}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
 .marq .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;font:italic 400 clamp(1.4rem,2.6vw,2rem)/1 var(--serif)}
@@ -861,7 +865,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <div class="sub"><a href="#about">Our story</a><a href="#team">Our team</a><a href="#journey">Our journey</a><a href="#campus">Campus</a></div></div>
   <div class="dd" data-g="learn"><button type="button" aria-expanded="false">Learning <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
    <div class="sub"><a href="#academics">Learning stages</a><a href="#cambridge">Cambridge curriculum</a><a href="#co-curricular">Life at Shanti Niketan</a><a href="#day">A typical day</a></div></div>
-  <a href="#cambridge" class="nav-cam">Cambridge</a><a href="#admissions">Admissions</a><a href="#parents">Parents</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
+  <a href="#cambridge" class="nav-cam">Cambridge</a><a href="#admissions">Admissions</a><a href="#parents">Parents</a><a href="#gallery" class="off-gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
  </nav>
  <div class="row"><a class="cam-badge" href="#cambridge" aria-label="Cambridge International School"><span>Cambridge</span><small>International School</small></a><button type="button" class="btn rust hdr-cta" data-open="callback">Enquire now</button>
  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
@@ -933,7 +937,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
    <div class="t-cam"><a class="trust-a" href="#cambridge"><b>Cambridge</b><span>International School · centre IA983</span></a></div>
    <div><b>27</b><span>years of nurturing children, since 1999</span></div>
    <div><b>3,000+</b><span>children reached through El Shaddai</span></div>
-   <div><b>18 mo – Gr 4</b><span>one caring school, four stages</span></div>
+   <div><b>18 mo – Gr 4</b><span>Early Learners and Primary Years</span></div>
    <div><b>Award-winning</b><span>founder and head teacher</span></div>
   </div>
  </section>
@@ -974,11 +978,11 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 
  <!-- stages: Julia's write-up -->
  <section class="sec"><div class="wrap">
-  <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Our Cambridge stages</span><h2>Early Years and Primary <em>Years</em></h2></div>
+  <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Our Cambridge stages</span><h2>Early Learners and Primary <em>Years</em></h2></div>
   <div class="cstages">
-   <article class="cst"><div class="cst-top"><span class="age">Ages 3–6</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg></div><h3>Early Years</h3><p>A happy and nurturing beginning where children learn through play, discovery and meaningful experiences. We encourage curiosity, creativity, communication and confidence in a caring environment.</p>
+   <article class="cst"><div class="cst-top"><span class="age">18 months – KG II</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg></div><h3>Early Learners</h3><p class="cst-sub">Toddler, Nursery, KG I and KG II</p><p>A happy and nurturing beginning where children learn through play, discovery and meaningful experiences. We encourage curiosity, creativity, communication and confidence in a caring environment.</p>
     <ul class="ticks"><li data-i="play">Play-based learning</li><li data-i="sun">Nature and sensory exploration</li><li data-i="book">Language and early literacy</li><li data-i="hand">Creative activities</li><li data-i="heart">Social and emotional development</li></ul></article>
-   <article class="cst cst-b"><div class="cst-top"><span class="age">Ages 6–11</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg></div><h3>Primary Years</h3><p>An exciting stage of learning where children build knowledge, independence and critical thinking. The Cambridge Primary curriculum is enriched through projects, Atelier experiences and practical activities that connect learning to everyday life.</p>
+   <article class="cst cst-b"><div class="cst-top"><span class="age">Grades 1–4</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg></div><h3>Primary Years</h3><p class="cst-sub">Grade 1 to Grade 4</p><p>An exciting stage of learning where children build knowledge, independence and critical thinking. The Cambridge Primary curriculum is enriched through projects, Atelier experiences and practical activities that connect learning to everyday life.</p>
     <ul class="ticks"><li data-i="grad">Cambridge Primary curriculum</li><li data-i="hand">Atelier and creative learning</li><li data-i="explore">Project-based learning</li><li data-i="heart">Social and emotional development</li><li data-i="mind">Digital learning support</li></ul></article>
   </div>
  </div></section>
@@ -1050,11 +1054,13 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="head"><span class="note">Our team in numbers</span><h2>Small team. Deep <em>roots.</em></h2></div>
   <div class="tnums"><div><svg class="ic" aria-hidden="true"><use href="#i-small"/></svg><b>20+</b><span>teachers and staff</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><b>22 yrs</b><span>our Head Teacher has been with the school</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg><b>2</b><span>awards for our leaders, in 2020 and 2023</span></div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg><b>Ongoing</b><span>teacher training, every year</span></div></div>
  </div></section>
- <section class="sec"><div class="wrap">
+ <!-- Hidden for now: leader portraits and quotes not yet supplied. Remove the hidden attribute to show again. -->
+ <section class="sec" id="team-leadership" hidden><div class="wrap">
   <div class="head"><span class="note">Leadership</span><h2>Led with <em>purpose</em></h2></div>
   <div class="lgrid" id="leaders2"></div>
  </div></section>
- <section class="sec sage"><div class="wrap">
+ <!-- Hidden for now: teacher names and photos not yet supplied. Remove the hidden attribute to show again. -->
+ <section class="sec sage" id="team-classroom" hidden><div class="wrap">
   <div class="head"><span class="note">Our teachers</span><h2>Meet the <em>classroom</em> team</h2></div>
   <div class="tgrid" id="tgrid"></div>
  </div></section>
@@ -1096,9 +1102,9 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="sec" id="cam-stages"><div class="wrap">
   <div class="head" style="text-align:center;margin-inline:auto"><span class="note">Our Cambridge stages</span><h2>Two stages, one <em>journey</em></h2></div>
   <div class="cstages">
-   <article class="cst"><div class="cst-top"><span class="age">Ages 3–6</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg></div><h3>Early Years</h3><p>A happy and nurturing beginning where children learn through play, discovery and meaningful experiences. We encourage curiosity, creativity, communication and confidence in a caring environment.</p>
+   <article class="cst"><div class="cst-top"><span class="age">18 months – KG II</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p2"/></svg></div><h3>Early Learners</h3><p class="cst-sub">Toddler, Nursery, KG I and KG II</p><p>A happy and nurturing beginning where children learn through play, discovery and meaningful experiences. We encourage curiosity, creativity, communication and confidence in a caring environment.</p>
     <ul class="ticks"><li data-i="play">Play-based learning</li><li data-i="sun">Nature and sensory exploration</li><li data-i="book">Language and early literacy</li><li data-i="hand">Creative activities</li><li data-i="heart">Social and emotional development</li></ul></article>
-   <article class="cst cst-b"><div class="cst-top"><span class="age">Ages 6–11</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg></div><h3>Primary Years</h3><p>An exciting stage of learning where children build knowledge, independence and critical thinking. The Cambridge Primary curriculum is enriched through projects, Atelier experiences and practical activities that connect learning to everyday life.</p>
+   <article class="cst cst-b"><div class="cst-top"><span class="age">Grades 1–4</span><svg viewBox="0 0 120 200" aria-hidden="true"><use href="#p4"/></svg></div><h3>Primary Years</h3><p class="cst-sub">Grade 1 to Grade 4</p><p>An exciting stage of learning where children build knowledge, independence and critical thinking. The Cambridge Primary curriculum is enriched through projects, Atelier experiences and practical activities that connect learning to everyday life.</p>
     <ul class="ticks"><li data-i="grad">Cambridge Primary curriculum</li><li data-i="hand">Atelier and creative learning</li><li data-i="explore">Project-based learning</li><li data-i="heart">Social and emotional development</li><li data-i="mind">Digital learning support</li></ul></article>
   </div>
  </div></section>
@@ -1158,7 +1164,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="sec"><div class="wrap split" style="align-items:start">
   <div><span class="note">Questions parents ask</span><h2 style="margin-top:8px">Good to <em>know</em></h2><p class="lede" style="margin-top:18px">Can't find your answer? Call us on <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a>.</p></div>
   <div class="faq">
-   <details><summary>What ages do you take?</summary><p>Children from 18 months (Toddler) through Nursery, Kindergarten and Junior Grades 1 to 4.</p></details>
+   <details><summary>What ages do you take?</summary><p>Children from 18 months to Grade 4: Early Learners (Toddler, Nursery, KG I and KG II) and Primary Years (Grades 1 to 4).</p></details>
    <details><summary>Which curriculum do you follow?</summary><p>The Cambridge curriculum. Shanti Niketan is a registered Cambridge International School (centre IA983), and we teach through play, activity and inquiry, with Montessori, Waldorf and Froebel ideas in the early years.</p></details>
    <details><summary>Can we visit before applying?</summary><p>Yes. Send an enquiry or call, and we will arrange a time for you to see the classrooms and meet the teachers.</p></details>
    <details><summary>How soon will you reply?</summary><p>Within 24 hours, Monday to Saturday.</p></details>
@@ -1255,7 +1261,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <footer class="site"><div class="wrap">
  <div class="foot">
   <div style="display:grid;gap:14px;align-content:start"><b style="font:500 2rem var(--serif);color:#fff;font-variation-settings:'SOFT' 100">Shanti Niketan</b><p style="max-width:34ch">Learning to think through life. A school by <a href="https://childrescue.net/" target="_blank" rel="noopener" style="text-decoration:underline">El Shaddai</a>, nurturing children in Assagao since 1999.</p></div>
-  <div><h2>Explore</h2><ul><li><a href="#about">Our story</a></li><li><a href="#team">Our team</a></li><li><a href="#academics">Learning stages</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+  <div><h2>Explore</h2><ul><li><a href="#about">Our story</a></li><li><a href="#team">Our team</a></li><li><a href="#academics">Learning stages</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li class="off-gallery"><a href="#gallery">Gallery</a></li></ul></div>
   <div><h2>Join us</h2><ul><li><a href="#admissions">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#parents">Parents</a></li><li><a href="#safeguarding">Safeguarding</a></li></ul></div>
   <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a><br>Mon–Sat, 9 am–6 pm</p></div>
  </div>
@@ -1286,8 +1292,8 @@ const WHY=[['i-play','Learning through play','Play, creativity, storytelling and
 const STAGES=[
  {id:'toddler',p:'p1',n:'Toddler',age:'From 18 months',ad:'acad-toddler',t:'Play-based early stimulation',d:'Consistent early childhood stimulation through play. Trained educators support each toddler\'s social and emotional growth through time with other children.',pts:['Sensory stimulation','Gross and fine motor skills','Practical life skills','Language, storytelling and rhymes','Art and dance']},
  {id:'nursery',p:'p2',n:'Nursery',age:'3–4 years',ad:'acad-nursery',t:'Making the most of the early years',d:'A multifaceted approach during a period of rapid brain development, when children have enormous potential to learn.',pts:['Early language and number play','Hands-on exploration','Creative expression','Group play and routines']},
- {id:'kg',p:'p3',n:'Kindergarten',age:'4–6 years',ad:'acad-kg',t:'Independence, curiosity and values',d:'Mixed-age classrooms and weekly field trips build peer learning, responsibility and real-world skills, so children are never pushed and always enthusiastic.',pts:['Independence and self-management','An inquiry mindset','Good habits, empathy and helpfulness','Choice in their own learning','Social skills for lasting friendships']},
- {id:'junior',p:'p4',n:'Junior',age:'Grades 1–4',ad:'g12',t:'Junior years. Expanding horizons.',d:'Cambridge Primary Years, taught through activity, inquiry and themes, with a "Checking for Understanding" approach to assessment.',pts:['English, Hindi, Mathematics and Science','Global Perspectives','Projects and presentations','Personalised support']}];
+ {id:'kg',p:'p3',n:'Kindergarten',age:'KG I and KG II',ad:'acad-kg',t:'Independence, curiosity and values',d:'Mixed-age classrooms and weekly field trips build peer learning, responsibility and real-world skills, so children are never pushed and always enthusiastic.',pts:['Independence and self-management','An inquiry mindset','Good habits, empathy and helpfulness','Choice in their own learning','Social skills for lasting friendships']},
+ {id:'junior',p:'p4',n:'Primary Years',age:'Grades 1–4',ad:'g12',t:'Primary Years. Expanding horizons.',d:'Cambridge Primary Years, taught through activity, inquiry and themes, with a "Checking for Understanding" approach to assessment.',pts:['English, Hindi, Mathematics and Science','Global Perspectives','Projects and presentations','Personalised support']}];
 const EQA=[['i-explore','Explore','Children meet an idea through objects, stories and play.'],['i-question','Question','Teachers welcome open questions, and children\'s own.'],['i-apply','Apply','Children use what they learn in real, hands-on tasks.']];
 const LEAD=[{k:'team-julia',n:'Julia Kurian',r:'Founder, Shanti Niketan · Managing Director, El Shaddai Charitable Trust',q:'Every child should learn at their own pace, in a place where they feel safe and valued.',b:'Founded Shanti Niketan in 1999. Designed its play-way, experiential approach, grouping children by ability rather than age. Garshom International Award, 2020.'},
  {k:'team-jenifer',n:'Jenifer Lobo',r:'Head Teacher · Management team',q:'Our children grow when our teachers grow with them.',b:'Head Teacher since 2011. Joined in 2004 as a pre-primary teacher. IIHM Teachers\' Day Award, 2023.'}];
@@ -1343,7 +1349,7 @@ lb.addEventListener('click',e=>{if(e.target==lb)lbClose();});
 document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key=='Escape')lbClose();if(e.key=='ArrowRight')lbShow(idx+1);if(e.key=='ArrowLeft')lbShow(idx-1);});
 
 /* forms */
-const GR=['Toddler','Nursery','Kindergarten','Grade 1','Grade 2','Grade 3','Grade 4'];
+const GR=['Toddler','Nursery','KG I','KG II','Grade 1','Grade 2','Grade 3','Grade 4'];
 const fld=(id,l,t,req,ex='')=>`<div class="field"><label for="${id}">${l}${req?' <span class="req" aria-hidden="true">*</span>':''}</label>${t=='textarea'?`<textarea id="${id}" name="${id}" ${req?'required':''}></textarea>`:`<input id="${id}" name="${id}" type="${t}" ${req?'required':''} ${ex}>`}<span class="err" id="${id}-e"></span></div>`;
 const sel=(id,l,opts,req)=>`<div class="field"><label for="${id}">${l}${req?' <span class="req" aria-hidden="true">*</span>':''}</label><select id="${id}" name="${id}" ${req?'required':''}><option value="">Choose…</option>${opts.map(o=>`<option>${o}</option>`).join('')}</select><span class="err" id="${id}-e"></span></div>`;
 const enq=(p,title)=>`<h3 style="font-size:2rem;margin-bottom:4px">${title}</h3><p class="hint" style="margin-bottom:20px">Fields marked * are required.</p><form novalidate data-ok="Thank you! We have your enquiry and will reply within 24 hours.">
@@ -1355,7 +1361,7 @@ const enq=(p,title)=>`<h3 style="font-size:2rem;margin-bottom:4px">${title}</h3>
  <p class="hint">We use your details only to reply to this enquiry. See our <a href="#privacy">privacy policy</a>.</p><div><button class="btn rust" type="submit">Send enquiry</button></div></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
 $('#admForm').innerHTML=enq('a','Enquire about <em>admissions</em>');
 $('#homeForm').innerHTML=enq('h','Book a visit or <em>enquire</em>');
-$('#quick').innerHTML=`<span class="note">Admissions open</span><h2 id="cb-t">Request a call back</h2><p class="hint" style="margin-bottom:14px">Three details, and we'll call you within 24 hours.</p><form novalidate data-ok="Thank you! We'll call you within 24 hours.">${fld('q-parent',"Parent's name",'text',1,'autocomplete="name"')}${fld('q-phone','Mobile number','tel',1,'autocomplete="tel" inputmode="tel"')}<div class="field gfield"><span class="lbl" id="q-glbl">Child's stage <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="q-glbl">${['Toddler','Nursery','Kindergarten','Grade 1–4'].map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div><div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="btn rust arrow" type="submit" style="width:100%">Call me back</button><p class="hint"><svg class=\"wa-i\" style=\"width:16px;height:16px;vertical-align:-3px\" aria-hidden=\"true\"><use href=\"#i-wa\"/></svg> Or WhatsApp <a href="https://wa.me/919764794124" target="_blank" rel="noopener" style="white-space:nowrap">+91 97647 94124</a></p></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
+$('#quick').innerHTML=`<span class="note">Admissions open</span><h2 id="cb-t">Request a call back</h2><p class="hint" style="margin-bottom:14px">Three details, and we'll call you within 24 hours.</p><form novalidate data-ok="Thank you! We'll call you within 24 hours.">${fld('q-parent',"Parent's name",'text',1,'autocomplete="name"')}${fld('q-phone','Mobile number','tel',1,'autocomplete="tel" inputmode="tel"')}<div class="field gfield"><span class="lbl" id="q-glbl">Child's stage <span class="req" aria-hidden="true">*</span></span><div class="gchips" role="radiogroup" aria-labelledby="q-glbl">${['Toddler','Nursery','KG I','KG II','Grade 1–4'].map(g=>`<label><input type="radio" name="grade" value="${g}"><span>${g}</span></label>`).join('')}</div><span class="err gerr"></span></div><div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><button class="btn rust arrow" type="submit" style="width:100%">Call me back</button><p class="hint"><svg class=\"wa-i\" style=\"width:16px;height:16px;vertical-align:-3px\" aria-hidden=\"true\"><use href=\"#i-wa\"/></svg> Or WhatsApp <a href="https://wa.me/919764794124" target="_blank" rel="noopener" style="white-space:nowrap">+91 97647 94124</a></p></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
 const FST=[['toddler','Toddler'],['nursery','Nursery'],['kg','Kindergarten'],['junior','Junior']];
 const fres=$('#fout'),mk=$('#mk');const AGE0=18,AGE1=120;
 const mark=(m,st)=>{$$('#ruler>div,.segs i').forEach(d=>d.classList.toggle('on',d.dataset.s==st));if(m==null||m<AGE0||m>AGE1){mk.hidden=true;return;}mk.hidden=false;mk.style.left=((m-AGE0)/(AGE1-AGE0)*100).toFixed(1)+'%';};
@@ -1367,19 +1373,19 @@ function finder(){const v=($('#dob')||NO).value;if(!v)return;const [y,mo,d]=v.sp
  if(m<18){label='A little young for now';extra='Children join from 18 months. Enquire now and we will keep a place in mind.';st='toddler';}
  else if(m<36){st='toddler';label='Toddler';extra='Play-based early stimulation, from 18 months.';}
  else if(m<48){st='nursery';label='Nursery';extra='Making the most of the early years, 3–4 years.';}
- else if(m<72){st='kg';label='Kindergarten';extra='Independence, curiosity and values, 4–6 years.';}
- else if(m<120){st='junior';const g=Math.min(4,Math.max(1,yrs-5));label='Junior, around Grade '+g;extra='Cambridge Primary Years, Grades 1–4. We will confirm the exact grade with you.';}
+ else if(m<72){st='kg';label='Kindergarten';extra='Independence, curiosity and values, KG I and KG II.';}
+ else if(m<120){st='junior';const g=Math.min(4,Math.max(1,yrs-5));label='Primary Years, around Grade '+g;extra='Cambridge Primary Years, Grades 1–4. We will confirm the exact grade with you.';}
  else{mark(null);fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>Beyond Grade 4</h3><p>Shanti Niketan teaches up to Grade 4. Call us and we can talk through options with you.</p><a class="btn line" href="tel:+919764794124">Call the school</a>`;return;}
  mark(m,st);fres.innerHTML=`<p class="mut">Age today: ${age}</p><h3>${label}</h3><p>${extra}</p><div class="row"><a class="btn rust arrow" href="#enquire-home" data-hgrade="${st}">Enquire for ${label.split(',')[0]}</a></div><p class="hint">Based on age today. The school will confirm the right stage.</p>`;}
 ($('#dob')||NO).addEventListener('change',finder);($('#dob')||NO).max=new Date().toLocaleDateString('en-CA');
 document.addEventListener('click',e=>{const r=e.target.closest('[data-role]');if(r){const o=[...$('#j-role').options].find(x=>x.text==r.dataset.role);if(o)$('#j-role').value=o.text;}});
-document.addEventListener('click',e=>{const a=e.target.closest('[data-hgrade]');if(!a)return;const map={toddler:'Toddler',nursery:'Nursery',kg:'Kindergarten',junior:'Grade 1'};const r=$(`#homeForm input[value="${map[a.dataset.hgrade]}"]`);if(r)r.checked=true;});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-hgrade]');if(!a)return;const map={toddler:'Toddler',nursery:'Nursery',kg:'KG I',junior:'Grade 1'};const r=$(`#homeForm input[value="${map[a.dataset.hgrade]}"]`);if(r)r.checked=true;});
 $('#jobForm').innerHTML=`<h3 style="font-size:2rem;margin-bottom:4px">Apply for a <em>role</em></h3><p class="hint" style="margin-bottom:20px">Fields marked * are required.</p><form novalidate data-ok="Thank you for applying! Our HR team will be in touch.">${fld('j-name','Full name','text',1,'autocomplete="name"')}<div class="two">${fld('j-phone','Phone','tel',1,'autocomplete="tel" inputmode="tel"')}${fld('j-email','Email','email',1,'autocomplete="email"')}</div>${sel('j-role','Role',JOBS.map(j=>j[0]).concat(['Early Years Teacher','Primary subject teacher','Other']),1)}${fld('j-cv','CV (PDF or Word, under 5 MB)','file',1,'accept=".pdf,.doc,.docx"')}${fld('j-note','A few lines about you','textarea',0)}<div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div><p class="hint">We use your details only for this application. See our <a href="#privacy">privacy policy</a>.</p><div><button class="btn rust" type="submit">Send application</button></div></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
 $('#msgForm').innerHTML=`<h3 style="font-size:2rem;margin-bottom:4px">How can we <em>help?</em></h3><p class="hint" style="margin-bottom:20px">Fields marked * are required.</p><form novalidate data-ok="Thank you! Your message is with us and we will reply within 24 hours.">
  ${fld('m-name','Full name','text',1,'autocomplete="name"')}<div class="two">${fld('m-phone','Phone','tel',1,'autocomplete="tel" inputmode="tel"')}${fld('m-email','Email','email',1,'autocomplete="email"')}</div>${sel('m-type','What is this about?',['Admissions','Book a campus visit','Fees and key dates','Careers','Something else'],1)}${fld('m-message','Message','textarea',0)}
  <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
  <p class="hint">See our <a href="#privacy">privacy policy</a>.</p><div><button class="btn" type="submit">Send message</button></div></form><div class="ok" hidden role="status" tabindex="-1"></div>`;
-function pickGrade(id){const map={toddler:'Toddler',nursery:'Nursery',kg:'Kindergarten',junior:'Grade 1'};const r=$(`#admForm input[value="${map[id]}"]`);if(r)r.checked=true;$$('#admbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==id));}
+function pickGrade(id){const map={toddler:'Toddler',nursery:'Nursery',kg:'KG I',junior:'Grade 1'};const r=$(`#admForm input[value="${map[id]}"]`);if(r)r.checked=true;$$('#admbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==id));}
 function check(el){const v=el.type=='file'?(el.files.length?'x':''):el.value.trim();let msg='';
  if(el.required&&!v)msg=el.type=='file'?'Please attach your CV.':el.tagName=='SELECT'?'Please choose an option.':'Please fill in this field.';
  else if(el.type=='file'&&el.files[0]&&el.files[0].size>5e6)msg='Please keep the file under 5 MB.';
@@ -1407,13 +1413,15 @@ const closeD=()=>{drawer.hidden=true;document.body.style.overflow='';dOpener&&dO
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"]')){e.preventDefault();openD();}if(e.target.closest('[data-close]')||e.target===drawer)closeD();});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
 const ROUTES=['home','about','team','academics','co-curricular','admissions','parents','gallery','careers','contact','privacy','terms'];
+/* Gallery is switched off until photos are added: set SHOW_GALLERY=true and delete the .off-gallery CSS rule to restore. */
+const SHOW_GALLERY=false;
 const ALIAS={'cam-stages':'academics',cambridge:'academics',enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
 const TITLES={home:'Cambridge International School in Assagao, Goa | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',team:'Our team: leaders and teachers | Shanti Niketan, Goa',academics:'Cambridge curriculum and learning stages | Shanti Niketan, Goa','co-curricular':'Sports and co-curricular life | Shanti Niketan, Goa',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
 const GROUPS={about:['about','team'],learn:['academics','co-curricular']};
 const wave=$('svg.wave[data-foot]');
 let last=null;
 function blendFoot(r){const secs=$$(`[data-r="${r}"] > section`);const lastSec=secs[secs.length-1];if(!lastSec||!wave)return;let bg=getComputedStyle(lastSec).backgroundColor;if(bg=='rgba(0, 0, 0, 0)')bg='transparent';wave.style.background=lastSec.classList.contains('dusk')?'#6E1216':bg;}
-function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(!ROUTES.includes(r))r='home';
+function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(r==='gallery'&&!SHOW_GALLERY)r='home';if(!ROUTES.includes(r))r='home';
  ROUTES.forEach(x=>{$(`[data-r="${x}"]`).hidden=x!=r;});
  $$('nav.main a').forEach(a=>a.getAttribute('href')=='#'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $$('.dd').forEach(d=>$('button',d).classList.toggle('on',(GROUPS[d.dataset.g]||[]).includes(r)));
