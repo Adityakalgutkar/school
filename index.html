@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v35 29-Dec ora2">
+<meta name="build" content="v36 29-Dec team">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -712,7 +712,7 @@ body.onhome{background:#fff}
 .ok-label{display:inline-block;font:600 .78rem/1 var(--sans);letter-spacing:.14em;color:var(--acc);background:#FCF4F0;border-radius:99px;padding:8px 14px;margin-bottom:16px}
 .ok-campus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .ok-campus figure{margin:0;background:#fff;border:1px solid #F1E2DC;border-radius:22px;overflow:hidden}
-.ok-campus img{aspect-ratio:4/3}
+.ok-campus img{aspect-ratio:4/3;height:auto!important}
 .ok-campus figcaption{padding:16px 18px 20px;color:#5A4442;line-height:1.55;font-size:.93rem}
 .ok-campus figcaption b{display:block;color:#2A1414;font:600 1.02rem var(--serif);margin-bottom:4px}
 .ok-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
@@ -732,6 +732,7 @@ body.onhome{background:#fff}
  .ok-steps time{margin:0;font-size:1.1rem}
 }
 @media(max-width:560px){.ok-cards,.ok-campus,.ok-gal{grid-template-columns:minmax(0,1fr)}}
+.tcard-ph{margin:0;padding:0!important;overflow:hidden;gap:0!important;border:1px solid #F1E2DC!important;box-shadow:none!important;border-radius:22px!important;background:#fff!important}.tcard-ph img{display:block;width:100%;aspect-ratio:4/5;height:auto;object-fit:cover}.tcard-ph figcaption{padding:14px 16px 18px;display:grid;gap:4px}.tcard-ph b{font:600 1.02rem/1.3 var(--serif)!important;color:#2A1414}
 .foot-cam{margin-top:14px;font-weight:600;color:#F3D9C9}
 /* marquee */
 .marq{background:var(--g2);color:var(--peach);overflow:hidden;padding-block:16px;border-block:2px solid var(--ink)}
@@ -1017,10 +1018,8 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="ok-campus">
    <figure><img src="img/teacher-class.jpg" alt="A teacher leading a lesson in a classroom" width="506" height="900" loading="lazy" decoding="async"><figcaption><b>Bright classrooms</b>Small, mixed-age rooms set up for hands-on work.</figcaption></figure>
    <figure><img src="img/school-building.jpg" alt="The school building and courtyard" width="1400" height="788" loading="lazy" decoding="async"><figcaption><b>Courtyard</b>Open space for games, circle time and celebrations.</figcaption></figure>
-   <!-- TO BE REPLACED: sandpit photo (new photo coming from Julia) -->
-   <figure><img src="img/playground.jpg" alt="Children in the play area" width="1200" height="675" loading="lazy" decoding="async"><figcaption><b>Sand pit and play area</b>Messy, joyful, sensory play every day.</figcaption></figure>
-   <!-- TO BE REPLACED: library photo (new photo coming from Julia) -->
-   <figure><img src="img/reading.jpg" alt="Two pupils reading together" width="506" height="900" loading="lazy" decoding="async"><figcaption><b>Library corner</b>Stories, picture books and quiet reading.</figcaption></figure>
+   <figure><img src="img/sandpit.jpg" alt="Slide, swings and climbing net in the sand pit play area" width="1200" height="671" loading="lazy" decoding="async"><figcaption><b>Sand pit and play area</b>Messy, joyful, sensory play every day.</figcaption></figure>
+   <figure><img src="img/library.jpg" alt="The school library with bookshelves and a reading table" width="800" height="1209" loading="lazy" decoding="async"><figcaption><b>Library corner</b>Stories, picture books and quiet reading.</figcaption></figure>
   </div>
  </div></section>
 
@@ -1087,13 +1086,11 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
   <div class="head"><span class="note">Leadership</span><h2>Led with <em>purpose</em></h2></div>
   <div class="lgrid" id="leaders2"><article class="lcard lcard-text"><header><h3>Julia Kurian</h3><p>Founder</p></header><p class="lbio">Founded Shanti Niketan in 1999. Garshom International Award, 2020.</p></article><article class="lcard lcard-text"><header><h3>Jenifer Lobo</h3><p>Head Teacher</p></header><p class="lbio">Joined in 2004 as a pre-primary teacher. Head Teacher since 2011. IIHM Teachers' Day Award, 2023.</p></article></div>
  </div></section>
- <!-- Classroom team kept in a template (not rendered) until teacher names and photos are supplied. To show: unwrap the template. -->
- <template id="tpl-team-classroom">
+ <!-- Classroom team: names and classes as sent by the school (29 Dec). -->
  <section class="sec sage" id="team-classroom"><div class="wrap">
   <div class="head"><span class="note">Our teachers</span><h2>Meet the <em>classroom</em> team</h2></div>
-  <div class="tgrid" id="tgrid"></div>
+  <div class="tgrid" id="tgrid"><figure class="tcard tcard-ph"><img src="img/teacher-kaitlyn-dsouza.jpg" alt="Kaitlyn D’Souza" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Kaitlyn D’Souza</b><em>Nursery</em></figcaption></figure><figure class="tcard tcard-ph"><img src="img/teacher-greta-fernandes.jpg" alt="Greta Fernandes" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Greta Fernandes</b><em>KG I</em></figcaption></figure><figure class="tcard tcard-ph"><img src="img/teacher-sumona-biswas.jpg" alt="Sumona Biswas" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Sumona Biswas</b><em>Grade 1</em></figcaption></figure><figure class="tcard tcard-ph"><img src="img/teacher-eldeana-kaikey.jpg" alt="Eldeana Kaikey" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Eldeana Kaikey</b><em>Grade 2</em></figcaption></figure><figure class="tcard tcard-ph"><img src="img/teacher-danett-gomes.jpg" alt="Danett Gomes" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Danett Gomes</b><em>Grade 4</em></figcaption></figure><figure class="tcard tcard-ph"><img src="img/teacher-mary-lopez.jpg" alt="Mary Philomena Lopez" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Mary Philomena Lopez</b><em>Teacher</em></figcaption></figure><figure class="tcard tcard-ph"><img src="img/teacher-sherly-joy.jpg" alt="Sherly Joy" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>Sherly Joy</b></figcaption></figure></div>
  </div></section>
- </template>
  <section class="sec"><div class="wrap cta-band">
   <div><span class="note">Join us</span><h2>Love teaching young <em>minds?</em></h2><p class="lede" style="margin-top:16px">We're always glad to meet caring, curious educators.</p></div>
   <div class="row" style="justify-content:flex-end"><a class="btn rust arrow" href="#careers">See open roles</a></div>
@@ -1342,7 +1339,6 @@ const pn=w=>`<div class="pn"><span class="pin"></span>${use(w[0])}<h3>${w[1]}</h
 $('#values').innerHTML=VALUES.map(pn).join('');$('#approaches').innerHTML=APPROACH.map(pn).join('');
 $('#progs')?.insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
 ($('#eqa')||NO).innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
-($('#tgrid')||{}).innerHTML=[['Early Years','Toddler and Nursery'],['Early Years','Kindergarten'],['Primary','English'],['Primary','Mathematics'],['Primary','Science'],['Primary','Hindi'],['Primary','Global Perspectives'],['Library','Library in-charge']].map(t=>`<div class="tcard"><div class="tph"><svg aria-hidden="true"><use href="#i-small"/></svg></div><b><span class="sk w70"></span></b><span>${t[1]}</span><em>${t[0]}</em></div>`).join('');
 {const tl=$('#tlist'),st=()=>tl.clientWidth*.7;$('#tlp').addEventListener('click',()=>tl.scrollBy({left:-st(),behavior:'smooth'}));$('#tln').addEventListener('click',()=>tl.scrollBy({left:st(),behavior:'smooth'}));tl.addEventListener('keydown',e=>{if(e.key=='ArrowRight')tl.scrollBy({left:st(),behavior:'smooth'});if(e.key=='ArrowLeft')tl.scrollBy({left:-st(),behavior:'smooth'});});}
 $('#thinkers').innerHTML=THINK.map(t=>`<div><div class="ph">${use(t[0],'')}</div><b>${t[1]}</b><span>${t[2]}</span></div>`).join('');
 $('#acts').innerHTML=ACTS.map((a,i)=>`<article class="card2" style="padding:14px">${ph(a[0],a[1],i==1?'arch r34':'r34')}<div style="padding:8px 8px 4px"><h3 style="margin-bottom:6px">${a[1]}</h3><p>${a[2]}</p></div></article>`).join('');
