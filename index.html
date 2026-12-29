@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v38 29-Dec unify">
+<meta name="build" content="v39 29-Dec polish">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -967,6 +967,30 @@ body,body.onhome{background:#fff!important}
 /* image rounding consistency */
 .ph,.ok-img,.ok-heroimg{border-radius:var(--r-card)}
 @media(max-width:760px){.btn{width:auto}}
+
+/* ===== 29 Dec: polish round (CTAs, alternating tints, fade-in, header option) ===== */
+.ok-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(32px,4vw,48px)}
+@media(max-width:760px){.ok-cta{flex-direction:column;align-items:stretch;max-width:320px;margin-inline:auto}}
+.ok-cards article:nth-child(odd){background:#FCF4F0}
+.ok-cards article:nth-child(even){background:#FDF3E2}
+.ok-cards article:nth-child(even) .ok-ic{color:#A0581A}
+.ok-acts li:nth-child(even){background:#FDF3E2!important;border-color:#F5E2C4!important}
+.ok-stages .ok-stage:nth-child(even){background:#FFFBF4!important;border-color:#F5E2C4!important}
+/* fade-in (only when JS on and motion allowed) */
+.fx-on .fx{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease;will-change:opacity,transform}
+.fx-on .fx.fx-in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.fx-on .fx{opacity:1!important;transform:none!important;transition:none!important}}
+@media print{.fx-on .fx{opacity:1!important;transform:none!important}}
+/* header option B: white header, bigger logo, thin maroon strip */
+.hdr-white header.site,.hdr-white header.site.clear,.hdr-white body.onhome header.site.clear{background:#fff!important;border-top:6px solid var(--g)!important;border-bottom:1px solid #F1E2DC!important;box-shadow:0 2px 14px rgba(60,10,12,.05)!important}
+.hdr-white header.site .bar{min-height:84px}
+.hdr-white header.site .logo{width:62px!important;height:62px!important;box-shadow:none!important}
+.hdr-white header.site .brand b{color:var(--g)!important;font-size:1.3rem}
+.hdr-white .hdr-cam{border:1.5px solid var(--g);}
+.hdr-white .burger{color:var(--g)!important;border-color:var(--g)!important}
+@media(min-width:1101px){.hdr-white nav.main a{color:#2A1414!important}
+ .hdr-white nav.main a:hover{background:#FCF4F0!important}
+ .hdr-white nav.main a[aria-current=page]{background:var(--g)!important;color:#fff!important}}
 </style>
 </head>
 <body>
@@ -1073,6 +1097,7 @@ body,body.onhome{background:#fff!important}
    <article><span class="ok-ic"><svg aria-hidden="true"><use href="#i-mind"/></svg></span><h3>Skills for life</h3><p>Critical thinking, communication, creativity and problem-solving grow alongside academic learning.</p></article>
    <article><span class="ok-ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><h3>Learning that values every child</h3><p>Smaller groups, individual attention and hands-on experiences help children discover their strengths and develop at their own pace.</p></article>
   </div>
+  <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
  </div></section>
 
  <!-- 6. Gallery: kept in a template (not rendered) while SHOW_GALLERY is false. -->
@@ -1098,6 +1123,7 @@ body,body.onhome{background:#fff!important}
    <figure><img src="img/sandpit.jpg" alt="Slide, swings and climbing net in the sand pit play area" width="1200" height="671" loading="lazy" decoding="async"><figcaption><b>Sand pit and play area</b>Messy, joyful, sensory play every day.</figcaption></figure>
    <figure><img src="img/library.jpg" alt="The school library with bookshelves and a reading table" width="800" height="1209" loading="lazy" decoding="async"><figcaption><b>Library corner</b>Stories, picture books and quiet reading.</figcaption></figure>
   </div>
+  <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
  </div></section>
 
  <!-- 8. A day in the life -->
@@ -1509,6 +1535,15 @@ document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer
 const ROUTES=['home','curriculum','snis-family','gallery-soon','about','team','admissions','parents','gallery','careers','contact','privacy','terms'];
 /* Gallery is switched off until photos are added: set SHOW_GALLERY=true and delete the .off-gallery CSS rule to restore. */
 const SHOW_GALLERY=false;
+/* Header style: 'maroon' (current) or 'white'. Preview either with ?header=white or ?header=maroon */
+const HEADER_STYLE='maroon';
+{const q=new URLSearchParams(location.search).get('header');if((q||HEADER_STYLE)==='white')document.documentElement.classList.add('hdr-white');}
+/* subtle fade-in on scroll; off for "reduce motion" */
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: no-preference)').matches&&'IntersectionObserver' in window){
+ document.documentElement.classList.add('fx-on');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('fx-in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px',threshold:.06});
+ addEventListener('DOMContentLoaded',()=>document.querySelectorAll('.ok-sec .wrap>*,.sec .wrap>*,.ok-band .wrap>*,.ok-heroimg').forEach(el=>{el.classList.add('fx');io.observe(el);}));
+}
 const ALIAS={academics:'curriculum',ateliers:'home','co-curricular':'curriculum',activities:'curriculum','cam-stages':'curriculum',cambridge:'curriculum',enquire:'admissions',apply:'careers',stages:'curriculum',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
 const TITLES={home:'Cambridge International School in Assagao, Goa | Shanti Niketan',curriculum:'Curriculum: Cambridge Early Years and Primary | Shanti Niketan, Goa','snis-family':'SNIS Family | Shanti Niketan','gallery-soon':'Gallery | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',team:'Our team: leaders and teachers | Shanti Niketan, Goa',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
 const GROUPS={about:['about','team'],learn:['curriculum']};
