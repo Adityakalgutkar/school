@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v37 29-Dec curriculum">
+<meta name="build" content="v38 29-Dec unify">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -911,6 +911,62 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 .rv{animation:up .7s ease both}
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.rv,.grow,.badge,.marq .track{animation:none}html{scroll-behavior:auto}}
+
+/* ===== 29 Dec: site-wide unify (one system for every page) ===== */
+:root{--cream:#fff;--paper:#fff;--sage:#FCF4F0;--peach:#F6E3D9;--line:#F1E2DC;--tint:#FCF4F0;--r-card:22px;--sec-y:clamp(64px,8vw,104px)}
+body,body.onhome{background:#fff!important}
+/* section rhythm */
+.sec,.ok-sec{padding-top:var(--sec-y)!important;padding-bottom:var(--sec-y)!important}
+.sec.joined{padding-top:0!important}
+.pagehead{background:#fff!important;padding:clamp(40px,5vw,72px) 0 clamp(40px,5vw,64px)!important}
+.pagehead+.sec[style*="padding-top:0"]{padding-top:0!important}
+.sec.sage,.sec.peach,.sec.cream{background:var(--tint)!important}
+.ok-band{padding:clamp(56px,7vw,96px) 0!important}
+/* type scale */
+.pagehead h1{font:700 clamp(2.2rem,5vw,3.6rem)/1.08 var(--serif)!important;letter-spacing:-.02em}
+.sec h2,.ok-sec h2{font-weight:700!important;font-size:clamp(1.8rem,3.4vw,2.6rem)!important;line-height:1.15!important;letter-spacing:-.01em}
+.ok-stage h2{font-size:clamp(1.4rem,2.2vw,1.85rem)!important}
+.sec h3{font-weight:600!important}
+.legal h2,.sec .legal h2{font-size:clamp(1.25rem,2vw,1.5rem)!important}
+.note{font:600 .75rem/1.2 var(--sans)!important;letter-spacing:.14em!important}
+.lede{font-size:clamp(1rem,1.2vw,1.1rem)!important;line-height:1.75!important}
+/* cards: soft, rounded, no hard offset shadows, no tilt */
+.card2,.formcard,.panel,.tcard,.namecard,.quick,.finder,.steps>div,.tl li,.vs,.pn,.pn.pn,.ring>.pn.pn,.stage .card,.lcard,.stamp,.info>div,.dial,.tnums>div,.glance .wrap>div,.roots div,.quote{box-shadow:none!important;border:1px solid var(--line)!important;border-radius:var(--r-card)!important;background-color:#fff;transform:none!important}
+.sec.sage .card2,.sec.sage .pn,.sec.sage .lcard,.sec.sage .tcard,.sec.sage .formcard,.sec.sage .info>div{background:#fff!important}
+.pn:nth-child(n){background:#fff!important;transform:none!important}
+.pn .pin,.pin{display:none!important}
+.dark .card2,.dark .stamp,.dark .tnums>div,.sec.dark .lcard{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.22)!important}
+.framed,.map,.phd,.hero-photo{box-shadow:none!important}
+.framed{border:0!important;border-radius:var(--r-card)!important;overflow:hidden}
+.lcard{border-top-width:1px!important}
+.info>div{border-style:solid!important;background:var(--tint)!important}
+.faq details{border-bottom:1px solid var(--line)!important;border-top:0!important;border-left:0!important;border-right:0!important}
+/* buttons: pills, no hard shadows */
+.btn,.btn.light,.dark .btn,.bx-cta .btn,.wafloat,.strip-nav button,.cam-pill,.ch-tag,.stagebar button[aria-pressed=true],.chips button[aria-pressed=true],.dd .sub{box-shadow:none!important}
+.btn{border-radius:99px!important;min-height:48px;padding:0 24px!important;display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .98rem var(--sans)!important;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:none!important}
+.btn.rust,.btn.solid{background:var(--acc,#B8561B)!important;border-color:var(--acc,#B8561B)!important;color:#fff!important}
+/* form fields */
+.formcard input,.formcard select,.formcard textarea{border-radius:12px!important;border:1px solid #E6D3CB!important;background:#fff!important;min-height:48px}
+.formcard textarea{min-height:110px}
+.formcard{padding:clamp(22px,3vw,36px)!important}
+.stagebar button{box-shadow:none!important;border:1px solid var(--line)!important;border-radius:var(--r-card)!important;background:#fff!important}
+.stagebar button[aria-pressed=true]{border-color:var(--g)!important;background:var(--tint)!important}
+[data-r=privacy] .sec h2,[data-r=terms] .sec h2{font-size:clamp(1.2rem,2vw,1.45rem)!important;margin:28px 0 8px!important}
+[data-r=privacy] .sec,[data-r=terms] .sec{padding-top:8px!important}
+[data-r=privacy] .sec h2:first-child,[data-r=terms] .sec h2:first-child{margin-top:0!important}
+.map{box-shadow:none!important;border:1px solid var(--line)!important;border-radius:var(--r-card)!important;overflow:hidden}
+.formcard button[type=submit],.formcard .btn[type=submit]{background:var(--acc,#B8561B)!important;border-color:var(--acc,#B8561B)!important;color:#fff!important}
+.tnums>div{min-width:0}.tnums b{font-size:clamp(1.6rem,3vw,2.4rem)!important;line-height:1.1!important;overflow-wrap:anywhere}
+.faq summary{padding:16px 0!important;line-height:1.4}
+@media(max-width:560px){#admbar{display:grid!important;grid-template-columns:1fr!important;gap:10px!important}
+ #admbar button{width:100%;justify-content:flex-start;text-align:left;padding:12px 16px!important;min-height:56px}
+ .tnums b{font-size:1.7rem!important}}
+/* careers role areas */
+.roles-mini>div{background:var(--tint);border-radius:var(--r-card);padding:20px 22px}
+/* image rounding consistency */
+.ph,.ok-img,.ok-heroimg{border-radius:var(--r-card)}
+@media(max-width:760px){.btn{width:auto}}
 </style>
 </head>
 <body>
@@ -1149,7 +1205,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="sec peach"><div class="wrap toteam"><div><span class="note">Our people</span><h2 style="margin-top:6px">The people behind <em>Shanti Niketan</em></h2><p class="lede" style="margin-top:10px">Meet our founder, head teacher and the teachers who know every child by name.</p></div><a class="btn rust arrow" href="#team">Meet the team</a></div></section>
  <section class="sec"><div class="wrap split">
   <div><span class="note">SNS Plus</span><h2 style="margin:8px 0 20px">Growing beyond the <em>here and now</em></h2><p class="lede" style="margin-bottom:14px">Through the SNS Plus programme, children can prepare for future educational pathways when they need it.</p></div>
-  <figure class="ph r43 framed" data-img="prog-3" data-alt="Children working on an abacus together"></figure>
+  <figure class="ph r43 framed" data-img="img/drawing.jpg" data-alt="Two young pupils drawing together"></figure>
  </div></section>
  <section class="sec sage" id="campus"><div class="wrap">
   <div class="head"><span class="note">Campus and facilities</span><h2>A safe, green place to <em>grow</em></h2><p class="lede">A small campus in Socol Vaddo, Assagao, designed around how young children learn.</p></div>
@@ -1190,7 +1246,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="sec sage" id="enquire"><div class="wrap split" style="align-items:start">
   <div><span class="note">Let's get to know you</span><h2 style="margin:8px 0 20px">Every child's story is <em>different.</em></h2><p class="lede" style="margin-bottom:30px">Share a few details and our admissions team will call you back, answer your questions and arrange a visit.</p>
    <ol class="ticks" style="margin-bottom:30px"><li data-i="question"><span><b>Enquire.</b> Send the form or call us.</span></li><li data-i="explore"><span><b>Visit.</b> See the classrooms and meet the teachers.</span></li><li data-i="doc"><span><b>Apply.</b> We share the application form, documents list and fee schedule.</span></li><li data-i="heart"><span><b>Join.</b> Confirm your place and plan gentle first days.</span></li></ol>
-   <p class="note">a reply within 24 hours</p><p class="mut">Prefer to talk? Call <a href="tel:+919764794124">+91 97647 94124</a>, Monday to Saturday, 9 am to 6 pm.</p></div>
+   <p class="note">a reply within 24 hours</p><p class="mut">Prefer to talk? Call <a href="tel:+919764794124">+91 97647 94124</a>, Monday to Friday, 9 am to 5 pm, and Saturday, 9 am to 1:30 pm.</p></div>
   <div class="formcard" id="admForm"></div>
  </div></section>
 
@@ -1236,7 +1292,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
  <section class="sec"><div class="wrap">
   <div class="head"><span class="note">Current vacancies</span><h2>Current <em>opportunities</em></h2></div>
   <div class="grid g2" id="jobs"></div>
-  <div class="grid g3" style="margin-top:48px"><div><h3 style="margin-bottom:6px">Early Years</h3><p class="mut">EY Coordinator, Teachers</p></div><div><h3 style="margin-bottom:6px">Primary</h3><p class="mut">English, Hindi, Mathematics, Science, Global Perspectives</p></div><div><h3 style="margin-bottom:6px">Library</h3><p class="mut">Library in-charge</p></div></div>
+  <div class="grid g3 roles-mini" style="margin-top:32px"><div><h3 style="margin-bottom:6px">Early Years</h3><p class="mut">EY Coordinator, Teachers</p></div><div><h3 style="margin-bottom:6px">Primary</h3><p class="mut">English, Hindi, Mathematics, Science, Global Perspectives</p></div><div><h3 style="margin-bottom:6px">Library</h3><p class="mut">Library in-charge</p></div></div>
   <p class="mut" style="margin-top:14px">Minimum qualification for teachers: trained graduate; a B.Ed. is an added advantage. Pay is attractive and matched to qualifications and experience. We welcome applications from all qualified candidates.</p>
  </div></section>
  <section class="sec dark" id="apply"><div class="wrap split" style="align-items:start">
@@ -1250,7 +1306,7 @@ footer .frond{left:-50px;bottom:-40px;width:300px;color:var(--peach);opacity:.12
 <div class="route" data-r="contact" hidden>
  <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Contact Us</p><span class="note">Contact Us</span><h1 style="margin:8px 0 22px">Get in touch. We're here to <em>listen.</em></h1><p class="lede" style="margin-bottom:36px">A question about admissions, a visit or something else? Call, write or drop by.</p>
-  <div class="info"><div><b>Visit</b>Socol Vaddo, Assagao, Goa 403507</div><div><b>Call</b><a href="tel:+919764794124">+91 97647 94124</a></div><div><b>Email</b><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a></div><div><b>Hours</b>Mon–Sat, 9 am–6 pm</div></div></div></section>
+  <div class="info"><div><b>Visit</b>Socol Vaddo, Assagao, Goa 403507</div><div><b>Call</b><a href="tel:+919764794124">+91 97647 94124</a></div><div><b>Email</b><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a></div><div><b>Hours</b>Mon–Fri, 9 am–5 pm<br>Sat, 9 am–1:30 pm</div></div></div></section>
  <section class="sec sage"><div class="wrap split" style="align-items:start">
   <div class="formcard" id="msgForm"></div>
   <div style="display:grid;gap:24px">
