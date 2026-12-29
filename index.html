@@ -8,7 +8,7 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v40 29-Dec hero panel">
+<meta name="build" content="v41 29-Dec ora hero">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -999,6 +999,25 @@ body,body.onhome{background:#fff!important}
 .ok-hero-panel .ok-heroimg{margin-top:clamp(36px,4.5vw,56px)!important;max-width:1060px;box-shadow:0 24px 60px -28px rgba(90,16,18,.35);border:6px solid #fff;border-radius:28px}
 .ok-hero-panel .ok-heroimg img{border-radius:22px}
 @media(max-width:760px){.ok-hero-panel{padding-top:44px;padding-bottom:14px}.ok-hero-panel .ok-heroimg{border-width:4px;border-radius:22px;margin-top:28px!important}.ok-hero-panel .ok-heroimg img{border-radius:18px}}
+
+/* ===== 29 Dec: pure Ora hero (no photo) ===== */
+.ok-hero{padding:0!important}
+.ok-hero-panel{border-radius:0!important;border:0!important;background:linear-gradient(180deg,#FFFFFF 0%,#FDF6F2 55%,#FAEEE8 100%)!important;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:center;padding:clamp(72px,9vw,120px) 0!important}
+.ok-hero h1{font-size:clamp(2.6rem,7vw,5.4rem)!important;line-height:1.05!important}
+.ok-btns{margin-top:clamp(32px,4vw,48px)!important}
+.ok-orbits{position:absolute;inset:0;pointer-events:none}
+.orb{position:absolute;opacity:.95}
+.orb-a{width:clamp(180px,24vw,340px);right:clamp(-60px,-2vw,0px);top:clamp(24px,5vw,64px);animation:orbspin 60s linear infinite}
+.orb-b{width:clamp(130px,16vw,230px);left:clamp(-50px,-1vw,10px);bottom:clamp(20px,4vw,56px);animation:orbspin 80s linear infinite reverse}
+.ok-orbits .dot{position:absolute;border-radius:50%}
+.d1{width:10px;height:10px;background:#E8A33D;left:14%;top:22%}
+.d2{width:7px;height:7px;background:#89181A;opacity:.6;right:22%;bottom:20%}
+.d3{width:6px;height:6px;background:#E8A33D;opacity:.8;right:12%;top:70%}
+.d4{width:8px;height:8px;background:#89181A;opacity:.45;left:24%;bottom:14%}
+.ok-hero .ok-hero-in{max-width:1120px!important}
+@keyframes orbspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){.orb{animation:none!important}}
+@media(max-width:760px){.ok-hero-panel{min-height:auto;padding:64px 0 56px!important}.orb-a{width:150px;right:-50px;top:18px}.orb-b{width:110px;left:-40px;bottom:20px}.d1{left:8%;top:14%}.d4{display:none}}
 </style>
 </head>
 <body>
@@ -1070,12 +1089,15 @@ body,body.onhome{background:#fff!important}
  <!-- ORA-STYLE HOMEPAGE, round 2 (29 Dec): rounded sans, centred hero, step cards. Julia's text word for word. -->
  <!-- 1. Hero -->
  <section class="ok-hero"><div class="ok-hero-panel">
-  <svg class="ok-orbit" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"><ellipse cx="600" cy="280" rx="560" ry="210" stroke="#E7C9C0"/><ellipse cx="600" cy="280" rx="430" ry="150" stroke="#F0D9B8" transform="rotate(-6 600 280)"/></g><g><circle cx="70" cy="150" r="7" fill="#E8A33D"/><circle cx="1120" cy="210" r="9" fill="#89181A" opacity=".85"/><circle cx="1010" cy="470" r="6" fill="#E8A33D"/><circle cx="190" cy="430" r="5" fill="#89181A" opacity=".6"/><circle cx="930" cy="70" r="4" fill="#89181A" opacity=".5"/></g></svg>
+  <div class="ok-orbits" aria-hidden="true">
+   <svg class="orb orb-a" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="none" stroke="#E7C9C0" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/><circle cx="100" cy="4" r="5" fill="#E8A33D"/><circle cx="196" cy="100" r="3.5" fill="#89181A" opacity=".7"/></svg>
+   <svg class="orb orb-b" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="none" stroke="#F0D9B8" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/><circle cx="4" cy="100" r="4.5" fill="#89181A" opacity=".75"/><circle cx="100" cy="196" r="3" fill="#E8A33D"/></svg>
+   <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span>
+  </div>
   <div class="wrap ok-hero-in">
    <h1>Discover a different way of learning <span class="ok-acc">Now in Assagao</span></h1>
    <div class="ok-btns"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
   </div>
-  <div class="wrap"><figure class="ok-heroimg"><img src="img/school-building.jpg" alt="Shanti Niketan International School building and courtyard in Assagao" width="1400" height="788" fetchpriority="high" decoding="async"></figure></div>
  </div></section>
 
  <!-- 2. What is Shanti Niketan International School? -->
