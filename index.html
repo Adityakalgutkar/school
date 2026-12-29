@@ -6,9 +6,9 @@
 <title>Cambridge International School in Assagao, Goa | Shanti Niketan</title>
 <meta property="og:title" content="Shanti Niketan School, Assagao, Goa">
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
-<meta property="og:image" content="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/hero-bg.webp">
+<meta property="og:image" content="https://school-taupe-delta-30.vercel.app/img/school-building.jpg"><!-- update to the final domain at launch -->
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v44 29-Dec hero fill">
+<meta name="build" content="v46 30-Dec gallery">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -646,7 +646,7 @@ body.onhome header.site.clear{background:#FBF6F0!important;border-bottom-color:#
 .phw.s-round::before,.phw.s-round .phd{border-radius:140px 24px 24px 24px!important;overflow:hidden}
 /* 26 Dec demo fixes */
 .cst-sub{margin:-4px 0 12px!important;font:600 .82rem/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--g3)}
-.off-gallery{display:none!important}
+
 section[hidden]{display:none!important}
 .lcard-text{grid-row:auto!important;grid-template-rows:auto!important;border-top:4px solid var(--g)!important;padding:4px 0 2px}
 .lcard-text header{padding-top:26px}.lcard-text .lbio{margin-top:12px}
@@ -1030,6 +1030,17 @@ body,body.onhome{background:#fff!important}
 @media(max-width:760px){.hb2,.hb3,.hd2,.hd4{display:none}
  .hb1{width:72px;left:-8px;top:12px;border-width:3px}.hb4{width:76px;right:-10px;bottom:14px;border-width:3px}
  .ok-trust{font-size:.8rem;padding:8px 12px;margin-top:22px;text-align:left}}
+
+/* ===== 30 Dec: gallery on, Ora-style ===== */
+.chips{justify-content:center;gap:8px!important;margin-bottom:clamp(24px,3vw,36px)!important}
+.chips button{border:1px solid #F1E2DC!important;background:#fff!important;color:#5A1012!important;font:500 .95rem var(--sans)!important;box-shadow:none!important;padding:8px 20px!important}
+.chips button[aria-pressed=true]{background:var(--g)!important;border-color:var(--g)!important;color:#fff!important}
+.gal{columns:4 230px!important;column-gap:16px!important}
+.gal button{margin:0 0 16px!important;border-radius:22px;overflow:hidden;transition:transform .2s}
+.gal button:hover{transform:translateY(-2px)}
+.gal button .ph{border-radius:22px!important;box-shadow:none!important;border:0!important}
+.gal button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:560px){.gal{columns:2 140px!important;column-gap:10px!important}.gal button{margin-bottom:10px!important;border-radius:16px}.gal button .ph{border-radius:16px!important}}
 </style>
 </head>
 <body>
@@ -1084,7 +1095,7 @@ body,body.onhome{background:#fff!important}
 <div class="ann"><div class="wrap"><a class="hn-cam" href="#contact"><svg aria-hidden="true"><use href="#i-pin"/></svg>Socol Vaddo, Assagao, Goa · School hours 9 am – 4 pm</a><span><span class="amsg">Admissions open, Toddler to Grade 4 · </span><span class="acall"><a href="#contact">Book a visit</a> · <a href="tel:+919764794124" style="white-space:nowrap">+91 97647 94124</a></span></span></div></div>
 <header class="site"><div class="wrap bar">
  <a class="brand" href="#home" aria-label="Shanti Niketan, home">
-  <span class="logo"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#89181A" stroke="#fff" stroke-width="2"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 36c5-3 10-3 14 0 4-3 9-3 14 0M14 31c5-3 10-3 14 0 4-3 9-3 14 0"/><path d="M28 28v-7M28 21l-6-7M28 21l6-7"/></g><circle cx="28" cy="15" r="3" fill="#fff"/></svg><img src="https://shantiniketangoa.org/wordpress/wp-content/uploads/2026/10/logo.webp" alt="" width="102" height="65"></span>
+  <span class="logo"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#89181A" stroke="#fff" stroke-width="2"/><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 36c5-3 10-3 14 0 4-3 9-3 14 0M14 31c5-3 10-3 14 0 4-3 9-3 14 0"/><path d="M28 28v-7M28 21l-6-7M28 21l6-7"/></g><circle cx="28" cy="15" r="3" fill="#fff"/></svg><!-- LOGO: old-site logo.webp is gone (404). Drop the real logo file into img/ and add an <img> here. --></span>
   <span><b>Shanti Niketan</b><small>Assagao, Goa · since 1999</small></span></a>
  <nav class="main" id="nav" aria-label="Main">
   <a href="#home">Home</a><a href="#curriculum">Curriculum</a><a href="#snis-family">SNIS Family</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contacts</a>
@@ -1464,8 +1475,8 @@ const THINK=[['i-mind','Bertrand Russell','Independent, questioning minds'],['i-
 const VALUES=[['i-sun','Non-competitive','Children learn for the joy of it, at their own pace.'],['i-heart','Nurturing','Emotional connection comes first.'],['i-small','Inclusive','Every child feels heard and valued.']];
 const APPROACH=[['i-hand','Activity-based','Learning by doing, every single day.'],['i-explore','Inquiry and themes','Connected units driven by children\'s questions.'],['i-small','Personalised','Each child supported at their own pace.']];
 const ACTS=[['g13','Sport','Teamwork and healthy habits, on campus and in inter-school matches.'],['g09','Field trips','Weekly trips that connect learning to the world around Assagao.'],['g07','Art and expression','Painting, colour and making with hands.'],['g01','Dance and storytelling','Movement, rhythm and stories told together.'],['g11','Nature and discovery','Time outdoors, watching things grow.']];
-const CATS=['All','Outdoors','Art','Sports','Events'];
-const GAL=[['g01','Birthday balloons in the classroom','Events'],['g02','A guest visit on the school ground','Events'],['g03','Painting with hands','Art'],['g04','Digging in the sand pit','Outdoors'],['g05','Friends at the sand table','Outdoors'],['g06','Splashing in the pool','Sports'],['g07','Drawing with crayons','Art'],['g08','A medal for a young athlete','Sports'],['g09','Celebrations on the field','Events'],['g10','Balloons and smiles','Events'],['g11','Our green campus','Events'],['g12','An event in the courtyard','Events'],['g13','Football on the school ground','Sports'],['g14','Sports day on the field','Sports'],['g15','Running on sports day','Sports'],['g16','Sports day medals','Sports'],['g17','A toddler colouring','Art'],['g18','Sand play together','Outdoors'],['g19','Sand table friends','Outdoors'],['g20','Scooping sand','Outdoors'],['g21','Busy hands at the sand pit','Outdoors'],['g22','Sand play in the sunshine','Outdoors']];
+const CATS=['All','Classroom','Outdoors','Art'];
+const GAL=[['img/ball-game.jpg','Children playing a ball game with their teacher in the courtyard','Outdoors'],['img/drawing.jpg','Two young pupils drawing together','Art'],['img/circle-time.jpg','Pupils and their teacher at circle time','Classroom'],['img/slide.jpg','Children on the slide in the sand pit play area','Outdoors'],['img/teacher-class.jpg','A teacher leading a lesson in a classroom','Classroom'],['img/maths-materials.jpg','A pupil working with hands-on maths materials','Classroom'],['img/sandpit.jpg','Slide, swings and climbing net in the sand pit play area','Outdoors'],['img/reading.jpg','Two pupils reading together','Classroom'],['img/smile.jpg','A smiling Shanti Niketan pupil','Classroom'],['img/library.jpg','The school library with bookshelves and a reading table','Classroom'],['img/apple-frame.jpg','A pupil holding a class photo frame','Art'],['img/school-building.jpg','The school building and courtyard','Outdoors'],['img/bookshelf.jpg','Picture books and storybooks on the library shelves','Classroom'],['img/hero-veranda.jpg','Pupils in uniform on the school veranda','Outdoors'],['img/playground.jpg','Children in the play area','Outdoors'],['img/field-view.jpg','A view of the green school grounds','Outdoors']];
 const CAPS=['muddy hands, happy hearts','story time!','our garden','building tall','friends forever','paint everywhere','run, run, run','quiet reading'];
 const JOBS=[['Homeroom Teachers, Grades 1–4','English, Mathematics and Science. Minimum: graduate; trained graduate with a B.Ed. preferred.'],['Librarian, Early Years and Primary','Well-read in children\'s literature. Preferably a graduate.']];
 
@@ -1574,7 +1585,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
 const ROUTES=['home','curriculum','snis-family','gallery-soon','about','admissions','parents','gallery','careers','contact','privacy','terms'];
 /* Gallery is switched off until photos are added: set SHOW_GALLERY=true and delete the .off-gallery CSS rule to restore. */
-const SHOW_GALLERY=false;
+const SHOW_GALLERY=true;
 /* subtle fade-in on scroll; off for "reduce motion" */
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: no-preference)').matches&&'IntersectionObserver' in window){
  document.documentElement.classList.add('fx-on');
