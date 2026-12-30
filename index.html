@@ -1044,7 +1044,7 @@ body,body.onhome{background:#fff!important}
 /* 30 Dec */
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .card2[hidden]{display:none!important}
-@media(min-width:761px){.grid.g3:has(> .card2[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(min-width:761px){.grid.g3:has(> .card2[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))!important}.grid.g3:has(> .card2[hidden] ~ .card2[hidden]){grid-template-columns:minmax(0,640px)!important;justify-content:start}}
 </style>
 </head>
 <body>
@@ -1414,7 +1414,7 @@ body,body.onhome{background:#fff!important}
   <p class="crumbs"><a href="#home">Home</a> / Parents</p><span class="note">For our families</span><h1 style="margin:8px 0 22px">Everything parents <em>need</em></h1><p class="lede">Calendar, circulars and the policies that keep every child safe.</p></div></section>
  <section class="sec" style="padding-top:0"><div class="wrap grid g3">
   <!-- Hidden until the 2027–28 calendar arrives: remove "hidden" to show --><div class="card2" hidden><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-sun"/></svg><h3>Academic calendar</h3><p>Term dates, holidays and events for the year. The 2027–28 calendar will be shared here.</p></div>
-  <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-book"/></svg><h3>Circulars</h3><p>Notices and updates from the school will appear here.</p></div>
+  <!-- Hidden until circulars are ready: remove "hidden" to show --><div class="card2" hidden><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-book"/></svg><h3>Circulars</h3><p>Notices and updates from the school will appear here.</p></div>
   <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-question"/></svg><h3>Talk to us</h3><p>Questions about your child? Speak to the class teacher or the Head Teacher.</p><a class="tlink arrow" href="tel:+919764794124">+91 97647 94124&nbsp;</a></div>
  </div></section>
  <section class="sec sage" id="safeguarding"><div class="wrap split" style="align-items:start">
