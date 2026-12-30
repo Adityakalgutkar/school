@@ -8,7 +8,6 @@
 <meta property="og:description" content="A play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <meta property="og:image" content="https://school-taupe-delta-30.vercel.app/img/school-building.jpg"><!-- update to the final domain at launch -->
 <meta name="theme-color" content="#89181A">
-<meta name="build" content="v46 30-Dec gallery">
 <meta name="description" content="Registered Cambridge International School (centre IA983) in Assagao, Goa. Shanti Niketan, Assagao, Goa: a play-based school for children from 18 months to Grade 4. An El Shaddai initiative since 1999.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -1041,6 +1040,11 @@ body,body.onhome{background:#fff!important}
 .gal button .ph{border-radius:22px!important;box-shadow:none!important;border:0!important}
 .gal button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media(max-width:560px){.gal{columns:2 140px!important;column-gap:10px!important}.gal button{margin-bottom:10px!important;border-radius:16px}.gal button .ph{border-radius:16px!important}}
+
+/* 30 Dec */
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.card2[hidden]{display:none!important}
+@media(min-width:761px){.grid.g3:has(> .card2[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
 </head>
 <body>
@@ -1183,7 +1187,7 @@ body,body.onhome{background:#fff!important}
  <!-- 8. A day in the life -->
  <section class="ok-sec ok-tint" id="day"><div class="wrap">
   <div class="ok-head ok-c"><h2>A day in the life of a Shanti Niketan student</h2><p class="ok-text">School runs from 9 am to 4 pm</p></div>
-  <ol class="ok-steps"><li><span class="ok-step">Step 1</span><time>9:00</time><span class="ok-lab">Form time</span></li><li><span class="ok-step">Step 2</span><time>9:15</time><span class="ok-lab">Academic hours</span></li><li><span class="ok-step">Step 3</span><time>11:15–11:30</time><span class="ok-lab">Short break</span></li><li><span class="ok-step">Step 4</span><time>1:20</time><span class="ok-lab">Lunch break</span></li><li><span class="ok-step">Step 5</span><time>1:50</time><span class="ok-lab">Co-curricular</span></li><li><span class="ok-step">Step 6</span><time>3:55</time><span class="ok-lab">Dispersal</span></li><li><span class="ok-step">Step 7</span><time>4:00</time><span class="ok-lab">Home time</span></li></ol>
+  <ol class="ok-steps"><li><span class="ok-step">Step 1</span><span class="vh">, </span><time datetime="09:00">9:00</time><span class="vh">, </span><span class="ok-lab">Form time</span></li><li><span class="ok-step">Step 2</span><span class="vh">, </span><time datetime="09:15">9:15</time><span class="vh">, </span><span class="ok-lab">Academic hours</span></li><li><span class="ok-step">Step 3</span><span class="vh">, </span><time datetime="11:15">11:15–11:30</time><span class="vh">, </span><span class="ok-lab">Short break</span></li><li><span class="ok-step">Step 4</span><span class="vh">, </span><time datetime="13:20">1:20</time><span class="vh">, </span><span class="ok-lab">Lunch break</span></li><li><span class="ok-step">Step 5</span><span class="vh">, </span><time datetime="13:50">1:50</time><span class="vh">, </span><span class="ok-lab">Co-curricular</span></li><li><span class="ok-step">Step 6</span><span class="vh">, </span><time datetime="15:55">3:55</time><span class="vh">, </span><span class="ok-lab">Dispersal</span></li><li><span class="ok-step">Step 7</span><span class="vh">, </span><time datetime="16:00">4:00</time><span class="vh">, </span><span class="ok-lab">Home time</span></li></ol>
  </div></section>
 
 </div>
@@ -1331,7 +1335,7 @@ body,body.onhome{background:#fff!important}
   <div class="head"><span class="note">Before you apply</span><h2>Fees, dates and <em>documents</em></h2></div>
   <div class="grid g3">
    <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-grad"/></svg><h3>Fee schedule</h3><p>We share the fee schedule for your child's stage when you enquire or visit.</p><a class="tlink arrow" href="#contact">Request the fee schedule&nbsp;</a></div>
-   <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-sun"/></svg><h3>Key dates</h3><p>Admissions are open for Toddler to Grade 4. Call us for 2027–28 dates.</p></div>
+   <!-- Hidden until 2027–28 dates arrive: remove "hidden" to show --><div class="card2" hidden><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-sun"/></svg><h3>Key dates</h3><p>Admissions are open for Toddler to Grade 4. Call us for 2027–28 dates.</p></div>
    <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-book"/></svg><h3>Documents</h3><p>We'll send the full list with the application form.</p></div>
   </div></div></section>
 
@@ -1409,7 +1413,7 @@ body,body.onhome{background:#fff!important}
  <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Parents</p><span class="note">For our families</span><h1 style="margin:8px 0 22px">Everything parents <em>need</em></h1><p class="lede">Calendar, circulars and the policies that keep every child safe.</p></div></section>
  <section class="sec" style="padding-top:0"><div class="wrap grid g3">
-  <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-sun"/></svg><h3>Academic calendar</h3><p>Term dates, holidays and events for the year. The 2027–28 calendar will be shared here.</p></div>
+  <!-- Hidden until the 2027–28 calendar arrives: remove "hidden" to show --><div class="card2" hidden><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-sun"/></svg><h3>Academic calendar</h3><p>Term dates, holidays and events for the year. The 2027–28 calendar will be shared here.</p></div>
   <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-book"/></svg><h3>Circulars</h3><p>Notices and updates from the school will appear here.</p></div>
   <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-question"/></svg><h3>Talk to us</h3><p>Questions about your child? Speak to the class teacher or the Head Teacher.</p><a class="tlink arrow" href="tel:+919764794124">+91 97647 94124&nbsp;</a></div>
  </div></section>
