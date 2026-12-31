@@ -1162,6 +1162,22 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
 .tb-cta:hover{background:#fff;color:#5A0E10}
 @media(max-width:900px){.tb-extra{display:none}}
 @media(max-width:560px){.tb-call{display:none}.topbar{font-size:.8rem}.topbar .wrap{min-height:44px}.tb-cta{min-height:32px;padding:0 12px}}
+
+/* 31 Dec: justify all body text (>=600px); centred blocks keep a centred last line */
+@media(min-width:600px){
+ [data-r] p:not(.hint):not(.crumbs):not(.note):not(.mut):not(.ok-trust):not(.ok-sub):not(.cards-note),
+ [data-r] figcaption,[data-r] .cam-cards span,[data-r] .lbio,[data-r] details p,[data-r] li>p{text-align:justify!important;hyphens:auto;-webkit-hyphens:auto}
+ .ok-band2 p,.ok-c p,.ok-mid p,.ok-head.ok-c p,.o-soon p,[data-r] .ok-acts li{text-align:justify!important;text-align-last:center!important}
+ .ok-band2 p{hyphens:manual;-webkit-hyphens:manual;max-width:30ch!important}
+}
+@media(max-width:599px){[data-r] p,[data-r] figcaption{text-align-last:auto}
+ [data-r] p:not(.ok-band2 p):not(.ok-c p):not(.ok-trust){text-align:left!important}}
+
+@media(min-width:600px){
+ .ok-band2 p{hyphens:none!important;-webkit-hyphens:none!important;max-width:36ch!important;word-spacing:normal}
+ [data-r] p,[data-r] figcaption{hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
+ .ok-cards p,.tz-body p,.ok-campus figcaption,.cam-cards span,.lbio,.ok-stage p{hyphens:auto!important;-webkit-hyphens:auto!important;hyphenate-limit-chars:7 3 3}
+}
 </style>
 </head>
 <body>
