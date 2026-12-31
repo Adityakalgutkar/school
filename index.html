@@ -1190,6 +1190,21 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
 .ok-gallink[hidden]{display:none!important}
 .ok-gallink p{margin:0!important;color:#4A3433;font-size:1.02rem;text-align:left!important;text-align-last:auto!important}
 @media(max-width:600px){.ok-gallink{flex-direction:column;align-items:flex-start}}
+
+/* ===== 31 Dec: text fills the wider site (fewer lines), no gaps in narrow cards ===== */
+.wrap{max-width:1440px!important;padding-inline:clamp(20px,4vw,64px)!important}
+[data-r="home"] .wrap{max-width:1440px!important}
+.ok-text,.ok-prose,.ok-prose p,.lede,.pagehead .lede,.hero3 .lede,.faq p,.policy p,.nm-note,.head,.ok-head{max-width:none!important}
+.ok-mid,.ok-wide,.ok-head.ok-c{max-width:1120px!important}
+.ok-band2 p{max-width:1000px!important}
+.ok-formcard{max-width:1000px}
+/* narrow card text: left-aligned so no stretched gaps */
+.ok-cards p,.tz-body p,.ok-campus figcaption,.cam-cards span,.card2 p,.lcard .lbio,.lcard p,.tcard figcaption,.pn p,.steps p,.ok-acts li,.roles-mini p,.quick p,.info>div{text-align:left!important;text-align-last:auto!important;hyphens:manual!important;-webkit-hyphens:manual!important}
+/* wide paragraphs: justified, light hyphenation */
+@media(min-width:600px){.ok-text,.ok-prose p,.lede,.ok-stage p,.faq p,.policy p{hyphens:auto;hyphenate-limit-chars:8 4 4}}
+
+[data-r] .ok-cards p:not(#_x),[data-r] .tz-body p:not(#_x),[data-r] .ok-campus figcaption:not(#_x),[data-r] .cam-cards span:not(#_x),[data-r] .card2 p:not(#_x),[data-r] .lcard .lbio:not(#_x),[data-r] .lcard p:not(#_x),[data-r] .tcard figcaption:not(#_x),[data-r] .pn p:not(#_x),[data-r] .steps p:not(#_x),[data-r] .ok-acts li:not(#_x),[data-r] .roles-mini p:not(#_x),[data-r] .quick p:not(#_x),[data-r] .info>div:not(#_x),[data-r] .ok-gallink p:not(#_x){text-align:left!important;text-align-last:auto!important;hyphens:manual!important;-webkit-hyphens:manual!important}
+@media(min-width:761px){.ok-split{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)!important;gap:clamp(32px,4vw,64px)!important}}
 </style>
 </head>
 <body>
