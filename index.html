@@ -1249,6 +1249,25 @@ header.site .logo{padding:0!important;background:transparent!important;box-shado
 }
 
 form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!important}
+
+/* 31 Dec: use more of large desktop screens */
+@media(min-width:1600px){
+ .wrap,[data-r="home"] .wrap{max-width:1600px!important;padding-inline:clamp(48px,4vw,80px)!important}
+ .ok-mid,.ok-wide,.ok-head.ok-c{max-width:1280px!important}
+ .ok-band2 p{max-width:1100px!important}
+ .ok-formcard{max-width:1100px}
+}
+@media(min-width:1600px){.ok-tall{max-width:560px!important}}
+@media(min-width:1900px){
+ .ok-tall{max-width:640px!important}
+ .wrap,[data-r="home"] .wrap{max-width:1760px!important}
+ html{font-size:106.25%}
+ .ok-mid,.ok-wide,.ok-head.ok-c{max-width:1380px!important}
+}
+@media(min-width:2400px){
+ .wrap,[data-r="home"] .wrap{max-width:2000px!important}
+ html{font-size:112.5%}
+}
 </style>
 </head>
 <body>
