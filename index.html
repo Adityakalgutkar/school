@@ -1178,6 +1178,13 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
  [data-r] p,[data-r] figcaption{hyphenate-limit-chars:10 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
  .ok-cards p,.tz-body p,.ok-campus figcaption,.cam-cards span,.lbio,.ok-stage p{hyphens:auto!important;-webkit-hyphens:auto!important;hyphenate-limit-chars:7 3 3}
 }
+
+/* 31 Dec: gallery merged into Campus */
+.ok-galmerge{margin-top:clamp(40px,5vw,64px);padding-top:clamp(32px,4vw,48px);border-top:1px solid #F1E2DC}
+.ok-galhead{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.ok-galhead h3{font:600 clamp(1.3rem,2vw,1.6rem) var(--serif)!important;color:#2A1414;margin:0}
+.ok-btn-sm{min-height:44px!important;padding:0 20px!important;font-size:.95rem!important}
+.ok-galmerge .ok-gal{margin-top:0}
 </style>
 </head>
 <body>
@@ -1298,21 +1305,9 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
   <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
  </div></section>
 
- <!-- 6. Gallery: kept in a template (not rendered) while SHOW_GALLERY is false. -->
- <template id="tpl-home-gallery">
- <section class="ok-sec ok-tint" id="home-gallery"><div class="wrap">
-  <h2 class="ok-c">Gallery</h2>
-  <div class="ok-gal">
-   <figure class="ok-img"><img src="img/ball-game.jpg" alt="Children playing a ball game with their teacher in the courtyard" width="1000" height="750" loading="lazy" decoding="async"></figure>
-   <figure class="ok-img"><img src="img/drawing.jpg" alt="Two young pupils drawing together" width="675" height="900" loading="lazy" decoding="async"></figure>
-   <figure class="ok-img"><img src="img/circle-time.jpg" alt="Pupils and their teacher at circle time" width="506" height="900" loading="lazy" decoding="async"></figure>
-   <figure class="ok-img"><img src="img/maths-materials.jpg" alt="A pupil working with hands-on maths materials" width="675" height="900" loading="lazy" decoding="async"></figure>
-  </div>
-  <p class="ok-c" style="margin-top:28px"><a class="ok-btn ok-line" href="#gallery">View the gallery</a></p>
- </div></section>
- </template>
 
- <!-- 7. Campus and facilities -->
+
+ <!-- 6+7. Campus and facilities, with the gallery strip (merged 31 Dec) -->
  <section class="ok-sec" id="home-campus"><div class="wrap">
   <div class="ok-head"><span class="ok-label">CAMPUS AND FACILITIES</span><h2>A safe, green place to grow</h2><p class="ok-text">A small campus in Socol Vaddo, Assagao, designed around how young children learn.</p></div>
   <div class="ok-campus">
@@ -1321,6 +1316,19 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
    <figure><img src="img/sandpit.jpg" alt="Slide, swings and climbing net in the sand pit play area" width="1200" height="671" loading="lazy" decoding="async"><figcaption><b>Sand pit and play area</b>Messy, joyful, sensory play every day.</figcaption></figure>
    <figure><img src="img/library.jpg" alt="The school library with bookshelves and a reading table" width="800" height="1209" loading="lazy" decoding="async"><figcaption><b>Library corner</b>Stories, picture books and quiet reading.</figcaption></figure>
   </div>
+
+  <!-- Gallery strip (merged into Campus, 31 Dec). Kept in a template; shown only when SHOW_GALLERY is true. -->
+  <template id="tpl-home-gallery">
+  <div class="ok-galmerge" id="home-gallery">
+   <div class="ok-galhead"><h3>Gallery</h3><a class="ok-btn ok-line ok-btn-sm" href="#gallery">View the gallery</a></div>
+   <div class="ok-gal">
+   <figure class="ok-img"><img src="img/ball-game.jpg" alt="Children playing a ball game with their teacher in the courtyard" width="1000" height="750" loading="lazy" decoding="async"></figure>
+   <figure class="ok-img"><img src="img/drawing.jpg" alt="Two young pupils drawing together" width="675" height="900" loading="lazy" decoding="async"></figure>
+   <figure class="ok-img"><img src="img/circle-time.jpg" alt="Pupils and their teacher at circle time" width="506" height="900" loading="lazy" decoding="async"></figure>
+   <figure class="ok-img"><img src="img/maths-materials.jpg" alt="A pupil working with hands-on maths materials" width="675" height="900" loading="lazy" decoding="async"></figure>
+  </div>
+  </div>
+  </template>
   <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
  </div></section>
 
