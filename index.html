@@ -1274,6 +1274,71 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
 .hdr-camlogo img{width:120px!important}
 .cam-mark img{width:300px!important}
 @media(max-width:600px){.cam-mark img{width:240px!important}}
+
+/* ===== 31 Dec (Julia): Academics / Co-curricular pages, Gera-style single column ===== */
+.gx-head{padding-bottom:clamp(20px,3vw,32px)!important}
+.gx-head h1{margin:8px 0 18px!important}
+.cur-tabs{display:inline-flex;gap:6px;background:#FCF4F0;border:1px solid #F1E2DC;border-radius:99px;padding:5px}
+.cur-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:99px;font:600 .98rem var(--sans);color:#5A1012;text-decoration:none}
+.cur-tabs a[aria-current=page]{background:var(--g);color:#fff}
+.cur-tabs a:not([aria-current]):hover{background:#fff}
+.gx-sec{padding:clamp(40px,5vw,72px) 0!important;background:#fff}
+.gx-tint{background:#FCF4F0!important}
+.gx-col{display:flex;flex-direction:column;gap:22px}
+.gx-sec h2{font:700 clamp(1.7rem,3vw,2.4rem)/1.15 var(--serif)!important;color:#2A1414;margin:0!important}
+.gx-img{margin:4px 0;border-radius:24px;overflow:hidden;aspect-ratio:21/8;background:#F3E9E4}
+.gx-img img{width:100%;height:100%;object-fit:cover;display:block}
+.gx-text p{margin:0 0 16px;font:400 clamp(1rem,1.15vw,1.1rem)/1.8 var(--sans);color:#4A3433}
+.gx-text p:last-child{margin-bottom:0}
+.gx-sub{font:600 1.05rem var(--sans)!important;color:var(--g)!important;margin:4px 0 0!important;text-align:left!important}
+.gx-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 32px}
+.gx-list li{position:relative;padding-left:26px;font:500 1.02rem/1.5 var(--sans);color:#2A1414}
+.gx-list li::before{content:"";position:absolute;left:4px;top:.55em;width:9px;height:9px;border-radius:50%;background:#E8A33D}
+.gx-jump{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.gx-jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:#fff;border:1px solid #F1E2DC;color:var(--g);font:600 .98rem var(--sans);text-decoration:none}
+.gx-jump a::after{content:"↓";margin-left:8px}
+.gx-stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;margin-top:clamp(36px,5vw,64px);scroll-margin-top:110px}
+.gx-rev .gx-stage-img{order:-1}
+.gx-stage-txt h2{margin:0 0 8px!important}
+.gx-age{font:700 .9rem/1.4 var(--sans)!important;letter-spacing:.08em;color:var(--acc,#B8561B)!important;margin:0 0 16px!important;text-align:left!important}
+.gx-stage-txt p:not(.gx-age){margin:0 0 14px;font:400 1.04rem/1.8 var(--sans);color:#4A3433}
+.gx-stage-img{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#F3E9E4}
+.gx-stage-img img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:760px){.gx-img{aspect-ratio:4/3}.gx-list{grid-template-columns:1fr}.gx-stage{grid-template-columns:1fr}.gx-rev .gx-stage-img{order:0}.cur-tabs{display:flex}.cur-tabs a{flex:1;justify-content:center;padding:0 12px}}
+/* Curriculum dropdown in the maroon header */
+nav.main .dd{position:relative;display:inline-flex}
+nav.main .dd>button{color:#fff!important;font:500 .95rem var(--sans)!important;border-radius:99px;padding:8px 12px!important;background:transparent!important;cursor:pointer}
+nav.main .dd>button.on{background:#fff!important;color:var(--g)!important}
+.dd-chev{width:12px;height:12px;transition:transform .2s}
+.dd>button[aria-expanded=true] .dd-chev{transform:rotate(180deg)}
+@media(min-width:1101px){
+ nav.main .dd .sub{position:absolute;top:calc(100% + 8px);left:0;min-width:210px;background:#fff!important;border:1px solid #F1E2DC!important;border-radius:16px!important;box-shadow:0 18px 40px -16px rgba(60,10,12,.35)!important;padding:8px!important;display:none;z-index:60}
+ nav.main .dd:hover .sub,nav.main .dd:focus-within .sub,nav.main .dd .sub.open{display:grid}
+ nav.main .dd .sub::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+ nav.main .dd .sub a{color:#2A1414!important;border-radius:10px!important;padding:10px 14px!important;justify-content:flex-start}
+ nav.main .dd .sub a:hover{background:#FCF4F0!important}
+ nav.main .dd .sub a[aria-current=page]{background:var(--g)!important;color:#fff!important}
+}
+@media(max-width:1100px){
+ nav.main .dd{display:block}
+ nav.main .dd>button{width:100%;justify-content:space-between;font-size:1.1rem!important}
+ nav.main .dd .sub{position:static;display:grid!important;padding:0 0 0 16px!important;background:none!important;border:0!important;box-shadow:none!important}
+ nav.main .dd .sub a{font-size:1rem!important;opacity:.92}
+}
+/* admissions strip: more visible */
+.topbar{background:#E8A33D!important;color:#2A1414!important}
+.tb-pill{background:var(--g)!important;color:#fff!important}
+.tb-dot{background:#E8A33D!important}
+.topbar a{color:#2A1414!important}
+.tb-cta{background:var(--g)!important;border-color:var(--g)!important;color:#fff!important}
+.tb-cta:hover{background:#5A0E10!important;color:#fff!important}
+.topbar .wrap{justify-content:space-between}
+/* tagline: smaller */
+[data-r] .band-card p:not(#_x){font-size:clamp(1.15rem,2vw,1.65rem)!important;line-height:1.5!important;max-width:min(44ch,72%)}
+@media(max-width:760px){[data-r] .band-card p:not(#_x){max-width:100%}}
+
+.topbar a.tb-cta{color:#fff!important}
+[data-r] .gx-stage-txt p:not(#_x){text-align:left!important;text-align-last:auto!important;hyphens:manual!important}
 </style>
 </head>
 <body>
@@ -1327,7 +1392,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
 
 <!-- Announcement strip (first thing parents see). Add the year, e.g. "Admissions open 2027–28", once Julia confirms. -->
 <div class="topbar" role="region" aria-label="Admissions announcement"><div class="wrap">
- <p class="tb-msg"><span class="tb-pill"><span class="tb-dot" aria-hidden="true"></span>Admissions open</span><span class="tb-extra">Registered Cambridge International School · Centre IA983</span></p>
+ <p class="tb-msg"><span class="tb-pill"><span class="tb-dot" aria-hidden="true"></span>Admissions open</span></p>
  <p class="tb-act"><a class="tb-call" href="tel:+919764794124">+91 97647 94124</a><a class="tb-cta" href="#contact">Book a visit<span aria-hidden="true"> →</span></a></p>
 </div></div>
 <header class="site"><div class="wrap bar">
@@ -1335,7 +1400,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
   <span class="logo"><img src="img/logo-mark-ring.png" alt="" width="480" height="480"></span>
   <span class="brand-txt"><b>Shanti Niketan</b><small class="brand-sub">International School | Goa</small></span></a>
  <nav class="main" id="nav" aria-label="Main">
-  <a href="#home">Home</a><a href="#curriculum">Curriculum</a><a href="#snis-family">SNIS Family</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contacts</a>
+  <a href="#home">Home</a><div class="dd" data-g="learn"><button type="button" aria-expanded="false" aria-haspopup="true">Curriculum<svg class="dd-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="sub"><a href="#academics">Academics</a><a href="#co-curricular">Co-curricular</a></div></div><a href="#snis-family">SNIS Family</a><a href="#gallery">Gallery</a><a href="#careers">Careers</a><a href="#contact">Contacts</a>
  </nav>
  <div class="row"><!-- Official Cambridge International School (registered school) logo, supplied 31 Dec. -->
  <a class="hdr-camlogo" href="#cambridge" aria-label="Registered Cambridge International School: why Cambridge"><img class="cam-logo-img " src="img/cambridge-international-school.png" alt="Cambridge International School" width="1024" height="447" style="width:120px;height:auto"></a><button type="button" class="btn hdr-cta" data-open="callback">Enquire</button>
@@ -1358,7 +1423,6 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
   <div class="wrap ok-hero-in">
    <h1>Discover a different way of learning <span class="ok-acc">Now in Assagao</span></h1>
    <div class="ok-btns"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
-   <p class="ok-trust"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Registered Cambridge International School · Centre IA983</p>
   </div>
  </div></section>
 
@@ -1424,7 +1488,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
  <!-- Teasers for other pages (text taken from each page) -->
  <section class="ok-sec" id="home-explore"><div class="wrap">
   <div class="ok-teasers">
-   <article class="ok-teaser"><a class="tz-img" href="#curriculum" tabindex="-1" aria-hidden="true"><img src="img/maths-materials.jpg" alt="" width="675" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>Curriculum</h3><p>We follow the Cambridge International Education (CAIE) curriculum, which encourages an engaging and active approach to learning from the early years onwards.</p><a class="tz-link" href="#curriculum">Learn more<span class="vh"> about our curriculum</span></a></div></article>
+   <article class="ok-teaser"><a class="tz-img" href="#academics" tabindex="-1" aria-hidden="true"><img src="img/maths-materials.jpg" alt="" width="675" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>Curriculum</h3><p>We follow the Cambridge International Education (CAIE) curriculum, which encourages an engaging and active approach to learning from the early years onwards.</p><a class="tz-link" href="#academics">Learn more<span class="vh"> about our curriculum</span></a></div></article>
    <article class="ok-teaser"><a class="tz-img" href="#snis-family" tabindex="-1" aria-hidden="true"><img src="img/teacher-class.jpg" alt="" width="506" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>SNIS Family</h3><p>Experienced, trained teachers who keep learning together, led by a founder and a head teacher who have shaped the school for over two decades.</p><a class="tz-link" href="#snis-family">Learn more<span class="vh"> about the SNIS Family</span></a></div></article>
    <article class="ok-teaser" id="tz-gallery"><a class="tz-img" href="#gallery" tabindex="-1" aria-hidden="true"><img src="img/drawing.jpg" alt="" width="675" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>Gallery</h3><p>Everyday moments of learning, making, playing and growing together.</p><a class="tz-link" href="#gallery">Learn more<span class="vh"> in the gallery</span></a></div></article>
   </div>
@@ -1436,22 +1500,37 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
 
 </div>
 
-<!-- CURRICULUM (29 Dec, Julia's text word for word) -->
-<div class="route" data-r="curriculum" hidden>
- <!-- 1. Why Cambridge (CAIE)? -->
- <section class="ok-sec ok-first" id="cambridge"><div class="wrap ok-split ok-split-top">
-  <div>
-   <span class="ok-label">CURRICULUM</span>
-   <h1 class="ok-h1">Why Cambridge (CAIE)?</h1>
-   <div class="ok-prose">
-    <p>The world is changing rapidly with new career opportunities, changing social needs, artificial intelligence, machine learning and emerging technologies. Today's children need more than academic knowledge to prepare for the future. They need to develop critical thinking, creativity, communication, problem-solving skills and the confidence to adapt to a changing world.</p>
-    <p>At our school, we believe that education should go beyond textbooks and examinations. We want children to understand what they learn, ask questions, explore ideas and apply their knowledge to real-life situations. Our aim is to help every learner develop the skills, confidence and independence needed to face future challenges and opportunities.</p>
-    <p>We follow the Cambridge International Education (CAIE) curriculum, which encourages an engaging and active approach to learning from the early years onwards. We create an environment where curiosity is encouraged, ideas are explored and learning becomes meaningful. We also believe that teachers play an important role in this journey. Through continuous learning and professional development, we encourage our teachers to create experiences that help students turn information into understanding, and understanding into practical knowledge and wisdom.</p>
-   </div>
-  </div>
-  <div class="ok-collage"><figure class="c1"><img src="img/maths-materials.jpg" alt="A pupil working with hands-on maths materials" width="675" height="900" loading="lazy" decoding="async"></figure><figure class="c2"><img src="img/circle-time.jpg" alt="Pupils and their teacher at circle time" width="506" height="900" loading="lazy" decoding="async"></figure><figure class="c3"><img src="img/drawing.jpg" alt="Two young pupils drawing together" width="675" height="900" loading="lazy" decoding="async"></figure><figure class="c4"><img src="img/smile.jpg" alt="A smiling Shanti Niketan pupil" width="675" height="900" loading="lazy" decoding="async"></figure></div>
+<!-- CURRICULUM > ACADEMICS (31 Dec: layout follows Julia's reference, thegeraschool.com/academics.html; Julia's text word for word) -->
+<div class="route" data-r="academics" hidden>
+ <section class="pagehead gx-head"><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Curriculum / Academics</p>
+  <h1>Academics</h1>
+  <nav class="cur-tabs" aria-label="Curriculum"><a href="#academics" aria-current="page">Academics</a><a href="#co-curricular">Co-curricular</a></nav>
  </div></section>
-
+ <section class="gx-sec" id="cambridge"><div class="wrap gx-col">
+  <h2>Why Cambridge (CAIE)?</h2>
+  <figure class="gx-img"><img src="img/hero-veranda.jpg" alt="Shanti Niketan pupils in uniform on the school veranda" width="825" height="1100" loading="lazy" decoding="async" style="object-position:50% 40%"></figure>
+  <div class="gx-text"><p>The world is changing rapidly with new career opportunities, changing social needs, artificial intelligence, machine learning and emerging technologies. Today's children need more than academic knowledge to prepare for the future. They need to develop critical thinking, creativity, communication, problem-solving skills and the confidence to adapt to a changing world.</p><p>At our school, we believe that education should go beyond textbooks and examinations. We want children to understand what they learn, ask questions, explore ideas and apply their knowledge to real-life situations. Our aim is to help every learner develop the skills, confidence and independence needed to face future challenges and opportunities.</p><p>We follow the Cambridge International Education (CAIE) curriculum, which encourages an engaging and active approach to learning from the early years onwards. We create an environment where curiosity is encouraged, ideas are explored and learning becomes meaningful. We also believe that teachers play an important role in this journey. Through continuous learning and professional development, we encourage our teachers to create experiences that help students turn information into understanding, and understanding into practical knowledge and wisdom.</p></div>
+ </div></section>
+ <section class="gx-sec"><div class="wrap gx-col">
+  <h2>We encourage our students</h2>
+  <div class="gx-text"><p>As one of the few Cambridge-accredited schools in Goa, we believe education should go beyond academics. Along with a structured academic curriculum, we encourage our students to explore their interests, develop their individual strengths and grow in their own way. We believe learning should extend beyond textbooks and classroom lessons, creating a meaningful, enjoyable and well-rounded educational experience.</p></div>
+  <figure class="gx-img"><img src="img/playground.jpg" alt="Children in the school play area" width="1200" height="675" loading="lazy" decoding="async" style="object-position:50% 55%"></figure>
+ </div></section>
+ <section class="gx-sec"><div class="wrap gx-col">
+  <h2>Our Teaching Approach</h2>
+  <div class="gx-text"><p>We believe every child should have the opportunity to discover their abilities and reach their full potential. We create engaging and enjoyable learning experiences both inside and outside the classroom. By combining the Cambridge curriculum with practical, hands-on activities, we encourage students to take an active role in their learning and become responsible for their classwork, homework and assessments. Regular assessments and feedback help us understand each child's progress and support their individual learning needs.</p></div>
+  <p class="gx-sub">Our teaching approach is:</p>
+  <ul class="gx-list"><li>Activity-based</li><li>Experiential and hands-on</li><li>Interactive and engaging</li><li>Thematic</li><li>Inquiry-led</li><li>Tailored to individual learning needs</li><li>Integrated with essential life skills</li><li>Focused on applying knowledge to real-life situations</li></ul>
+  <figure class="gx-img"><img src="img/teacher-class.jpg" alt="A teacher leading a lesson in a classroom" width="506" height="900" loading="lazy" decoding="async" style="object-position:50% 35%"></figure>
+ </div></section>
+ <!-- Learning years: jump links + alternating stage blocks. Primary heading added by us (Julia's doc has only the grades line). -->
+ <section class="gx-sec gx-tint" id="stages"><div class="wrap">
+  <div class="gx-col"><span class="ok-label">OUR LEARNING YEARS</span>
+   <ul class="gx-jump"><li><a href="#early-years">The Early Years Programme</a></li><li><a href="#primary-years">The Primary Years Programme</a></li></ul></div>
+  <article class="gx-stage" id="early-years"><div class="gx-stage-txt"><h2>The Early Years Programme</h2><p class="gx-age">NURSERY TO UPPER K.G. (AGES 3 TO 5 YEARS)</p><p>We understand that moving from preschool into a formal school environment is an important step in a young child's life. Our Early Years Programme makes this transition smooth and comfortable, helping children settle in with confidence and joy. Guided by the Cambridge Early Years learning objectives, our approach encourages children to explore, ask questions and learn through inquiry-based activities.</p><p>We believe these early years are essential in building a strong foundation for future learning. With care and attention to each child's needs, we offer a broad and engaging programme that supports their overall development and prepares them for the Primary Years and beyond.</p></div><figure class="gx-stage-img"><img src="img/circle-time.jpg" alt="Pupils and their teacher at circle time" width="506" height="900" loading="lazy" decoding="async" style="object-position:50% 40%"></figure></article>
+  <article class="gx-stage gx-rev" id="primary-years"><div class="gx-stage-txt"><h2>The Primary Years Programme</h2><p class="gx-age">GRADES I TO V (AGES 6 TO 10 YEARS)</p><p>We place great importance on helping children move smoothly from the Early Years into the Primary Years, ensuring they feel comfortable and confident as they take the next step in their learning journey.</p><p>Our Primary Years Programme follows the well-structured Cambridge Primary Curriculum and continues to encourage inquiry-based learning. Students explore concepts through questions, activities and practical experiences, while connecting their learning to local culture and wider global perspectives.</p><p>These years are important for developing essential skills and building a strong understanding of different subjects. Our curriculum includes Languages (English, regional, national and foreign languages), Mathematics, Sciences (Social Sciences and Combined Sciences), and Information and Communication Technology (ICT).</p></div><figure class="gx-stage-img"><img src="img/reading.jpg" alt="Two pupils reading together" width="506" height="900" loading="lazy" decoding="async" style="object-position:50% 40%"></figure></article>
+ </div></section>
  <!-- Restored 31 Dec: Cambridge section from the old Academics page (before 29 Dec) -->
  <section class="sec cam" id="cambridge-registration"><div class="wrap">
   <div class="cam-grid">
@@ -1475,52 +1554,20 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
    </div>
   </div>
  </div></section>
+</div>
 
- <!-- 2. We encourage our students -->
- <section class="ok-sec ok-tint"><div class="wrap ok-mid">
-  <h2>We encourage our students</h2>
-  <p class="ok-text">As one of the few Cambridge-accredited schools in Goa, we believe education should go beyond academics. Along with a structured academic curriculum, we encourage our students to explore their interests, develop their individual strengths and grow in their own way. We believe learning should extend beyond textbooks and classroom lessons, creating a meaningful, enjoyable and well-rounded educational experience.</p>
+<!-- CURRICULUM > CO-CURRICULAR (Julia's text word for word) -->
+<div class="route" data-r="co-curricular" hidden>
+ <section class="pagehead gx-head"><div class="wrap">
+  <p class="crumbs"><a href="#home">Home</a> / Curriculum / Co-curricular</p>
+  <h1>Co-curricular</h1>
+  <nav class="cur-tabs" aria-label="Curriculum"><a href="#academics">Academics</a><a href="#co-curricular" aria-current="page">Co-curricular</a></nav>
  </div></section>
-
- <!-- 3. Our Teaching Approach -->
- <section class="ok-sec"><div class="wrap ok-mid ok-wide">
-  <h2>Our Teaching Approach</h2>
-  <p class="ok-text">We believe every child should have the opportunity to discover their abilities and reach their full potential. We create engaging and enjoyable learning experiences both inside and outside the classroom. By combining the Cambridge curriculum with practical, hands-on activities, we encourage students to take an active role in their learning and become responsible for their classwork, homework and assessments. Regular assessments and feedback help us understand each child's progress and support their individual learning needs.</p>
-  <p class="ok-sub">Our teaching approach is:</p>
-  <ul class="ok-pills"><li>Activity-based</li><li>Experiential and hands-on</li><li>Interactive and engaging</li><li>Thematic</li><li>Inquiry-led</li><li>Tailored to individual learning needs</li><li>Integrated with essential life skills</li><li>Focused on applying knowledge to real-life situations</li></ul>
+ <section class="gx-sec" id="sports"><div class="wrap gx-col">
+  <h2>Sports and Co-Curricular Activities: Learning Beyond the Classroom</h2>
+  <figure class="gx-img"><img src="img/ball-game.jpg" alt="Children playing a ball game with their teacher in the courtyard" width="1000" height="750" loading="lazy" decoding="async" style="object-position:50% 45%"></figure>
+  <div class="gx-text"><p>At our school, we believe that education is not limited to academic learning. Sports and co-curricular activities play an important role in helping children develop confidence, discipline and essential life skills. Through these experiences, students learn the value of teamwork, cooperation, perseverance and healthy competition.</p><p>We encourage every child to participate, explore their abilities and give their best. Whether playing on the field, taking part in team activities or representing the school in competitions, students learn to face challenges, accept success and setbacks, and keep moving forward. These experiences help shape responsible, confident and well-rounded individuals.</p></div>
  </div></section>
-
- <!-- 4. Stages. NOTE: card 2 heading "The Primary Years Programme" added by us; Julia's doc has no heading for it (to confirm). -->
- <section class="ok-sec ok-tint" id="stages"><div class="wrap">
-  <div class="ok-stages">
-   <article class="ok-stage">
-    <span class="ok-label">NURSERY TO UPPER K.G. (AGES 3 TO 5 YEARS)</span>
-    <h2>The Early Years Programme</h2>
-    <p>We understand that moving from preschool into a formal school environment is an important step in a young child's life. Our Early Years Programme makes this transition smooth and comfortable, helping children settle in with confidence and joy. Guided by the Cambridge Early Years learning objectives, our approach encourages children to explore, ask questions and learn through inquiry-based activities.</p>
-    <p>We believe these early years are essential in building a strong foundation for future learning. With care and attention to each child's needs, we offer a broad and engaging programme that supports their overall development and prepares them for the Primary Years and beyond.</p>
-   </article>
-   <article class="ok-stage">
-    <span class="ok-label">GRADES I TO V (AGES 6 TO 10 YEARS)</span>
-    <h2>The Primary Years Programme</h2>
-    <p>We place great importance on helping children move smoothly from the Early Years into the Primary Years, ensuring they feel comfortable and confident as they take the next step in their learning journey.</p>
-    <p>Our Primary Years Programme follows the well-structured Cambridge Primary Curriculum and continues to encourage inquiry-based learning. Students explore concepts through questions, activities and practical experiences, while connecting their learning to local culture and wider global perspectives.</p>
-    <p>These years are important for developing essential skills and building a strong understanding of different subjects. Our curriculum includes Languages (English, regional, national and foreign languages), Mathematics, Sciences (Social Sciences and Combined Sciences), and Information and Communication Technology (ICT).</p>
-   </article>
-  </div>
- </div></section>
-
- <!-- 5. Sports and co-curricular -->
- <section class="ok-sec" id="co-curricular"><div class="wrap ok-split ok-split-top">
-  <div>
-   <h2>Sports and Co-Curricular Activities: Learning Beyond the Classroom</h2>
-   <div class="ok-prose">
-    <p>At our school, we believe that education is not limited to academic learning. Sports and co-curricular activities play an important role in helping children develop confidence, discipline and essential life skills. Through these experiences, students learn the value of teamwork, cooperation, perseverance and healthy competition.</p>
-    <p>We encourage every child to participate, explore their abilities and give their best. Whether playing on the field, taking part in team activities or representing the school in competitions, students learn to face challenges, accept success and setbacks, and keep moving forward. These experiences help shape responsible, confident and well-rounded individuals.</p>
-   </div>
-  </div>
-  <figure class="ok-img ok-tall"><img src="img/ball-game.jpg" alt="Children playing a ball game with their teacher in the courtyard" width="1000" height="750" loading="lazy" decoding="async"></figure>
- </div></section>
-
  <section class="ok-sec ok-tint" id="activities"><div class="wrap">
   <div class="ok-head ok-c"><h2>A World of Activities: Explore Your Interests</h2><p class="ok-text">We offer a range of activities that allow students to discover their interests, develop their talents and enjoy learning beyond the classroom.</p></div>
   <h3 class="ok-c ok-h3">Our Activities</h3>
@@ -1652,7 +1699,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
 <div class="route" data-r="contact" hidden>
  <section class="pagehead"><div class="wrap">
   <p class="crumbs"><a href="#home">Home</a> / Contact Us</p><span class="note">Contact Us</span><h1 style="margin:8px 0 22px">Get in touch. Let's talk about your child's <em>future.</em></h1><p class="lede" style="margin-bottom:36px">A question about admissions, a visit or something else? Call, write or drop by.</p>
-  <div class="info"><div><b>Visit</b>Socol Vaddo, Assagao, Goa 403507</div><div><b>Call</b><a href="tel:+919764794124">+91 97647 94124</a></div><div><b>Email</b><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a></div><div><b>Office hours</b>Mon–Fri, 9 am–5 pm<br>Sat, 9 am–1:30 pm</div></div></div></section>
+  <div class="info"><div><b>Visit</b>Socol Vaddo, Assagao, Goa 403507</div><div><b>Call</b><a href="tel:+919764794124">+91 97647 94124</a></div><div><b>Email</b><a href="mailto:principal@childrescue.net" style="overflow-wrap:anywhere">principal@childrescue.net</a></div><div><b>Office hours</b>Mon–Fri, 9 am–5 pm<br>Sat, 9 am–1:30 pm</div></div></div></section>
  <section class="sec sage"><div class="wrap split" style="align-items:start">
   <div class="formcard" id="msgForm"></div>
   <div style="display:grid;gap:24px">
@@ -1669,7 +1716,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
   <h2>What we collect</h2><p>When you send an enquiry or message, we collect the details you type: names, phone, email, your child's name, age and grade, and your message.</p>
   <h2>Why we collect it</h2><p>Only to reply to you, arrange a visit and run the admissions process. We do not sell or share your details for marketing.</p>
   <h2>Photographs of children</h2><p>We publish photographs of children only with written consent from a parent or guardian, and we do not name children in captions.</p>
-  <h2>Your choices</h2><p>To see, correct or delete your details, write to shantiniketan@childrescue.net or call +91 97647 94124.</p>
+  <h2>Your choices</h2><p>To see, correct or delete your details, write to principal@childrescue.net or call +91 97647 94124.</p>
  </div></section>
 </div>
 
@@ -1683,7 +1730,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
   <div class="card2"><svg class="ic" style="width:44px;height:44px;color:var(--g)" aria-hidden="true"><use href="#i-question"/></svg><h3>Talk to us</h3><p>Questions about your child? Speak to the class teacher or the Head Teacher.</p><a class="tlink arrow" href="tel:+919764794124">+91 97647 94124&nbsp;</a></div>
  </div></section>
  <section class="sec sage" id="safeguarding"><div class="wrap split" style="align-items:start">
-  <div><span class="note">Safeguarding</span><h2 style="margin:8px 0 18px">Every child, <em>safe</em></h2><p class="lede" style="margin-bottom:16px">Keeping children safe comes first. Our safeguarding approach follows El Shaddai Charitable Trust's child protection policy.</p><p class="mut">If you have a concern about a child's safety or wellbeing, contact the Head Teacher, Jenifer Lobo, on +91 97647 94124 or at shantiniketan@childrescue.net.</p></div>
+  <div><span class="note">Safeguarding</span><h2 style="margin:8px 0 18px">Every child, <em>safe</em></h2><p class="lede" style="margin-bottom:16px">Keeping children safe comes first. Our safeguarding approach follows El Shaddai Charitable Trust's child protection policy.</p><p class="mut">If you have a concern about a child's safety or wellbeing, contact the Head Teacher, Jenifer Lobo, on +91 97647 94124 or at principal@childrescue.net.</p></div>
   <ul class="ticks"><li data-i="shield"><a href="https://childrescue.net/" target="_blank" rel="noopener">El Shaddai child protection policy</a></li><li data-i="heart">Health and safety information</li><li data-i="doc"><a href="#privacy">Privacy policy</a></li><li data-i="doc"><a href="#terms">Terms of use</a></li></ul>
  </div></section>
 </div>
@@ -1695,7 +1742,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
   <h2>About this website</h2><p>This website is run by Shanti Niketan, an initiative of El Shaddai Charitable Trust, Socol Vaddo, Assagao, Goa 403507.</p>
   <h2>Content and photographs</h2><p>All text and photographs belong to the school. Please do not reuse photographs of children.</p>
   <h2>Accuracy</h2><p>We keep information up to date, but fees, dates and policies are confirmed only by the school office.</p>
-  <h2>Contact</h2><p>Questions about these terms: shantiniketan@childrescue.net or +91 97647 94124.</p>
+  <h2>Contact</h2><p>Questions about these terms: principal@childrescue.net or +91 97647 94124.</p>
  </div></section>
 </div>
 </main>
@@ -1704,9 +1751,9 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
 <footer class="site"><div class="wrap">
  <div class="foot">
   <div style="display:grid;gap:14px;align-content:start"><a class="foot-logo" href="#home" aria-label="Shanti Niketan International School, home"><img src="img/shanti-niketan-logo.png" alt="Shanti Niketan International School | Goa" width="402" height="256" loading="lazy" decoding="async"></a><p style="max-width:34ch">Learning to think through life. A school by <a href="https://childrescue.net/" target="_blank" rel="noopener" style="text-decoration:underline">El Shaddai</a>, nurturing children in Assagao since 1999.</p></div>
-  <div><h2>Explore</h2><ul><li><a href="#about">Our story</a></li><li><a href="#snis-family">Our team</a></li><li><a href="#curriculum">Curriculum</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li class="off-gallery"><a href="#gallery">Gallery</a></li></ul></div>
+  <div><h2>Explore</h2><ul><li><a href="#about">Our story</a></li><li><a href="#snis-family">Our team</a></li><li><a href="#academics">Academics</a></li><li><a href="#co-curricular">Life at Shanti Niketan</a></li><li><a href="#campus">Campus</a></li><li class="off-gallery"><a href="#gallery">Gallery</a></li></ul></div>
   <div><h2>Join us</h2><ul><li><a href="#admissions">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#parents">Parents</a></li><li><a href="#safeguarding">Safeguarding</a></li></ul></div>
-  <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:shantiniketan@childrescue.net" style="overflow-wrap:anywhere">shantiniketan@childrescue.net</a><br><span class="foot-hrs"><b>Office hours</b><br>Mon–Fri, 9 am–5 pm<br>Sat, 9 am–1:30 pm</span></p><p class="foot-cam">Registered Cambridge International School · Centre IA983</p></div>
+  <div><h2>Find us in Goa</h2><p>Socol Vaddo, Assagao, Goa 403507<br><a href="tel:+919764794124">+91 97647 94124</a><br><a href="mailto:principal@childrescue.net" style="overflow-wrap:anywhere">principal@childrescue.net</a><br><span class="foot-hrs"><b>Office hours</b><br>Mon–Fri, 9 am–5 pm<br>Sat, 9 am–1:30 pm</span></p></div>
  </div>
  <div class="legal"><span>© <span id="yr">2026</span> Shanti Niketan. An El Shaddai Charitable Trust initiative.</span><span><a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of use</a></span></div>
 </div></footer>
@@ -1715,7 +1762,7 @@ form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!importan
 <nav class="dock" aria-label="Quick actions"><a href="tel:+919764794124">Call</a><a href="https://wa.me/919764794124" target="_blank" rel="noopener" class="dwa"><svg class="wa-i" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a class="p" href="#enquire" data-open="callback">Enquire</a></nav>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged photo"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><button class="pv" id="lbp" type="button" aria-label="Previous photo">&#8592;</button><button class="nx" id="lbn" type="button" aria-label="Next photo">&#8594;</button><div class="box"><div id="lbpic"></div><p id="lbcap"></p></div></div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Preschool","name":"Shanti Niketan School","description":"Registered Cambridge International School (centre IA983) in Assagao, Goa, for children from 18 months to Grade 4.","alternateName":"Shanti Niketan Centre for Learning","foundingDate":"1999","address":{"@type":"PostalAddress","streetAddress":"Socol Vaddo","addressLocality":"Assagao","addressRegion":"Goa","postalCode":"403507","addressCountry":"IN"},"telephone":"+919764794124","email":"shantiniketan@childrescue.net","contactPoint":{"@type":"ContactPoint","contactType":"school office","name":"Office hours","telephone":"+919764794124","email":"shantiniketan@childrescue.net","hoursAvailable":[{"@type":"OpeningHoursSpecification","name":"Office hours","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","name":"Office hours","dayOfWeek":"Saturday","opens":"09:00","closes":"13:30"}]},"parentOrganization":{"@type":"NGO","name":"El Shaddai Charitable Trust","url":"https://childrescue.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Preschool","name":"Shanti Niketan School","description":"Registered Cambridge International School (centre IA983) in Assagao, Goa, for children from 18 months to Grade 4.","alternateName":"Shanti Niketan Centre for Learning","foundingDate":"1999","address":{"@type":"PostalAddress","streetAddress":"Socol Vaddo","addressLocality":"Assagao","addressRegion":"Goa","postalCode":"403507","addressCountry":"IN"},"telephone":"+919764794124","email":"principal@childrescue.net","contactPoint":{"@type":"ContactPoint","contactType":"school office","name":"Office hours","telephone":"+919764794124","email":"principal@childrescue.net","hoursAvailable":[{"@type":"OpeningHoursSpecification","name":"Office hours","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","name":"Office hours","dayOfWeek":"Saturday","opens":"09:00","closes":"13:30"}]},"parentOrganization":{"@type":"NGO","name":"El Shaddai Charitable Trust","url":"https://childrescue.net/"}}</script>
 <script>
 {
 const NO={addEventListener(){},querySelectorAll(){return[]},style:{}};
@@ -1753,7 +1800,7 @@ const JOBS=[['Homeroom Teachers, Grades 1–4','English, Mathematics and Science
 $('#stats')&&($('#stats').innerHTML=STATS.map(s=>`<div class="stamp"><b>${s[0]}</b><span>${s[1]}</span></div>`).join(''));
 const pn=w=>`<div class="pn"><span class="pin"></span>${use(w[0])}<h3>${w[1]}</h3><p>${w[2]}</p></div>`;
 $('#values').innerHTML=VALUES.map(pn).join('');($('#approaches')||NO).innerHTML=APPROACH.map(pn).join('');
-$('#progs')?.insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#curriculum" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
+$('#progs')?.insertAdjacentHTML('beforeend',STAGES.map(s=>`<article class="stage"><div class="plant"><svg viewBox="0 0 120 200" class="grow" aria-hidden="true"><use href="#${s.p}"/></svg></div><div class="ground"></div><div class="card"><span class="age">${s.age}</span><h3>${s.n}</h3><p class="mut">${s.t.replace(/\.$/,"")}.</p><details><summary>More details</summary><ul>${s.pts.map(p=>`<li>${p}</li>`).join('')}</ul><a class="tlink arrow" href="#academics" data-stage="${s.id}">Full programme&nbsp;</a></details></div></article>`).join(''));
 ($('#eqa')||NO).innerHTML=EQA.map(e=>`<div><div class="disc">${use(e[0],'')}</div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
 {const tl=$('#tlist'),st=()=>tl.clientWidth*.7;$('#tlp').addEventListener('click',()=>tl.scrollBy({left:-st(),behavior:'smooth'}));$('#tln').addEventListener('click',()=>tl.scrollBy({left:st(),behavior:'smooth'}));tl.addEventListener('keydown',e=>{if(e.key=='ArrowRight')tl.scrollBy({left:st(),behavior:'smooth'});if(e.key=='ArrowLeft')tl.scrollBy({left:-st(),behavior:'smooth'});});}
 $('#thinkers').innerHTML=THINK.map(t=>`<div><div class="ph">${use(t[0],'')}</div><b>${t[1]}</b><span>${t[2]}</span></div>`).join('');
@@ -1837,7 +1884,18 @@ $$('form').forEach(f=>{
  f.addEventListener('submit',e=>{e.preventDefault();let bad=null;$$('input[id]:not([type=date]),textarea,select[id]',f).forEach(el=>{if(!check(el)&&!bad)bad=el;});
   const g=$('.gfield',f);if(g){const ok=!!$('input[name=grade]:checked',f);g.classList.toggle('bad',!ok);$('.gerr',g).textContent=ok?'':'Choose a grade.';if(!ok&&!bad)bad=$('input[name=grade]',f);}
   if(bad){bad.focus();return;}
-  const ok=f.nextElementSibling;ok.innerHTML=`<p class="note">${f.dataset.ok}</p><p class="hint" style="margin-top:8px">Preview only: this form is not connected yet, so nothing was sent.</p>`;f.hidden=true;ok.hidden=false;ok.focus();if(f.closest('#callback')){const d=f.closest('#callback');clearTimeout(d._t);d._t=setTimeout(()=>{if(!d.hidden)closeD();},3500);}});});
+  const ok=f.nextElementSibling;const done=()=>{ok.innerHTML=`<p class="note">${f.dataset.ok}</p>`;f.hidden=true;ok.hidden=false;ok.focus();if(f.closest('#callback')){const d=f.closest('#callback');clearTimeout(d._t);d._t=setTimeout(()=>{if(!d.hidden)closeD();},3500);}};
+  const hp=$('[name=website]',f);if(hp&&hp.value){done();return;}
+  const data={};$$('input[id],select[id],textarea[id]',f).forEach(el=>{if(el.type=='radio'||el.type=='checkbox')return;const lb=f.querySelector(`label[for="${el.id}"]`);const k=(lb?lb.textContent:el.name||el.id).replace(/\*/g,'').trim();if(el.value)data[k]=el.value;});
+  const g2=$('input[name=grade]:checked',f);if(g2)data['Grade / stage']=g2.value;
+  const where=(f.closest('[data-r]')&&f.closest('[data-r]').dataset.r)||'site';const kind=f.closest('#callback')?'Call-back request':where=='careers'?'Job application':where=='contact'?'Contact message':'Admissions enquiry';
+  data._subject='Website: '+kind+' (Shanti Niketan)';data._template='table';data._captcha='false';data['Sent from']=kind+' form, '+location.href.split('#')[0]+'#'+where;
+  const btn=$('button[type=submit]',f);const bt=btn?btn.innerHTML:'';if(btn){btn.disabled=true;btn.textContent='Sending…';}
+  fetch('https://formsubmit.co/ajax/principal@childrescue.net',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+   .then(r=>r.json().catch(()=>({})).then(j=>{if(!r.ok||j.success===false||j.success==='false')throw 0;}))
+   .then(done)
+   .catch(()=>{ok.innerHTML='<p class="note">Sorry, this could not be sent just now.</p><p class="hint" style="margin-top:8px">Please call or WhatsApp <a href="tel:+919764794124">+91 97647 94124</a>, or email <a href="mailto:principal@childrescue.net">principal@childrescue.net</a>.</p>';ok.hidden=false;})
+   .finally(()=>{if(btn){btn.disabled=false;btn.innerHTML=bt;}});});});
 
 /* nav + router */
 const nav=$('#nav'),burger=$('#burger'),hdr=$('header.site');
@@ -1853,7 +1911,7 @@ const openD=()=>{resetD();dOpener=document.activeElement;drawer.hidden=false;doc
 const closeD=()=>{clearTimeout(drawer._t);drawer.hidden=true;document.body.style.overflow='';dOpener&&dOpener.focus();};
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"]')){e.preventDefault();openD();}if(e.target.closest('[data-close]')||e.target===drawer)closeD();});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
-const ROUTES=['home','curriculum','snis-family','gallery-soon','about','admissions','parents','gallery','careers','contact','privacy','terms'];
+const ROUTES=['home','academics','co-curricular','snis-family','gallery-soon','about','admissions','parents','gallery','careers','contact','privacy','terms'];
 /* Gallery is switched off until photos are added: set SHOW_GALLERY=true and delete the .off-gallery CSS rule to restore. */
 const SHOW_GALLERY=true;
 /* subtle fade-in on scroll; off for "reduce motion" */
@@ -1862,9 +1920,9 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: no-preference)').matc
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('fx-in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px',threshold:.06});
  addEventListener('DOMContentLoaded',()=>document.querySelectorAll('.ok-sec .wrap>*,.sec .wrap>*,.ok-band .wrap>*,.ok-heroimg').forEach(el=>{el.classList.add('fx');io.observe(el);}));
 }
-const ALIAS={team:'snis-family',academics:'curriculum',ateliers:'home','co-curricular':'curriculum',activities:'curriculum','cam-stages':'curriculum',cambridge:'curriculum',enquire:'admissions',apply:'careers',stages:'curriculum',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
-const TITLES={home:'Cambridge International School in Assagao, Goa | Shanti Niketan',curriculum:'Curriculum: Cambridge Early Years and Primary | Shanti Niketan, Goa','snis-family':'SNIS Family: our leaders and teachers | Shanti Niketan, Goa','gallery-soon':'Gallery | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
-const GROUPS={about:['about','snis-family'],learn:['curriculum']};
+const ALIAS={team:'snis-family',curriculum:'academics',ateliers:'home',activities:'co-curricular',sports:'co-curricular','early-years':'academics','primary-years':'academics','cam-stages':'academics',cambridge:'academics',enquire:'admissions',apply:'careers',stages:'academics',safeguarding:'parents',campus:'about',journey:'about',day:'home',finder:'home','enquire-home':'home'};
+const TITLES={home:'Cambridge International School in Assagao, Goa | Shanti Niketan',academics:'Academics: Cambridge Early Years and Primary | Shanti Niketan, Goa','co-curricular':'Sports and co-curricular activities | Shanti Niketan, Goa','snis-family':'SNIS Family: our leaders and teachers | Shanti Niketan, Goa','gallery-soon':'Gallery | Shanti Niketan',about:'Our story and philosophy | Shanti Niketan, Assagao',admissions:'Admissions, fees and FAQ | Shanti Niketan, Assagao',parents:'Parents and safeguarding | Shanti Niketan',gallery:'Photo gallery | Shanti Niketan, Assagao',careers:'Teaching jobs in Assagao, Goa | Shanti Niketan',contact:'Contact, directions and visits | Shanti Niketan, Assagao',privacy:'Privacy policy | Shanti Niketan',terms:'Terms of use | Shanti Niketan'};
+const GROUPS={about:['about','snis-family'],learn:['academics','co-curricular']};
 const wave=$('svg.wave[data-foot]');
 let last=null;
 function blendFoot(r){const secs=$$(`[data-r="${r}"] > section`);const lastSec=secs[secs.length-1];if(!lastSec||!wave)return;let bg=getComputedStyle(lastSec).backgroundColor;if(bg=='rgba(0, 0, 0, 0)')bg='transparent';wave.style.background=lastSec.classList.contains('dusk')?'#6E1216':bg;}
