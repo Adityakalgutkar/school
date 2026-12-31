@@ -1247,6 +1247,8 @@ header.site .logo{padding:0!important;background:transparent!important;box-shado
  .ok-steps time{grid-column:2;margin:0!important;font-size:1.3rem!important;line-height:1.2}
  .ok-steps .ok-lab{grid-column:2;hyphens:none!important;-webkit-hyphens:none!important}
 }
+
+form[hidden],.formcard form[hidden],#callback form[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -1810,7 +1812,7 @@ $$('form').forEach(f=>{
  f.addEventListener('submit',e=>{e.preventDefault();let bad=null;$$('input[id]:not([type=date]),textarea,select[id]',f).forEach(el=>{if(!check(el)&&!bad)bad=el;});
   const g=$('.gfield',f);if(g){const ok=!!$('input[name=grade]:checked',f);g.classList.toggle('bad',!ok);$('.gerr',g).textContent=ok?'':'Choose a grade.';if(!ok&&!bad)bad=$('input[name=grade]',f);}
   if(bad){bad.focus();return;}
-  const ok=f.nextElementSibling;ok.innerHTML=`<p class="note">${f.dataset.ok}</p><p class="hint" style="margin-top:8px">Preview only: this form is not connected yet, so nothing was sent.</p>`;f.hidden=true;ok.hidden=false;ok.focus();});});
+  const ok=f.nextElementSibling;ok.innerHTML=`<p class="note">${f.dataset.ok}</p><p class="hint" style="margin-top:8px">Preview only: this form is not connected yet, so nothing was sent.</p>`;f.hidden=true;ok.hidden=false;ok.focus();if(f.closest('#callback')){const d=f.closest('#callback');clearTimeout(d._t);d._t=setTimeout(()=>{if(!d.hidden)closeD();},3500);}});});
 
 /* nav + router */
 const nav=$('#nav'),burger=$('#burger'),hdr=$('header.site');
@@ -1821,8 +1823,9 @@ $$('.dd>button').forEach(bt=>bt.addEventListener('click',e=>{e.stopPropagation()
 document.addEventListener('click',e=>{if(!e.target.closest('.dd'))closeDD();const s=e.target.closest('[data-stage]');if(s)setTimeout(()=>showStage(s.dataset.stage),0);const g=e.target.closest('[data-grade]');if(g)setTimeout(()=>pickGrade(g.dataset.grade),0);});
 /* call-back drawer */
 const drawer=$('#callback');let dOpener=null;
-const openD=()=>{dOpener=document.activeElement;drawer.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>$('#q-parent').focus(),50);};
-const closeD=()=>{drawer.hidden=true;document.body.style.overflow='';dOpener&&dOpener.focus();};
+const resetD=()=>{const f=$('form',drawer);if(!f)return;clearTimeout(drawer._t);f.reset();f.hidden=false;$$('.bad',f).forEach(x=>x.classList.remove('bad'));$$('.err,.gerr',f).forEach(x=>x.textContent='');$$('[aria-invalid]',f).forEach(x=>x.removeAttribute('aria-invalid'));const ok=f.nextElementSibling;if(ok){ok.hidden=true;ok.innerHTML='';}};
+const openD=()=>{resetD();dOpener=document.activeElement;drawer.hidden=false;document.body.style.overflow='hidden';setTimeout(()=>$('#q-parent').focus(),50);};
+const closeD=()=>{clearTimeout(drawer._t);drawer.hidden=true;document.body.style.overflow='';dOpener&&dOpener.focus();};
 document.addEventListener('click',e=>{if(e.target.closest('[data-open="callback"]')){e.preventDefault();openD();}if(e.target.closest('[data-close]')||e.target===drawer)closeD();});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){closeDD();if(!drawer.hidden)closeD();if(nav.classList.contains('open')){menu(false);burger.focus();}}});
 const ROUTES=['home','curriculum','snis-family','gallery-soon','about','admissions','parents','gallery','careers','contact','privacy','terms'];
