@@ -1225,6 +1225,28 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
 /* 31 Dec: white ring baked into the image (even on every screen) */
 header.site .logo{padding:0!important;background:transparent!important;box-shadow:0 2px 10px rgba(0,0,0,.18)!important}
 @media(max-width:700px){header.site .logo{padding:0!important}}
+
+/* 31 Dec: bigger day-in-the-life step cards */
+@media(min-width:761px){
+ .ok-steps{display:flex!important;flex-wrap:wrap;justify-content:center;gap:18px!important}
+ .ok-steps li{flex:0 1 calc(25% - 14px);min-width:220px;min-height:190px;padding:28px 26px!important;border-radius:24px!important;gap:10px!important;align-content:start}
+ .ok-step{font-size:.8rem!important;padding:7px 12px!important}
+ .ok-steps time{font-size:clamp(1.7rem,2.4vw,2.2rem)!important;margin-top:10px!important;letter-spacing:-.01em}
+ .ok-lab{font-size:1.12rem!important;font-weight:500}
+}
+@media(max-width:760px){
+ .ok-steps{gap:12px!important}
+ .ok-steps li{padding:18px 18px!important;min-height:72px;grid-template-columns:auto 108px 1fr!important}
+ .ok-steps time{font-size:1.25rem!important}
+ .ok-lab{font-size:1.02rem!important}
+}
+
+@media(max-width:760px){
+ .ok-steps li{grid-template-columns:auto 1fr!important;grid-template-rows:auto auto;column-gap:16px!important;row-gap:2px!important;align-items:center;padding:16px 18px!important}
+ .ok-steps .ok-step{grid-row:1/3;align-self:center}
+ .ok-steps time{grid-column:2;margin:0!important;font-size:1.3rem!important;line-height:1.2}
+ .ok-steps .ok-lab{grid-column:2;hyphens:none!important;-webkit-hyphens:none!important}
+}
 </style>
 </head>
 <body>
