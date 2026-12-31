@@ -1185,6 +1185,11 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
 .ok-galhead h3{font:600 clamp(1.3rem,2vw,1.6rem) var(--serif)!important;color:#2A1414;margin:0}
 .ok-btn-sm{min-height:44px!important;padding:0 20px!important;font-size:.95rem!important}
 .ok-galmerge .ok-gal{margin-top:0}
+
+.ok-gallink{margin-top:clamp(32px,4vw,48px);padding:20px 24px;border-radius:22px;background:#FCF4F0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ok-gallink[hidden]{display:none!important}
+.ok-gallink p{margin:0!important;color:#4A3433;font-size:1.02rem;text-align:left!important;text-align-last:auto!important}
+@media(max-width:600px){.ok-gallink{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -1317,18 +1322,8 @@ header.site .brand small.brand-sub{display:block!important;font:500 .74rem/1.2 v
    <figure><img src="img/library.jpg" alt="The school library with bookshelves and a reading table" width="800" height="1209" loading="lazy" decoding="async"><figcaption><b>Library corner</b>Stories, picture books and quiet reading.</figcaption></figure>
   </div>
 
-  <!-- Gallery strip (merged into Campus, 31 Dec). Kept in a template; shown only when SHOW_GALLERY is true. -->
-  <template id="tpl-home-gallery">
-  <div class="ok-galmerge" id="home-gallery">
-   <div class="ok-galhead"><h3>Gallery</h3><a class="ok-btn ok-line ok-btn-sm" href="#gallery">View the gallery</a></div>
-   <div class="ok-gal">
-   <figure class="ok-img"><img src="img/ball-game.jpg" alt="Children playing a ball game with their teacher in the courtyard" width="1000" height="750" loading="lazy" decoding="async"></figure>
-   <figure class="ok-img"><img src="img/drawing.jpg" alt="Two young pupils drawing together" width="675" height="900" loading="lazy" decoding="async"></figure>
-   <figure class="ok-img"><img src="img/circle-time.jpg" alt="Pupils and their teacher at circle time" width="506" height="900" loading="lazy" decoding="async"></figure>
-   <figure class="ok-img"><img src="img/maths-materials.jpg" alt="A pupil working with hands-on maths materials" width="675" height="900" loading="lazy" decoding="async"></figure>
-  </div>
-  </div>
-  </template>
+  <!-- Link to the Gallery page (text from the Gallery page). Hidden when SHOW_GALLERY is false. -->
+  <div class="ok-gallink" id="home-gallery-link"><p>Everyday moments of learning, making, playing and growing together.</p><a class="ok-btn ok-line ok-btn-sm" href="#gallery">View the gallery</a></div>
   <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
  </div></section>
 
@@ -1784,7 +1779,7 @@ const GROUPS={about:['about','snis-family'],learn:['curriculum']};
 const wave=$('svg.wave[data-foot]');
 let last=null;
 function blendFoot(r){const secs=$$(`[data-r="${r}"] > section`);const lastSec=secs[secs.length-1];if(!lastSec||!wave)return;let bg=getComputedStyle(lastSec).backgroundColor;if(bg=='rgba(0, 0, 0, 0)')bg='transparent';wave.style.background=lastSec.classList.contains('dusk')?'#6E1216':bg;}
-function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(r==='gallery'&&!SHOW_GALLERY)r='gallery-soon';{const tz=document.getElementById('tz-gallery');if(tz)tz.hidden=!SHOW_GALLERY;}if(SHOW_GALLERY&&!document.getElementById('home-gallery')){const t=document.getElementById('tpl-home-gallery');if(t)t.replaceWith(t.content.cloneNode(true));}if(!ROUTES.includes(r))r='home';
+function go(){const h=(location.hash||'#home').slice(1);let r=ALIAS[h]||h;if(r==='gallery'&&!SHOW_GALLERY)r='gallery-soon';{const tz=document.getElementById('tz-gallery');if(tz)tz.hidden=!SHOW_GALLERY;}{const gl=document.getElementById('home-gallery-link');if(gl)gl.hidden=!SHOW_GALLERY;}if(!ROUTES.includes(r))r='home';
  ROUTES.forEach(x=>{$(`[data-r="${x}"]`).hidden=x!=r;});
  $$('nav.main a').forEach(a=>a.getAttribute('href')=='#'+r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $$('.dd').forEach(d=>$('button',d).classList.toggle('on',(GROUPS[d.dataset.g]||[]).includes(r)));
