@@ -1339,6 +1339,61 @@ nav.main .dd>button.on{background:#fff!important;color:var(--g)!important}
 
 .topbar a.tb-cta{color:#fff!important}
 [data-r] .gx-stage-txt p:not(#_x){text-align:left!important;text-align-last:auto!important;hyphens:manual!important}
+
+/* ===== site-v2: Gera-style prominent sections ===== */
+.gz-duo{position:relative;min-height:520px}
+.gz-duo figure{margin:0;position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px -26px rgba(60,10,12,.45);background:#F3E9E4}
+.gz-duo img{width:100%;height:100%;object-fit:cover;display:block}
+.gz-d1{left:0;top:0;width:64%;height:88%}
+.gz-d2{right:0;bottom:0;width:58%;height:46%;border:6px solid #fff}
+.gz-know{margin-top:26px}
+@media(max-width:760px){.gz-duo{min-height:0;display:grid;grid-template-columns:1.2fr 1fr;gap:12px}.gz-duo figure{position:static;width:auto;height:auto;aspect-ratio:3/4}.gz-d2{border:0;aspect-ratio:3/4!important}}
+/* admissions band */
+.gz-adm{padding:clamp(24px,3vw,40px) 0;background:#fff}
+.gz-adm-in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(120deg,#E8A33D 0%,#F0B45A 100%);border-radius:28px;padding:clamp(28px,4vw,48px) clamp(24px,5vw,64px)}
+.gz-adm-k{display:block;font:700 .78rem/1 var(--sans);letter-spacing:.16em;color:#5A0E10;margin-bottom:10px}
+.gz-adm h2{font:700 clamp(2rem,4.4vw,3.4rem)/1.05 var(--serif)!important;color:#5A0E10!important;margin:0 0 8px!important}
+[data-r] .gz-adm p:not(#_x){margin:0;color:#3A1A14;font:500 1.05rem var(--sans);text-align:left!important}
+.gz-adm p a{color:#5A0E10;font-weight:700}
+.gz-adm-btns{display:flex;gap:12px;flex-wrap:wrap}
+.gz-white{background:var(--g)!important;color:#fff!important;border:2px solid var(--g)!important}
+.gz-outline{background:transparent!important;color:#5A0E10!important;border:2px solid #5A0E10!important}
+/* learning years cards */
+.gz-years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.5vw,32px)}
+.gz-year{display:flex;flex-direction:column;background:#fff;border:1px solid #F1E2DC;border-radius:28px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.gz-year:hover{transform:translateY(-3px);box-shadow:0 24px 50px -28px rgba(60,10,12,.45)}
+.gz-year figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#F3E9E4}
+.gz-year img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gz-year:hover img{transform:scale(1.04)}
+.gz-year-b{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:10px;flex:1}
+.gz-age{font:700 .8rem/1.4 var(--sans);letter-spacing:.08em;color:var(--acc,#B8561B)}
+.gz-year h3{font:700 clamp(1.4rem,2.2vw,1.9rem)/1.2 var(--serif)!important;color:#2A1414;margin:0}
+[data-r] .gz-year p:not(#_x){margin:0;color:#4A3433;font-size:1.02rem;line-height:1.7;text-align:left!important}
+.gz-more{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:99px;background:var(--g);color:#fff;font:600 .95rem var(--sans)}
+.gz-more::after{content:"→"}
+@media(max-width:760px){.gz-years{grid-template-columns:1fr}}
+/* campus as large photo tiles with overlay captions */
+.gz-campus-sec .ok-campus{gap:clamp(12px,1.6vw,20px)!important}
+.gz-campus-sec .ok-campus figure{position:relative;border:0!important;border-radius:24px!important;aspect-ratio:3/4}
+.gz-campus-sec .ok-campus img{position:absolute;inset:0;width:100%;height:100%!important;aspect-ratio:auto!important;object-fit:cover;transition:transform .5s}
+.gz-campus-sec .ok-campus figure:hover img{transform:scale(1.04)}
+.gz-campus-sec .ok-campus figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 20px!important;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(30,6,8,.82) 100%);color:#F6E4DF!important}
+.gz-campus-sec .ok-campus figcaption b{color:#fff!important;font-size:1.15rem!important}
+@media(max-width:560px){.gz-campus-sec .ok-campus figure{aspect-ratio:4/3}}
+/* activities, clubs-style */
+.gz-acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.gz-acts-img{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:#F3E9E4}
+.gz-acts-img img{width:100%;height:100%;object-fit:cover;display:block}
+.gz-acts h2{margin:0 0 14px!important}
+.gz-actlist{list-style:none;margin:22px 0 26px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gz-actlist li{background:#fff;border:1px solid #F1E2DC;border-radius:14px;padding:12px 16px;font:600 1rem var(--sans);color:#2A1414;display:flex;align-items:center;gap:10px}
+.gz-actlist li::before{content:"";width:8px;height:8px;border-radius:50%;background:#E8A33D;flex:none}
+@media(max-width:760px){.gz-acts{grid-template-columns:1fr}.gz-actlist{grid-template-columns:1fr 1fr}}
+@media(max-width:400px){.gz-actlist{grid-template-columns:1fr}}
+
+.ok-teasers{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:1000px;margin:0 auto}
+.ok-teasers:has(> #tz-gallery[hidden]){grid-template-columns:minmax(0,520px)!important;justify-content:center}
+@media(max-width:760px){.ok-teasers{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>
@@ -1431,9 +1486,16 @@ nav.main .dd>button.on{background:#fff!important;color:var(--g)!important}
   <div>
    <h2>What is Shanti Niketan International School?</h2>
    <p class="ok-text">Established in 1999 in Saligao by Julia Kurian, Shanti Niketan Centre for Learning is an initiative of El Shaddai Charitable Trust. It began by providing education to children from slum and street-connected communities through a play-way, child-centered approach. The school later moved to Assagao and, in 2026, transitioned to the Cambridge curriculum, combining its child-centered philosophy with an internationally recognized educational framework.</p>
+   <a class="ok-btn ok-fill gz-know" href="#about">Know more</a>
   </div>
-  <figure class="ok-img ok-tall"><img src="img/hero-veranda.jpg" alt="Shanti Niketan pupils in uniform on the school veranda" width="825" height="1100" loading="lazy" decoding="async"></figure>
+  <div class="gz-duo"><figure class="gz-d1"><img src="img/hero-veranda.jpg" alt="Shanti Niketan pupils in uniform on the school veranda" width="825" height="1100" loading="lazy" decoding="async" style="object-position:50% 40%"></figure><figure class="gz-d2"><img src="img/school-building.jpg" alt="The school building and courtyard" width="1400" height="788" loading="lazy" decoding="async" style="object-position:50% 50%"></figure></div>
  </div></section>
+ <!-- Admissions band (Gera-style callout) -->
+ <section class="gz-adm"><div class="wrap"><div class="gz-adm-in">
+  <div><span class="gz-adm-k">ADMISSIONS</span><h2>Admissions open</h2><p>Book a visit or call <a href="tel:+919764794124">+91 97647 94124</a></p></div>
+  <div class="gz-adm-btns"><a class="ok-btn gz-white" href="#admissions">Enquire now</a><a class="ok-btn gz-outline" href="#contact">Book a visit</a></div>
+ </div></div></section>
+
 
  <!-- 3. Tagline band -->
  <section class="ok-band3"><div class="wrap"><div class="band-card">
@@ -1459,13 +1521,21 @@ nav.main .dd>button.on{background:#fff!important;color:var(--g)!important}
    <article><span class="ok-ic"><svg aria-hidden="true"><use href="#i-mind"/></svg></span><h3>Skills for life</h3><p>Critical thinking, communication, creativity and problem-solving grow alongside academic learning.</p></article>
    <article><span class="ok-ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></span><h3>Learning that values every child</h3><p>Smaller groups, individual attention and hands-on experiences help children discover their strengths and develop at their own pace.</p></article>
   </div>
-  <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
+ </div></section>
+ <!-- Learning years (Gera-style stage cards; text from Julia's curriculum doc) -->
+ <section class="ok-sec ok-tint" id="home-years"><div class="wrap">
+  <div class="ok-head ok-c"><span class="ok-label">CURRICULUM</span><h2>Our Learning Years</h2></div>
+  <div class="gz-years">
+   <a class="gz-year" href="#early-years"><figure><img src="img/circle-time.jpg" alt="Pupils and their teacher at circle time" width="506" height="900" loading="lazy" decoding="async" style="object-position:50% 40%"></figure><div class="gz-year-b"><span class="gz-age">NURSERY TO UPPER K.G. (AGES 3 TO 5 YEARS)</span><h3>The Early Years Programme</h3><p>We believe these early years are essential in building a strong foundation for future learning.</p><span class="gz-more">Read more</span></div></a>
+   <a class="gz-year" href="#primary-years"><figure><img src="img/reading.jpg" alt="Two pupils reading together" width="506" height="900" loading="lazy" decoding="async" style="object-position:50% 35%"></figure><div class="gz-year-b"><span class="gz-age">GRADES I TO V (AGES 6 TO 10 YEARS)</span><h3>The Primary Years Programme</h3><p>Our Primary Years Programme follows the well-structured Cambridge Primary Curriculum and continues to encourage inquiry-based learning.</p><span class="gz-more">Read more</span></div></a>
+  </div>
  </div></section>
 
 
 
+
  <!-- 6+7. Campus and facilities, with the gallery strip (merged 31 Dec) -->
- <section class="ok-sec" id="home-campus"><div class="wrap">
+ <section class="ok-sec gz-campus-sec" id="home-campus"><div class="wrap">
   <div class="ok-head"><span class="ok-label">CAMPUS AND FACILITIES</span><h2>A safe, green place to grow</h2><p class="ok-text">A small campus in Socol Vaddo, Assagao, designed around how young children learn.</p></div>
   <div class="ok-campus">
    <figure><img src="img/teacher-class.jpg" alt="A teacher leading a lesson in a classroom" width="506" height="900" loading="lazy" decoding="async"><figcaption><b>Bright classrooms</b>Small, mixed-age rooms set up for hands-on work.</figcaption></figure>
@@ -1478,6 +1548,15 @@ nav.main .dd>button.on{background:#fff!important;color:var(--g)!important}
   <div class="ok-gallink" id="home-gallery-link"><p>Everyday moments of learning, making, playing and growing together.</p><a class="ok-btn ok-line ok-btn-sm" href="#gallery">View the gallery</a></div>
   <div class="ok-cta"><a class="ok-btn ok-fill" href="#admissions">Enquire now</a><a class="ok-btn ok-line" href="#contact">Book a visit</a></div>
  </div></section>
+ <!-- Activities (Gera clubs-style; text from Julia's co-curricular doc) -->
+ <section class="ok-sec ok-tint" id="home-acts"><div class="wrap gz-acts">
+  <figure class="gz-acts-img"><img src="img/ball-game.jpg" alt="Children playing a ball game with their teacher in the courtyard" width="1000" height="750" loading="lazy" decoding="async" style="object-position:50% 50%"></figure>
+  <div><span class="ok-label">CO-CURRICULAR</span><h2>A World of Activities: Explore Your Interests</h2>
+   <p class="ok-text">We offer a range of activities that allow students to discover their interests, develop their talents and enjoy learning beyond the classroom.</p>
+   <ul class="gz-actlist"><li>Physical Education and Sports</li><li>Dance</li><li>Music</li><li>Martial Arts</li><li>Art and Craft</li><li>Swimming</li></ul>
+   <a class="ok-btn ok-fill" href="#co-curricular">Read more</a></div>
+ </div></section>
+
 
  <!-- 8. A day in the life -->
  <section class="ok-sec ok-tint" id="day"><div class="wrap">
@@ -1488,7 +1567,6 @@ nav.main .dd>button.on{background:#fff!important;color:var(--g)!important}
  <!-- Teasers for other pages (text taken from each page) -->
  <section class="ok-sec" id="home-explore"><div class="wrap">
   <div class="ok-teasers">
-   <article class="ok-teaser"><a class="tz-img" href="#academics" tabindex="-1" aria-hidden="true"><img src="img/maths-materials.jpg" alt="" width="675" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>Curriculum</h3><p>We follow the Cambridge International Education (CAIE) curriculum, which encourages an engaging and active approach to learning from the early years onwards.</p><a class="tz-link" href="#academics">Learn more<span class="vh"> about our curriculum</span></a></div></article>
    <article class="ok-teaser"><a class="tz-img" href="#snis-family" tabindex="-1" aria-hidden="true"><img src="img/teacher-class.jpg" alt="" width="506" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>SNIS Family</h3><p>Experienced, trained teachers who keep learning together, led by a founder and a head teacher who have shaped the school for over two decades.</p><a class="tz-link" href="#snis-family">Learn more<span class="vh"> about the SNIS Family</span></a></div></article>
    <article class="ok-teaser" id="tz-gallery"><a class="tz-img" href="#gallery" tabindex="-1" aria-hidden="true"><img src="img/drawing.jpg" alt="" width="675" height="900" loading="lazy" decoding="async"></a><div class="tz-body"><h3>Gallery</h3><p>Everyday moments of learning, making, playing and growing together.</p><a class="tz-link" href="#gallery">Learn more<span class="vh"> in the gallery</span></a></div></article>
   </div>
